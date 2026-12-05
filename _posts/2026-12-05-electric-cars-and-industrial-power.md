@@ -7,32 +7,34 @@ topic: "Geopolitics"
 archive_order: 50
 ---
 
-The International Energy Agency's Global EV Outlook 2025 records more than 17 million new electric passenger car sales worldwide in 2024. More than one fifth of new cars sold were electric. China accounted for over 11 million of those sales.
+The electric car has changed the industrial question from who can manufacture a competitive vehicle to who controls the capabilities that make that vehicle competitive. Assembly remains important, but batteries, power electronics, software and manufacturing equipment increasingly determine where value is created and where dependence arises.
 
-These figures include battery-electric and plug-in hybrid cars. They concern new sales, not the proportion of all vehicles already on the road.
+## The scale of the market
 
-## Scale and learning
+The IEA's Global EV Outlook 2025 records more than 17 million electric passenger car sales worldwide in 2024, exceeding one fifth of new car sales. China accounted for more than 11 million. The figures include battery-electric and plug-in hybrid cars and describe new sales rather than the installed vehicle fleet.
 
-Manufacturing at scale can help companies distribute fixed costs, improve production processes and negotiate with suppliers. A large domestic market can also provide feedback about product design and customer preferences.
+The IEA also reports stagnation in European electric car sales growth during 2024, alongside changes in incentives in several markets. The contrast establishes a difference in market development; explaining it requires examining costs, product availability, consumer demand and policy together.
 
-None of these advantages is guaranteed. A factory producing an unpopular vehicle can lose money at scale. Subsidies can encourage investment while also supporting capacity that would not otherwise be profitable.
+## Scale creates opportunities, not guarantees
 
-The IEA notes that European electric car sales growth stagnated in 2024 while incentives changed in several markets. That observation is not proof that any one policy caused the entire difference between Europe and China.
+A factory with annual fixed costs of 100 million units spreads those costs over 1,000 units per vehicle at production of 100,000 vehicles, or 200 at production of 500,000. This arithmetic explains one advantage of volume. It does not establish profitability: variable costs, selling prices and capacity utilization remain decisive.
 
-## The industrial boundary
+A large domestic market can also accelerate feedback between customers, engineering teams and suppliers. That learning process matters because industrial capability is accumulated through repeated production, not acquired merely by purchasing a factory.
 
-An electric car is a combination of mechanical engineering, power electronics, battery chemistry, software and manufacturing. A region can retain expertise in one component while becoming dependent on imported components elsewhere.
+## Which capability is being protected?
 
-Industrial policy therefore needs to specify which capabilities it is trying to preserve. Supporting vehicle assembly is not identical to developing battery materials or semiconductor manufacturing. The costs, skills and timescales differ.
+A tariff on finished vehicles may support domestic assembly while leaving dependence on imported cells or power electronics unchanged. A battery subsidy may increase cell production without establishing access to the necessary materials or equipment.
 
-## Trade and consumers
+Industrial policy should therefore identify the capability it seeks to preserve: design expertise, component manufacturing, process engineering, supply security or employment. These objectives overlap but are not identical.
 
-Trade restrictions may give domestic producers time to adjust, but can also increase prices for consumers and reduce competitive pressure. Open competition may accelerate adoption while exposing domestic firms to difficult restructuring.
+A policy that measures success solely through the number of vehicles assembled domestically may overlook the distribution of technical knowledge and value across the supply chain.
 
-The appropriate policy depends on how much weight is placed on affordability, employment, security of supply and long-term technological capacity. Those objectives can conflict.
+## The consumer is part of the industrial system
 
-The 2024 sales figures establish the scale of the market and China's leading position. They do not establish which policy response is best. A serious evaluation needs evidence about costs, productivity, supply chains and the consequences for households.
+Trade protection can provide adjustment time for domestic firms, but higher consumer prices can slow adoption and reduce the market over which those firms learn. Open competition can improve affordability while imposing painful restructuring on established producers.
 
-## Sources
+The appropriate balance depends on the cost and duration of protection, the credibility of industrial investment and the availability of alternatives. Temporary support should have a measurable capability objective rather than become a permanent substitute for competitiveness.
 
-[IEA, Global EV Outlook 2025, page 15](https://www.iea.org/files/7ea38b60-3033-42a6-9589-71134f4229f4/GlobalEVOutlook2025.pdf#page=15). [Underlying sales chart](https://www.iea.org/data-and-statistics/charts/global-electric-car-sales-2014-2024).
+Europe's challenge is not simply to preserve the automobile industry as it existed before electrification. It is to determine which capabilities will define the next generation of vehicles and whether its institutions can support their development at competitive scale.
+
+Sources: [IEA, Global EV Outlook 2025](https://www.iea.org/reports/global-ev-outlook-2025); [Global electric car sales, 2014–2024](https://www.iea.org/data-and-statistics/charts/global-electric-car-sales-2014-2024).

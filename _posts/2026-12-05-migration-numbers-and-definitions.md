@@ -7,32 +7,41 @@ topic: "Politics"
 archive_order: 51
 ---
 
-In February 2026, Eurostat published immigration figures for 2024: 4.2 million people entered EU countries from outside the EU, while 1.5 million moved between EU member states. The release notes that some countries' figures exclude certain asylum seekers or people displaced from Ukraine under temporary protection.
+Migration debates frequently begin with a number whose definition has already determined much of the argument. An arrival, a border crossing, a residence permit and a change of usual residence describe different events. Treating them as interchangeable produces disagreements that cannot be resolved by collecting more numbers of the same kind.
 
-The qualification is important. A migration statistic is not necessarily a complete count of everyone who crossed a border. It depends on the population definition and reporting method.
+## What the European figures count
 
-## Gross flows and net flows
+Eurostat's February 2026 release reports that 4.2 million people immigrated to EU countries from outside the Union in 2024, while 1.5 million moved between member states. Its methodological note identifies exclusions in some national figures concerning asylum seekers or people displaced from Ukraine under temporary protection.
 
-Immigration counts arrivals. Emigration counts departures. Net migration is the difference between them, subject to the definitions and adjustments used in the relevant statistical series.
+The two flows have different consequences for the Union's population. Internal movement redistributes residents between member states; movement from outside can change the Union's total, subject to departures and other components of population change.
 
-A country receiving 100,000 people and losing 90,000 has a net flow of 10,000 in this hypothetical example. It would be wrong to describe the gross arrival count as the increase in population.
+## The same net flow can conceal different pressures
 
-Internal EU movements are also distinct from arrivals from outside the EU. Moving from one member state to another changes the distribution of residents within the Union but does not itself increase its total population.
+Consider two countries with the following annual flows.
 
-## Comparing countries
+| Country | Arrivals | Departures | Net flow |
+|---|---:|---:|---:|
+| A | 100,000 | 90,000 | 10,000 |
+| B | 20,000 | 10,000 | 10,000 |
 
-Absolute counts favor large countries. Rates per thousand residents answer a different question about the scale of arrivals relative to the existing population. Neither measure alone captures local housing availability or the capacity of schools and hospitals.
+Both have the same net migration. Country A has five times as many arrivals and nine times as many departures. If arrivals and departures require administrative processing, the workload differs substantially. If the people moving have different age or occupational profiles, the economic consequences can differ even further.
 
-The Eurostat release illustrates this difference through the variation in immigration rates across member states. Comparisons should preserve the same definitions, time period and denominator.
+Net migration answers a population-accounting question. Gross flows answer questions about mobility and administrative demand. Neither is inherently the correct measure for every policy.
 
-## Political interpretation
+## The denominator is a political necessity
 
-A person can favor more restrictive or more permissive migration policies while agreeing on the need for accurate statistics. The debate should distinguish humanitarian protection, employment migration, family reunification and internal mobility where data allow.
+Absolute arrivals describe scale. Arrivals per thousand residents describe relative scale. Regional housing availability, school capacity and employment conditions describe the institutions through which that scale is experienced.
 
-Confusing these categories makes policy evaluation harder. An intervention designed for one kind of movement may have little effect on another.
+A national rate can conceal concentration in a few cities. Conversely, a large absolute count in a populous country need not imply the same relative pressure as a smaller count in a small country.
 
-The purpose of careful measurement is not to remove political disagreement. It is to make the disagreement concern the actual policy choices rather than incompatible descriptions of the same phenomenon.
+A serious comparison should specify geography, time period, population definition and the type of movement being counted before drawing conclusions.
 
-## Source
+## What statistics cannot decide
 
-[Eurostat, EU received 4.2 million immigrants in 2024](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260227-1), including its methodological note.
+Humanitarian protection, labor migration, family reunification and internal mobility involve different legal obligations and policy objectives. A person may reasonably support different rules for each.
+
+Statistics cannot determine the moral or political weight assigned to those objectives. They can establish whether a proposed policy addresses the phenomenon it claims to address. That is a demanding and useful role.
+
+The first obligation of a migration argument is therefore to make its units explicit. Otherwise, an apparently precise number can become a substitute for the question that actually needs answering.
+
+Source: [Eurostat, EU received 4.2 million immigrants in 2024](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260227-1), including the methodological note.

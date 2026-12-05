@@ -7,32 +7,30 @@ topic: "Europe"
 archive_order: 40
 ---
 
-Europe's single market is an attempt to make economic activity across national boundaries less difficult without eliminating the countries that constitute it. The resulting arrangement is neither a federation in the ordinary sense nor merely a free-trade agreement. Its complexity is a consequence of the political problem it addresses.
+Europe's economic problem is often described as a shortage of large technology companies. That diagnosis begins at the wrong end of the process. Before asking why European companies do not become large, it is worth asking what happens when a small company tries to acquire its second customer in another European country.
 
-For a small software company, the distinction between a market that is legally accessible and one that is practically accessible can be considerable.
+## The fixed cost of a border
 
-## The economics of repetition
+A software product can be distributed at negligible marginal reproduction cost, yet selling it across a border may require contract review, tax interpretation, procurement qualification, language support and integration with different administrative systems. The marginal cost of the software is not the marginal cost of entering the market.
 
-Suppose a company can sell the same application in five countries. If each sale requires a different identity integration, tax interpretation, contract review and public procurement process, the software itself may be reusable while much of the surrounding work is not.
+Consider five markets, each requiring 100 hours of administrative and integration work. A company serving one customer in each market absorbs 100 hours per customer. A company serving twenty customers in each absorbs five hours per customer. The same requirements impose a twentyfold difference in per-customer entry costs.
 
-Large companies can distribute those costs across many customers. Small companies cannot do so as easily. A rule that is individually reasonable can therefore contribute to a market structure that favors incumbents when combined with many other rules.
+This is a mechanism by which individually defensible rules can collectively favor established firms. It does not follow that abolishing the rules is the answer. A common assessment accepted by five jurisdictions can reduce repetition without reducing the substantive protection it provides.
 
-This is not an argument against regulation. A common privacy standard, for example, can reduce the need to understand a different framework in every jurisdiction. The economic question is whether a rule reduces or increases the amount of work that must be repeated.
+## The difference between uniformity and interoperability
 
-## What should remain local?
+Europe does not need identical hospitals, schools or administrative traditions to make its markets more accessible. A shared interface between institutions can be more useful than a shared internal organization.
 
-Languages, public services and legal traditions reflect different histories. Uniformity is not automatically desirable. A country may have good reasons for organizing healthcare or education differently from its neighbors.
+The distinction is familiar in software engineering. Two systems can retain different implementations while exchanging information through a stable contract. In institutional terms, mutual recognition and common technical standards can perform a similar function, provided the participating authorities trust the underlying assessment.
 
-Technical interoperability offers an intermediate approach. Two institutions need not use identical internal systems if they can exchange information through agreed contracts. Mutual recognition can similarly preserve different procedures while reducing the need to repeat an assessment.
+There are limits to the analogy. Political institutions embody preferences and obligations that cannot always be reduced to a technical interface. Harmonization must therefore distinguish genuine differences in public policy from duplication that serves no corresponding public purpose.
 
-The difficulty is deciding when differences represent genuine public preferences and when they merely preserve administrative habits.
+## Measuring the cost of access
 
-## A market for smaller companies
+A useful competitiveness indicator would measure the time and expense required for a small supplier to begin serving a customer in another member state. It would separate language adaptation, legal compliance, technical integration and procurement. It would also distinguish costs incurred once from costs repeated for every customer.
 
-European competitiveness is sometimes discussed as though the main task were to create a handful of very large technology companies. Another useful objective is to make it easier for a small company to serve customers across the continent without becoming a specialist in every national administrative system.
+Such a measure would reveal barriers that aggregate trade statistics can conceal. A large volume of cross-border trade is compatible with substantial obstacles for new entrants.
 
-Capital, research, energy and skills matter. So does the cost of crossing an institutional boundary.
+The objective is not to make Europe administratively identical. It is to make legitimate differences less expensive to navigate. A market becomes more competitive when a small firm can grow through the quality of its product rather than through its ability to finance repeated administrative work.
 
-The EU's single market is already a substantial achievement. Its remaining difficulties are not evidence that cooperation is pointless. They are evidence that legal access, operational access and economic scale are different things.
-
-Further reading: [European Commission, Single Market](https://single-market-economy.ec.europa.eu/single-market_en); [Treaty on the Functioning of the European Union](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012E/TXT).
+References: [European Commission, Single Market](https://single-market-economy.ec.europa.eu/single-market_en); [Treaty on the Functioning of the European Union](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012E/TXT).
