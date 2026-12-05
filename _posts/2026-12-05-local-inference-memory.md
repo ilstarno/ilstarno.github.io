@@ -1,27 +1,96 @@
 ---
 layout: post
-title: "Where the memory goes during local inference"
-description: "A worked estimate of model weights and attention cache memory."
+title: "Memory admission and bandwidth limits in local inference"
+description: "A proposed memory admission procedure with worked transformer cache and bandwidth calculations."
 ---
 
-A quantized model that fits in memory is not necessarily a model that can run with a long context.
+*Technical note — proposed design; not an Internet Standard.*
 
-For a rough estimate, consider a hypothetical 27-billion-parameter model stored at four bits per parameter. The weights alone require 13.5 GB in decimal units, before quantization metadata, temporary buffers and runtime allocations.
+## Abstract
 
-The attention key/value cache is another allocation. For a conventional transformer with grouped-query attention, an approximate cache size for one sequence is:
+Model file size is insufficient to determine whether an inference job fits on a device. This note derives memory requirements for a conventional dense transformer and proposes an admission procedure that accounts for weights, cache, temporary allocations and device limits. All numerical examples are theoretical.
+
+## 1. Problem
+
+A runtime can load quantized weights successfully and still fail during prefill or decoding. Context growth, attention workspaces, allocator overhead and concurrent jobs compete for memory. On unified-memory hardware, CPU and GPU allocations may draw from the same physical pool.
+
+An admission decision should precede execution rather than rely on allocation failure as a scheduling mechanism.
+
+## 2. Weight storage
+
+For N parameters at b bits per parameter, the ideal packed weight size is N*b/8. A hypothetical 27-billion-parameter model at four bits requires 13.5 GB, approximately 12.57 GiB, before block scales, metadata, alignment and tensors stored at higher precision.
+
+A real planner should sum tensor storage using the format's block layout and alignment rules. It must distinguish mapped file size from resident pages and from device allocations. A memory-mapped file does not guarantee that the working set is resident.
+
+## 3. KV cache
+
+For a conventional transformer with uniform grouped-query attention:
 
 ```text
-bytes = 2 * layers * tokens * kv_heads * head_dim * bytes_per_element
+cache_bytes = 2 * L * T * Hkv * D * B
+L   number of layers
+T   cached tokens
+Hkv key/value heads
+D   head dimension
+B   bytes per cache element
 ```
 
-The factor of two accounts for keys and values. For a hypothetical architecture with 32 layers, 8 KV heads, head dimension 128 and a 16-bit cache, each token consumes 131,072 bytes. At 32,768 tokens that is 4 GiB. At 262,144 tokens it is 32 GiB.
+The factor of two accounts for keys and values. For 32 layers, eight KV heads, dimension 128 and a two-byte cache element, the per-token cost is 131072 bytes.
 
-These are illustrative calculations, not measurements of Commodo or a particular model. Architectures using sliding-window attention, compressed caches or different attention mechanisms can have substantially different requirements.
+| Tokens | Cache |
+|---:|---:|
+| 8192 | 1 GiB |
+| 32768 | 4 GiB |
+| 131072 | 16 GiB |
+| 262144 | 32 GiB |
 
-Memory bandwidth also matters. During autoregressive decoding, a dense model typically needs to access most of its weights for each generated token. If 13.5 GB must be read per token and effective bandwidth is 100 GB/s, the simplified bandwidth ceiling is about 7.4 tokens per second. Actual throughput depends on caching, batching, kernels, hardware and other overheads.
+At 32768 tokens the ideal weights and cache alone require about 16.57 GiB. This already exceeds a 16 GiB physical memory budget, before the operating system or temporary allocations.
 
-Prefill and decoding should be measured separately. Prefill processes the input sequence; decoding generates new tokens one step at a time. Optimizations that help one phase may do little for the other.
+For heterogeneous layers, sum each layer's cache separately. Sliding windows, compressed attention and quantized caches change the formula. Multiple sequences add their own cache requirements unless sharing is explicitly supported.
 
-For [Commodo AI](/projects/commodo-ai/), these considerations motivate explicit memory planning and hardware-aware execution. A runtime should know what it can allocate before starting a job. Moving data to storage may make a workload fit, but it does not make storage equivalent to RAM.
+## 4. Admission procedure
 
-I find these calculations useful because they establish a starting point for experiments. The next step is measuring actual allocations, bandwidth and output correctness on the target machine.
+```text
+read model metadata and validate tensor extents
+calculate weight residency by device
+calculate maximum cache for requested context and batch
+estimate peak prefill and decode workspace
+reserve runtime and operating-system headroom
+check each physical memory pool
+if request exceeds budget:
+    return required bytes and limiting pool
+else:
+    reserve capacity and admit job
+```
+
+Peak workspace should come from kernel-specific estimates or measured high-water marks. The reservation must be coordinated across concurrent jobs. Unified memory must not be counted twice as separate available CPU and GPU capacity.
+
+The planner should expose alternative configurations explicitly. Reducing context length or changing cache precision without consent changes the requested execution contract.
+
+## 5. Bandwidth ceiling
+
+In a simplified single-sequence dense decode path, if most weights are read once per token, effective bandwidth divided by weight bytes gives a rough ceiling. At 100 GB/s and 13.5 GB per token, the estimate is 7.4 tokens/s. Cache traffic, dequantization and computation can reduce throughput. Weight reuse across batches or cache residency can change the estimate.
+
+This is not a measured speed or a universal upper bound for every architecture. Prefill has different arithmetic intensity and must be measured separately.
+
+## 6. Storage-backed execution
+
+Memory mapping and explicit streaming can make larger models addressable. If each generated token requires reading 13.5 GB from storage delivering 3 GB/s, weight transfer alone takes approximately 4.5 seconds per token. Overlap may hide part of the transfer, but cannot remove sustained bandwidth demand.
+
+Cold tensors and inactive jobs are better candidates for storage than a repeatedly accessed hot working set. A runtime should expose when a request requires streaming and what that implies for latency.
+
+## 7. Measurement protocol
+
+Record model identity, tensor quantization, context length, batch size, device, backend, thread count and cache precision. Measure cold load, time to first token, prefill throughput, decode throughput, peak resident memory and device allocations separately.
+
+For correctness, compare logits or token distributions against a reference implementation with a documented tolerance. Performance without output validation is incomplete evidence.
+
+Test context boundaries, simultaneous admissions, cancellation, malformed tensor metadata and allocator failures. Report unsuccessful runs rather than dropping them from the dataset.
+
+## 8. References
+
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762).
+- [GQA: Training Generalized Multi-Query Transformer Models](https://arxiv.org/abs/2305.13245).
+- [GGUF format documentation](https://github.com/ggml-org/ggml/blob/master/docs/gguf.md).
+
+Related project: [Commodo AI](/projects/commodo-ai/). This procedure is a design proposal, not a verified description of its current implementation.

@@ -1,19 +1,94 @@
 ---
 layout: post
-title: "A retry is not a recovery strategy"
-description: "Idempotency and durable state in distributed job processing."
+title: "Recovery semantics for distributed jobs"
+description: "A proposed durable execution protocol for retries, external effects and worker failure."
 ---
 
-Imagine a worker receives a job, calls an external service and crashes before acknowledging the message. The queue delivers the job again. Did the first call succeed?
+*Technical note — proposed design; not an Internet Standard.*
 
-The queue cannot answer that question. Neither can a database transaction that only covers local state.
+## Abstract
 
-One approach is to give the operation a stable identifier and use it as an idempotency key when calling the external service. If the service supports this contract, a repeated request can return the previous result instead of performing the operation again.
+At-least-once delivery does not imply exactly-once business effects. This note describes a recovery protocol based on durable operation identity, explicit uncertainty and conditional state transitions. It does not assume that arbitrary external services support idempotency.
 
-A transactional outbox addresses a related problem. When a business operation changes local state and needs to publish an event, both the state change and the outbox record can be committed in the same database transaction. A separate publisher reads the outbox and delivers events. Delivery can still happen more than once, so consumers need to handle duplicates.
+## 1. Failure model
 
-A job record might distinguish pending, running, completed and failed states. A lease can allow another worker to recover abandoned work, but a lease expiring does not guarantee the previous worker has stopped. Where concurrent execution would be dangerous, fencing tokens or another mechanism for rejecting stale writers may be necessary.
+A worker receives a job, calls an external service and crashes before recording the response. On redelivery, the system cannot determine from the queue alone whether the external effect occurred.
 
-I would test the boundaries by terminating a worker immediately before and after each durable write and external call. The important question is not simply whether the job eventually finishes. It is whether recovery preserves the intended business outcome.
+Assume processes can stop between any two instructions, messages can be duplicated or delayed, and network requests can succeed remotely while their responses are lost. Durable storage is assumed to provide the documented transaction and durability guarantees.
 
-These problems recur in printing systems, payment workflows, communications and long-running computation. The details differ, but the uncertainty around external side effects remains.
+## 2. State model
+
+```text
+pending -> running -> completed
+              |
+              +----> uncertain -> reconciled -> completed
+              |                  |
+              |                  +-----------> failed
+              +----> retryable -> pending
+```
+
+A job record includes job_id, operation_id, payload fingerprint, attempt, lease expiry, fencing token, state and durable result. The operation identifier is stable across retries. An attempt identifier is not.
+
+The uncertain state represents an external effect whose outcome is not known. Treating it as an ordinary failure can cause duplicate effects.
+
+## 3. Execution protocol
+
+Claim a job using a conditional update that increments its fencing token. Persist the operation identity before invoking an external service. Where the service supports idempotency, send the same operation key and equivalent payload on every retry.
+
+```text
+claim job with conditional update
+persist operation intent
+invoke external service using stable operation key
+if definitive success:
+    conditionally persist result and completed state
+else if definitive non-execution:
+    record retryable or failed state
+else:
+    record uncertain state
+acknowledge delivery after durable state transition
+```
+
+A crash before recording uncertainty still leaves a durable intent that recovery must inspect. A replacement worker should query the external service or repeat the request only under a documented idempotency contract.
+
+## 4. Failure matrix
+
+| Failure point | Recovery |
+|---|---|
+| Before durable intent | Claim again; no external call should have occurred |
+| After intent, before call | Reconcile or invoke under stable key |
+| After remote success, before response | Outcome uncertain; query or idempotent retry |
+| After durable completion, before queue acknowledgement | Redelivery reads completed state |
+| After lease expiry, old worker resumes | Reject stale local writes using fencing token |
+
+Fencing protects only resources that enforce it. An external service that ignores the token can still accept a stale worker's request. Stable operation identity or external coordination is necessary there.
+
+## 5. Transactional outbox
+
+When a local business update must emit an event, write both the update and an outbox row in the same transaction. A publisher sends the row and marks it delivered. A crash between send and mark can produce duplicate delivery.
+
+Consumers can use an inbox table keyed by event identity, committing the deduplication record and local business update together. This does not make arbitrary external side effects transactional.
+
+## 6. Example
+
+A print job is submitted with operation identifier P42. The printer gateway accepts it, but the worker loses the response. Sending a new job identifier may print the document twice. Reusing P42 is safe only if the gateway guarantees deduplication for that key and retains the record long enough.
+
+If the gateway has neither deduplication nor a status query, the system cannot guarantee both automatic completion and absence of duplicates after an ambiguous failure. Escalation or a domain-specific reconciliation procedure is required.
+
+## 7. Operational considerations
+
+Use bounded exponential backoff with jitter for transient failures. Respect service rate limits. Keep retry budgets separate from reconciliation deadlines. Persist the last error and expose uncertain operations to operators.
+
+Idempotency records need retention policies that cover the maximum redelivery and recovery window. Reject reuse of an operation key with a different payload. Avoid logging sensitive request bodies merely to diagnose duplicates.
+
+## 8. Verification
+
+Inject process termination before and after every durable write, remote invocation and acknowledgement. Simulate lost responses, duplicated messages, expired leases and stale workers. Verify that the intended local state is preserved and that external effects obey the service's documented contract.
+
+Measure recovery latency and duplicate attempts separately from duplicate business effects. A test that merely observes eventual job completion is insufficient.
+
+## 9. Scope and references
+
+This protocol applies to transactional printing, payments, communications and long-running computation. It cannot manufacture exactly-once semantics across an external system that offers no suitable coordination mechanism.
+
+- [RFC 9110, section 9.2.2 — Idempotent Methods](https://www.rfc-editor.org/rfc/rfc9110#section-9.2.2).
+- [RFC 9562 — UUIDs](https://www.rfc-editor.org/rfc/rfc9562), for one possible operation identifier format.
