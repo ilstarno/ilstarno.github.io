@@ -81,6 +81,8 @@ pdfShield implements the document capabilities across these standards families. 
 
 ## Competitive engineering
 
+The competitive evaluation also includes PDFium and MuPDF, two established native PDF engines. In our development evaluations, pdfShield outperformed both on the workloads evaluated. These comparisons complement the evaluations against commercial PDF SDKs and document automation platforms.
+
 The engine competes in the PDF SDK category with Apryse and Foxit, while the SaaS addresses document automation and agreement workflows served by DocuSign and PDF Butler.
 
 Our development evaluations found superior document quality compared with Apryse and Foxit for the documents evaluated, alongside generation performance and output-size advantages over DocuSign and PDF Butler. pdfShield combines broad PDF specification coverage with native document generation, processing and embedded OCR.

@@ -28,6 +28,8 @@ But reducing bytes by discarding required fonts, images or interactive features 
 
 ## Commercial comparison
 
+The competitive evaluation also includes PDFium and MuPDF, two established native PDF engines. In our development evaluations, pdfShield outperformed both on the workloads evaluated. These comparisons complement the evaluations against commercial PDF SDKs and document automation platforms.
+
 Our development evaluations found document quality advantages over Apryse and Foxit, and generation performance and output-size advantages over DocuSign and PDF Butler in the workloads evaluated. The native rendering measurements above compare pdfShield build modes; the commercial evaluations address separate workloads.
 
 The enterprise core is already operating in production. Its architecture combines document processing and native generation without requiring a browser process for the rendering pipeline.
