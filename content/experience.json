@@ -180,7 +180,7 @@
   "landscape": {
     "size": 7,
     "resolution": 80,
-    "relief": 1.35,
+    "relief": 1.7,
     "seed": 19,
     "frequency": 0.8,
     "material": "#77736a",
@@ -191,7 +191,7 @@
         6,
         9
       ],
-      "fov": 39
+      "fov": 36
     },
     "points": [
       {
@@ -229,6 +229,36 @@
         "x": 2.5,
         "z": -0.4
       }
-    ]
+    ],
+    "baseDepth": 0.42,
+    "contourCount": 12,
+    "contourColor": "#aaa69a",
+    "contourOpacity": 0.28,
+    "routeWidth": 2.2,
+    "routeSamples": 32,
+    "lighting": {
+      "ambient": 1.15,
+      "key": {
+        "position": [
+          4,
+          8,
+          2
+        ],
+        "intensity": 2.8
+      },
+      "fill": {
+        "position": [
+          -5,
+          3,
+          -4
+        ],
+        "intensity": 0.8
+      }
+    },
+    "pin": {
+      "radius": 0.13,
+      "height": 0.12,
+      "labelHeight": 0.3
+    }
   }
 }

@@ -18,3 +18,12 @@
 .landscape-index h2,.landscape-writing h3{margin:0 0 8px}
 .landscape-index p,.landscape-writing p{color:var(--muted);margin:0}
 @media(max-width:760px){.landscape-hero{display:block;min-height:0;padding-top:36px}.landscape-copy h1{font-size:clamp(40px,10vw,64px)}.landscape-stage{height:clamp(250px,80vw,380px)}.landscape-detail{flex-wrap:wrap}.landscape-index,.landscape-writing{padding-block:36px}}
+
+.landscape-copy a{display:inline-block;padding-block:12px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.landscape-stage{touch-action:pan-y}
+.landscape-stage canvas{touch-action:pan-y!important}
+.landscape-projects button{min-height:44px}
+.landscape-index article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:baseline}
+.landscape-index h2{font-size:clamp(24px,3vw,42px);letter-spacing:-.045em}
+.landscape-index h2 a{text-decoration:none;color:var(--ink)}
+@media(max-width:760px){.landscape-index article{grid-template-columns:1fr;gap:8px}.landscape-copy h1{max-width:100%}.landscape-detail a{min-height:44px}}
