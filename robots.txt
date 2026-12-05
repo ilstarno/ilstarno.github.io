@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ilstarno.github.io/sitemap.xml

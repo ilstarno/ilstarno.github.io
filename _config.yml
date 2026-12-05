@@ -1,0 +1,17 @@
+title: Indrit Zeqiri
+description: Software engineering, enterprise projects and independent work.
+url: https://ilstarno.github.io
+lang: en
+permalink: /blog/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+author:
+  name: Indrit Zeqiri
+social:
+  name: Indrit Zeqiri
+  links:
+    - https://github.com/ilstarno
+    - https://www.linkedin.com/in/indrit-z-3b6b8ba6/
+exclude: [README.md]

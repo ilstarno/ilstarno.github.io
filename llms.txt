@@ -1,0 +1,10 @@
+# Indrit Zeqiri
+
+> Software engineer and architect. Professional experience since 2012.
+
+- [About and career](https://ilstarno.github.io/about/)
+- [Selected work](https://ilstarno.github.io/work/)
+- [Orchestrata](https://ilstarno.github.io/projects/orchestrata/)
+- [Commodo AI](https://ilstarno.github.io/projects/commodo-ai/)
+- [pdfShield](https://ilstarno.github.io/projects/pdfshield/)
+- [Writing](https://ilstarno.github.io/blog/)
