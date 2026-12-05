@@ -1,5 +1,7 @@
 ---
 import {socialKey,socialContext} from '../lib/social.js';
+import ListenDialog from '../components/ListenDialog.jsx';
+import '../components/tools.css';
 import Share from '../components/Share.jsx';
 import '../components/share.css';
 import SectionIcon from '../components/SectionIcon.astro';
@@ -66,7 +68,7 @@ const schema={ '@context':'https://schema.org','@type':paper?'Article':'WebPage'
     <a class="skip" href="#content">Skip to content</a>
     <header>
       <a class="brand" href="/">{site.brand}</a>
-      <div class="header-actions"><Share client:load title={title} url={url.href} description={summary} image={image.href} context={context}/><details class="experience-menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}><SectionIcon label={label}/></a>)}<Tools client:load paper={paper} title={title}/></nav></details></div>
+      <div class="header-actions"><ListenDialog client:load /><Share client:load title={title} url={url.href} description={summary} image={image.href} context={context}/><details class="experience-menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}><SectionIcon label={label}/></a>)}<Tools client:load paper={paper} title={title}/></nav></details></div>
     </header>
     <main id="content"><slot /><div class="page-share"><Share client:load title={title} url={url.href} description={summary} image={image.href} context={context}/></div></main>
     <footer class="site-footer">
