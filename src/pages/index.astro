@@ -14,6 +14,7 @@ const recent=papers().slice(0,6);
    <h1>{home.title}</h1>
    <div><p>{home.intro}</p><a href="#projects">{home.projectsLabel} ↓</a><a href="#research">{home.researchLabel} ↓</a></div>
   </section>
+  <aside class="home-news"><p class="editorial-category">{home.news.label}</p><h2>{home.news.title}</h2><p>{home.news.description}</p><a href={home.news.href}>{home.news.action} ↗</a></aside>
   <section id="projects" class="editorial-projects" aria-label={home.projectsLabel}>
    <h2 class="editorial-section-title">{home.projectsLabel}</h2>
    {home.projects.map((project,i)=><article class={i===0?'editorial-project editorial-feature':'editorial-project'}>

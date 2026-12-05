@@ -29,7 +29,7 @@ test('navy and platinum themes',async({page})=>{
 
 test('brand icons are embedded locally',async({page})=>{await page.goto('/projects/pdfshield/');await expect(page.locator('.brand-mention').filter({hasText:'Salesforce'}).first().locator('svg')).toBeVisible();});
 
-test('document workflow changes output',async({page})=>{await page.goto('/');const flow=page.locator('.editorial-feature .project-flow');await expect(flow).toHaveAttribute('data-ready','true');await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(flow.getByRole('button',{name:'Data',exact:true})).toHaveAttribute('aria-pressed','true');await expect(flow.locator('pre')).toContainText('annualValue');});
+test('document workflow changes output',async({page})=>{await page.goto('/');const flow=page.locator('.editorial-project:has(a[href="/projects/pdfshield/"]) .project-flow');await expect(flow).toHaveAttribute('data-ready','true');await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(flow.getByRole('button',{name:'Data',exact:true})).toHaveAttribute('aria-pressed','true');await expect(flow.locator('pre')).toContainText('annualValue');});
 
 test('workflow examples render real line breaks and valid JSON',async({page})=>{
  await page.goto('/');
@@ -40,14 +40,14 @@ test('workflow examples render real line breaks and valid JSON',async({page})=>{
    const output=await flow.locator('pre').textContent();expect(output).not.toContain('\\n');
   }
  }
- const pdf=page.locator('.editorial-feature .project-flow');
+ const pdf=page.locator('.editorial-project:has(a[href="/projects/pdfshield/"]) .project-flow');
  await pdf.getByRole('button',{name:'Data',exact:true}).click();
  await expect(pdf.locator('pre')).toContainText('annualValue');
  expect(JSON.parse(await pdf.locator('pre').textContent()).annualValue).toBe(12000);
 });
 
 test('workflow examples preserve real line breaks and valid JSON',async({page})=>{
- await page.goto('/');const flow=page.locator('.editorial-feature .project-flow');await expect(flow).toHaveAttribute('data-ready','true');
+ await page.goto('/');const flow=page.locator('.editorial-project:has(a[href="/projects/pdfshield/"]) .project-flow');await expect(flow).toHaveAttribute('data-ready','true');
  const output=flow.locator('pre');expect(await output.textContent()).toContain('\n');expect(await output.textContent()).not.toContain('\\n');
  await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(output).toContainText('annualValue');
  expect(JSON.parse(await output.textContent())).toMatchObject({annualValue:12000,currency:'EUR'});

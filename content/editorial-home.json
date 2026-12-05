@@ -6,6 +6,30 @@
   "allResearch": "All research",
   "projects": [
     {
+      "name": "Commodo AI",
+      "category": "Local intelligence",
+      "description": "Run AI workloads on local hardware, with attention to memory, execution and durable work.",
+      "href": "/projects/commodo-ai/",
+      "steps": [
+        {
+          "title": "Model",
+          "description": "Select a model for local execution.",
+          "example": "Weights: 4 GiB"
+        },
+        {
+          "title": "Memory",
+          "description": "Account for weights, cache and workspace.",
+          "example": "4 + 2 + 1 = 7 GiB"
+        },
+        {
+          "title": "Execution",
+          "description": "Admit the workload only when the budget permits.",
+          "example": "Available: 8 GiB\nRequired: 7 GiB"
+        }
+      ],
+      "detail": "Development milestone: Qwen 3.8 27B and Inkling Mini running on consumer hardware"
+    },
+    {
       "name": "pdfShield",
       "category": "Document infrastructure",
       "description": "Turn documents into data and data into documents. Automate agreements, electronic signatures and agentic contract workflows.",
@@ -59,29 +83,6 @@
       ]
     },
     {
-      "name": "Commodo AI",
-      "category": "Local intelligence",
-      "description": "Run AI workloads on local hardware, with attention to memory, execution and durable work.",
-      "href": "/projects/commodo-ai/",
-      "steps": [
-        {
-          "title": "Model",
-          "description": "Select a model for local execution.",
-          "example": "Weights: 4 GiB"
-        },
-        {
-          "title": "Memory",
-          "description": "Account for weights, cache and workspace.",
-          "example": "4 + 2 + 1 = 7 GiB"
-        },
-        {
-          "title": "Execution",
-          "description": "Admit the workload only when the budget permits.",
-          "example": "Available: 8 GiB\nRequired: 7 GiB"
-        }
-      ]
-    },
-    {
       "name": "ZarkWAF",
       "category": "Application security",
       "description": "HTTP processing and application protection.",
@@ -94,5 +95,12 @@
       "href": "/projects/pgshield/"
     }
   ],
-  "exampleLabel": "Illustrative workflow"
+  "exampleLabel": "Illustrative workflow",
+  "news": {
+    "label": "Commodo AI · Development milestone",
+    "title": "Large AI models. Consumer hardware.",
+    "description": "Commodo AI now reports local execution of Qwen 3.8 27B and Inkling Mini.",
+    "href": "/blog/commodo-consumer-device-models/",
+    "action": "Read the announcement"
+  }
 }
