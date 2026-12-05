@@ -62,5 +62,17 @@
   {
     "name": "Cursor",
     "slug": "cursor"
+  },
+  {
+    "name": "Qwen",
+    "slug": "qwen"
+  },
+  {
+    "name": "Thinking Machines Lab",
+    "slug": "thinkingmachineslab"
+  },
+  {
+    "name": "Inkling Mini",
+    "slug": "thinkingmachineslab"
   }
 ]
