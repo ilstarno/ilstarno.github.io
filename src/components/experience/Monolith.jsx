@@ -54,7 +54,7 @@ function Assembly({ chapter, reduced, drag, onSelect }) {
   return <group ref={root}>{model.layers.map(layer=><Layer key={layer.index} layer={layer} onSelect={onSelect} register={node=>{parts.current[layer.index]=node;}}/>)}</group>;
 }
 
-export default function Monolith(){
+export default function Monolith({activeChapter=0,onNavigate}){
   const chapter=useRef(0);
   const drag=useRef({yaw:0,pitch:0,pointer:null,x:0,y:0});
   const select=index=>{const target=document.querySelector('[data-chapter="'+Math.min(index+1,config.chapters.length)+'"]');target?.scrollIntoView({behavior:reduced?'instant':'smooth',block:'start'});};
@@ -64,29 +64,14 @@ export default function Monolith(){
     const change=()=>setReduced(media.matches);
     change();
     media.addEventListener('change',change);
-    const update=()=>{
-      const center=window.innerHeight*model.motion.viewportFocus;
-      let nearest=Infinity;
-      document.querySelectorAll('[data-chapter]').forEach(element=>{
-        const bounds=element.getBoundingClientRect();
-        const distance=Math.abs(bounds.top+bounds.height/2-center);
-        if(distance<nearest){nearest=distance;chapter.current=Number(element.dataset.chapter);}
-      });
-    };
-    update();
-    window.addEventListener('scroll',update,{passive:true});
-    window.addEventListener('resize',update);
-    return ()=>{
-      media.removeEventListener('change',change);
-      window.removeEventListener('scroll',update);
-      window.removeEventListener('resize',update);
-    };
+    return ()=>media.removeEventListener('change',change);
   },[]);
+  useEffect(()=>{chapter.current=activeChapter;},[activeChapter]);
   return <div style={{width:'100%',height:'100%'}}><Canvas camera={model.camera} dpr={model.pixelRatio} fallback={null} gl={{alpha:true,antialias:true}}>
     <ambientLight intensity={model.lighting.ambient}/>
     <directionalLight {...model.lighting.key}/>
     <directionalLight {...model.lighting.fill}/>
-    <Assembly chapter={chapter} reduced={reduced} drag={drag} onSelect={select}/>
+    <Assembly chapter={chapter} reduced={reduced} drag={drag} onSelect={index=>onNavigate?.(index+1)}/>
     <OrbitControls enablePan={false} enableZoom={false} enableDamping={!reduced} />
   </Canvas></div>;
 }

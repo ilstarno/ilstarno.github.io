@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/prepare.mjs && astro build",
-    "dev": "astro dev"
+    "dev": "astro dev",
+    "test:browser": "playwright test"
   },
   "dependencies": {
     "astro": "^5.0.0",
@@ -17,6 +18,12 @@
     "marked": "^15.0.0",
     "three": "^0.179.0",
     "@react-three/fiber": "^9.3.0",
-    "@react-three/drei": "^10.7.0"
+    "@react-three/drei": "^10.7.0",
+    "gsap": "^3.13.0",
+    "@gsap/react": "^2.1.2",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0"
   }
 }

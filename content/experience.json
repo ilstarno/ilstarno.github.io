@@ -150,7 +150,10 @@
       "viewportFocus": 0.58,
       "pointerSensitivity": 0.009,
       "pitchLimit": 0.65,
-      "dragResponse": 6
+      "dragResponse": 6,
+      "scrollStart": "top center",
+      "scrollEnd": "bottom center",
+      "transitionDuration": 0.65
     },
     "opening": {
       "yaw": 0.35,
@@ -165,7 +168,10 @@
     "menu": "Menu"
   },
   "interaction": {
-    "label": "Explore the model",
-    "hint": "Drag horizontally to turn the model. Select a layer to explore its project."
+    "label": "Explore projects",
+    "previous": "Previous project",
+    "next": "Next project",
+    "reset": "Reset view",
+    "hint": "Drag to rotate. Select a module to explore."
   }
 }

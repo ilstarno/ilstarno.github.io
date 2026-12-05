@@ -47,3 +47,11 @@ body.experience-page { margin:0; background:var(--experience-background); color:
 .experience-page .opening{padding-top:12px;padding-bottom:48px;}
 }
 .experience-object{contain:layout paint;}
+
+.experience-interactive{position:relative;width:100%;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;}
+.experience-interactive .experience-canvas{position:relative;inset:auto;min-height:0;overflow:hidden;}
+.experience-controls{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 12px;}
+.experience-controls button{display:grid;place-items:center;min-width:44px;min-height:44px;background:transparent;color:var(--ink);border:1px solid var(--line);cursor:pointer;}
+.experience-controls button:disabled{opacity:.4;cursor:default;}
+.experience-controls span{font-size:13px;max-width:45%;text-align:center;}
+@media(max-width:760px){.experience-page .experience-visual{height:clamp(260px,45svh,390px);}}

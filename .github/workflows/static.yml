@@ -1,7 +1,7 @@
 name: Static publication
 on:
   push:
-    branches: [react-static, homepage-experience, main]
+    branches: [react-static, homepage-experience, experience-validation, main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,6 +18,13 @@ jobs:
       - run: npm install
       - run: npm run build
       - run: node scripts/check.mjs
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-validation
+          path: test-results/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
