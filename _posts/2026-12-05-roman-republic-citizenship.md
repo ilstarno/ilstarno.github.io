@@ -7,30 +7,26 @@ topic: History
 archive_order: 52
 ---
 
-In the second century BCE, the Greek historian Polybius tried to explain how Rome had become the dominant power of the Mediterranean. His answer was not confined to its legions. He examined the institutions that governed the people who supplied those legions, paid for campaigns and elected commanders.
+The Roman Republic presents a constitutional paradox: it extended citizenship across Italy without creating a representative legislature distributed across Italy. The legal community grew geographically, but the principal assemblies remained tied to Rome. This distinction offers a more revealing starting point than asking whether Rome was a democracy.
 
-## Who governed Rome?
+## The citizen and the institution
 
-The Republic did not possess a single written constitution in the modern sense. Its institutions developed through laws, precedent and conflict. Two consuls normally held office for a year. The Senate exercised considerable influence over finance and foreign affairs. Assemblies elected magistrates and passed laws. Tribunes of the plebs could intervene against certain official actions.
+Polybius, writing in the second century BCE, describes consuls, Senate and popular assemblies as components of a mixed constitution (Histories VI.11–18). His account explains how powers could constrain one another. It does not establish that every citizen had an equal practical opportunity to exercise those powers.
 
-Polybius interpreted these arrangements as a combination of monarchy, aristocracy and popular government. His account in Histories VI.11–18 is indispensable, but it is also an interpretation of Rome through Greek political theory.
+Adult male citizens could participate in assemblies, which voted through groups rather than a single undifferentiated electorate. Wealth and the organization of voting groups affected influence. Women could possess citizenship without voting rights; enslaved people were excluded while enslaved. Legal status, political participation and social power must therefore be examined separately.
 
-## Rights were not equal power
+## The geography of a right
 
-Roman citizenship provided important legal advantages, including rights relating to marriage, property and legal proceedings, subject to period and status. Adult male citizens could participate in assemblies. Roman women could possess citizenship but could not vote or hold the ordinary political magistracies. Enslaved people were excluded from citizenship while enslaved.
+Consider two otherwise eligible citizens, one living near the Forum and another living far from Rome. The formal right to participate may be similar, but the cost of exercising it differs. Travel requires time and resources. The distinction is analytical rather than a quantified estimate of ancient turnout: the surviving evidence does not support a precise calculation for the whole Republic.
 
-Voting itself was organized through groups rather than a single count of individual votes. Wealth and the organization of the assemblies affected political influence. Participation also required physical presence, a growing difficulty as the citizen body expanded geographically.
+The Social War of 91–88 BCE made the contradiction between Italian military obligations and political exclusion impossible to ignore. Citizenship legislation extended membership to much of Italy. It addressed exclusion from legal status, but did not automatically remove the geographic barriers to assembly participation.
 
-The Republic was therefore neither a modern representative democracy nor simply a government without popular participation.
+## What Polybius cannot settle
 
-## Citizenship and the Italian allies
+Polybius's constitutional analysis belongs to the middle Republic. Cicero's speeches belong to a later political world. Reading the two as descriptions of an unchanged system obscures the consequences of territorial expansion.
 
-Rome's Italian allies supplied soldiers without necessarily enjoying Roman political rights. The Social War of 91–88 BCE exposed the tension between military obligations and exclusion from the citizen body. Legislation during the conflict extended citizenship to much of Italy.
+The argument here is not that citizenship expansion caused the Republic's collapse. Military command, competition among elites, violence, wealth and provincial administration also mattered. Rather, the expansion exposes a structural question: how can institutions organized around a city govern a political community that has become much larger than that city?
 
-This expansion transformed the relationship between the city of Rome and its territories. Institutions designed around assemblies in one city had to accommodate a much larger political community.
+The Roman example is valuable precisely because legal inclusion and effective political participation need not advance at the same speed.
 
-## Reading the evidence
-
-Polybius describes the distribution of authority in the middle Republic. Cicero's speeches and letters illuminate a later period of political conflict. Neither should be treated as a timeless description of every Roman citizen's experience.
-
-Sources: [Polybius, Histories VI](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6%2A.html); T. Corey Brennan, [Power and Process under the Republican Constitution](https://doi.org/10.1017/CCO9781139424783.006); [Fordham Ancient History Sourcebook, Roman law](https://sourcebooks.fordham.edu/ancient/asbook-law.asp).
+Sources: [Polybius, Histories VI](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6%2A.html); Cicero, speeches and letters; [Fordham Ancient History Sourcebook, Roman law](https://sourcebooks.fordham.edu/ancient/asbook-law.asp).

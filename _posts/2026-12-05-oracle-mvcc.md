@@ -7,22 +7,28 @@ topic: "Databases"
 archive_order: 64
 ---
 
-Oracle Database provides multiversion read consistency. Under the default READ COMMITTED isolation level, a query sees a consistent view of committed data as of the beginning of that statement. A later statement in the same transaction may see newer committed changes.
+A consistent database query can still lead to an inconsistent business decision. This distinction matters more than the familiar description of Oracle's multiversion concurrency control.
 
-## An example with two sessions
+## Two correct reads, one incorrect outcome
 
-Session A starts a query. Session B updates a row and commits while A is still reading. A must not simply combine old and new versions of rows in a way that violates its statement snapshot. Oracle can use undo information to reconstruct an appropriate earlier version.
+Consider a service with capacity for ten reservations. Nine already exist. Two sessions independently count the reservations and each observes nine. Both insert a different reservation and commit. The final count is eleven.
 
-System change numbers (SCNs) provide a logical ordering mechanism for database changes. They should not be confused with ordinary wall-clock timestamps.
+Under READ COMMITTED, each count can be a perfectly consistent statement snapshot. The failure is not a corrupted read. It is an invariant that the application never protected.
 
-## Undo is a finite resource
+A possible design is to maintain a capacity row and atomically update it only when remaining capacity is positive, then insert the reservation in the same transaction. Alternatively, serialize decisions through a suitable lock. The exact design depends on the data model and contention. A unique constraint on reservation IDs alone cannot enforce a maximum count.
 
-A long-running query may need old versions while concurrent transactions generate new undo. If required undo is no longer available, a query can fail with ORA-01555, snapshot too old. The appropriate remedy depends on workload, undo configuration and query behavior.
+## Historical visibility has a cost
 
-Increasing retention is not a substitute for understanding how long queries run and how much undo concurrent transactions generate.
+Oracle uses undo to reconstruct versions consistent with a statement's snapshot. SCNs provide logical ordering; they are not ordinary wall-clock timestamps. Long queries may require undo generated much earlier than their current read position.
 
-## Isolation is not business correctness
+For a hypothetical workload generating 8 MiB of undo per second, a thirty-minute query overlaps 14,400 MiB of undo generation. This is not a sizing formula: actual retention requirements depend on which blocks are changed, reuse, configuration and concurrent activity. It does demonstrate why a retention setting cannot be evaluated independently of workload.
 
-Statement consistency does not guarantee that a multi-statement business decision remains valid under concurrent updates. Constraints, locking, transaction design and retry behavior still matter.
+ORA-01555 is therefore worth investigating as a relationship between query duration and historical-version availability, rather than treating it as an isolated error code.
 
-Sources: [Oracle Database Concepts: Data Concurrency and Consistency](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/data-concurrency-and-consistency.html).
+## What should be tested
+
+Run concurrent transactions against the actual business invariant. Record the isolation level, statement order, commit outcomes and final state. Repeat with the proposed locking or atomic-update design. Separately measure undo generation and long-query behavior.
+
+A database provides mechanisms for consistency. The application must specify what consistency means for its business operations.
+
+Source: [Oracle Database Concepts: Data Concurrency and Consistency](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/data-concurrency-and-consistency.html). The reservation and undo examples are analytical fixtures.

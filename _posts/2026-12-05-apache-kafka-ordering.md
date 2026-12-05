@@ -7,22 +7,34 @@ topic: "Distributed systems"
 archive_order: 63
 ---
 
-Apache Kafka stores records in partitioned logs. Each partition has an ordered sequence of offsets. A topic containing several partitions does not provide a single global order across those partitions.
+The most dangerous interpretation of exactly-once processing is that it describes a business outcome. It describes a guarantee within a specified transactional boundary. Confusing the two can turn a perfectly functioning messaging system into a source of duplicate financial transactions.
 
-## Choosing a key
+## A payment is not an offset
 
-Consider a payment workflow with events keyed by account identifier. Routing the same account consistently to one partition can preserve its partition order. Different accounts may be processed independently. Changing the partitioning strategy or partition count can alter routing, so key stability must be considered explicitly.
+Suppose an account has a balance of 100 and an event credits it by 20. Kafka delivers the event at offset 42. The consumer commits the Oracle transaction but dies before committing its offset. On replay, the balance becomes 140 instead of 120 if the operation is repeated blindly.
 
-## Offsets and external effects
+The broker has not violated its contract. The consumer has failed to define the identity of the business operation independently of its transport.
 
-Suppose a consumer reads a record, writes to Oracle and crashes before committing its offset. After restart the record may be delivered again. If the database operation is not idempotent, the external effect can occur twice.
+A stronger design gives each payment a stable identifier and records it under a unique constraint in the same transaction as the balance change. The consumer acknowledges the offset only after that transaction commits. Replaying the event must then produce the same durable business state, not another credit.
 
-Committing the offset before the database write creates the opposite risk: a crash can leave the effect missing. Neither ordering alone solves the atomicity problem across two independent systems.
+| Failure boundary | Expected outcome |
+|---|---|
+| Before database commit | Replay applies the credit |
+| After database commit, before offset commit | Replay detects the existing payment |
+| After both commits | Normal continuation |
 
-A durable event identifier with a unique constraint, recorded in the same database transaction as the business change, is one possible solution. Its retention and concurrency behavior must match the replay requirements.
+This design assumes the event identifier remains stable across retries and that deduplication records survive the relevant replay horizon. A duplicate identifier with a different payload should be treated as a conflict, not silently accepted.
 
-## Transactions and scope
+## Ordering is a business decision
 
-Kafka transactions can atomically publish records and commit consumed offsets within Kafka, when configured and used correctly. This does not automatically make arbitrary external database writes exactly once.
+Kafka guarantees ordering within a partition, not across a topic. Keying records by account may be appropriate for account-level operations, but a transfer involving two accounts exposes the limits of that model. Partition ordering cannot replace the database transaction that preserves the transfer invariant.
 
-Sources: [Apache Kafka documentation](https://kafka.apache.org/documentation/), design sections on message delivery semantics and transactions.
+Increasing partition count can also change key routing. A migration needs an explicit boundary between the old and new routing arrangements if uninterrupted per-key ordering matters.
+
+## Where exactly-once belongs
+
+Kafka transactions can combine consumed offsets and produced Kafka records within Kafka's transactional mechanism. External effects require their own coordination or idempotency contract.
+
+The architecture should therefore begin with the invariant that must survive a crash, not with a broker feature checklist. Test the failure boundaries above before discussing throughput. A system that processes a million messages quickly but cannot establish whether a payment happened once has optimized the wrong quantity.
+
+Sources: [Apache Kafka documentation](https://kafka.apache.org/documentation/), message delivery semantics and transactions. The payment scenario and failure matrix are illustrative engineering analysis, not measured production results.

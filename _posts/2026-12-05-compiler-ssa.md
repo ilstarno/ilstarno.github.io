@@ -7,9 +7,9 @@ topic: "Compilers"
 archive_order: 61
 ---
 
-A compiler cannot safely replace an expression simply because a similar expression appears earlier in the source. It must establish that the values reaching the expression are equivalent. Static single assignment (SSA) makes this question more explicit by assigning each intermediate variable exactly once.
+The value of SSA is not that it makes intermediate code look tidy. It changes the cost of establishing why an optimization is legal. That distinction is important when designing a compiler: a representation should make the facts required by its consumers cheap to recover.
 
-Consider a conditional that assigns x either 10 or 20, then returns x + 1. In SSA the two branches define x1 and x2. A phi instruction at their join selects the value associated with the incoming control-flow edge.
+Consider two branches producing 10 and 20, followed by an addition of one.
 
 ```llvm
 entry:
@@ -24,16 +24,18 @@ join:
   ret i32 %result
 ```
 
-## Dominance and correctness
+The phi node exposes the dependency on the incoming control-flow edge. A transformation could move the addition into both predecessors, producing 11 and 21. That removes the addition at the join but may duplicate work in more complicated examples. Whether it is profitable depends on subsequent simplification and target costs.
 
-A definition dominates a use if every path from the entry to that use passes through the definition, with special edge semantics for phi operands. This property makes many data-flow analyses simpler. SSA does not eliminate aliasing: a store through one pointer may affect a load through another. Memory dependence still requires analysis.
+## Representation is not proof of every property
 
-Constant propagation, dead-code elimination and common-subexpression elimination benefit from explicit def-use chains. However, an optimization must respect language semantics, including overflow rules, exceptions and observable memory effects.
+SSA establishes unique definitions for values. Dominance constrains their uses. Neither establishes that two loads through different pointers return the same value. Memory aliasing and observable effects require separate reasoning.
 
-## From representation to machine code
+This is why an intermediate representation needs a precise semantic contract. If an optimizer assumes overflow cannot occur, that assumption must follow from the language or explicit IR semantics, not from the convenience of the transformation.
 
-SSA is not a physical register allocation strategy. A processor has a finite register set. During lowering, phi nodes must be resolved into appropriate copies or equivalent operations, and register allocation may introduce spills. A transformation that reduces intermediate instruction count can still increase register pressure.
+## A useful experiment
 
-The interesting engineering question is not whether SSA is useful, but how a compiler preserves correctness while moving between representations with different constraints.
+Compile a branch-heavy function with and without a transformation that hoists or duplicates computations. Compare IR instruction count, generated machine instructions, register spills and execution time for different input distributions. A reduction in IR instructions is not sufficient evidence of improvement.
 
-Sources: [LLVM Language Reference](https://llvm.org/docs/LangRef.html#phi-instruction); Cytron et al., Efficiently Computing Static Single Assignment Form and the Control Dependence Graph, ACM TOPLAS 13(4), 1991, [DOI](https://doi.org/10.1145/115372.115320).
+The broader design principle is to choose representations that expose invariants without hiding costs. SSA makes value dependencies explicit; lowering and register allocation reveal constraints that SSA deliberately abstracts away. A compiler must respect both.
+
+Sources: [LLVM Language Reference](https://llvm.org/docs/LangRef.html#phi-instruction); Cytron et al., ACM TOPLAS 13(4), 1991, [DOI](https://doi.org/10.1145/115372.115320). The experiment is a proposed reproducible comparison, not a reported benchmark.
