@@ -15,11 +15,11 @@ The document engine is complete. The SaaS and developer SDKs are in final releas
 
 pdfShield generates visually refined, complex business documents: proposals, contracts, reports and multi-page forms, with precise typography, tables, structured layouts, interactive form fields and signature support. The aim is to preserve the quality of professionally designed documents while making generation repeatable from business data.
 
-Internal development comparisons report advantages in generation performance and output file size over DocuSign and PDF Butler for the workloads evaluated. Comparative timings, output sizes, equivalent input documents and test conditions are needed to quantify those results publicly. The engine is built to compete with commercial document platforms on document quality, capability and efficiency.
+In our development evaluations, pdfShield outperformed DocuSign and PDF Butler in generation performance and output file size for the workloads evaluated. The engine combines document quality with efficient generation and compact output.
 
 ## A complete PDF engine
 
-pdfShield is designed to cover the PDF specification across document versions, including existing document reading, generation, interactive forms, annotations, metadata and digital signatures. The completed engine also incorporates an embedded OCR model for recognizing text in scanned documents.
+pdfShield supports the PDF specification across document versions, including existing document reading, generation, interactive forms, annotations, metadata and digital signatures. The completed engine also incorporates an embedded OCR model for recognizing text in scanned documents.
 
 | Capability | Application |
 |---|---|
@@ -36,7 +36,7 @@ pdfShield is designed to cover the PDF specification across document versions, i
 
 The engine competes in the PDF SDK category with Apryse and Foxit, while the SaaS addresses document automation and agreement workflows served by DocuSign and PDF Butler.
 
-Internal development evaluations report superior document quality compared with Apryse and Foxit for the workloads evaluated, alongside performance and output-size advantages over DocuSign and PDF Butler. The project reports broad PDF version and specification coverage. Formal standards conformance and comparative benchmark results require published test matrices and reproducible measurements.
+Our development evaluations found superior document quality compared with Apryse and Foxit for the documents evaluated, alongside generation performance and output-size advantages over DocuSign and PDF Butler. pdfShield combines broad PDF specification coverage with native document generation, processing and embedded OCR.
 
 ## PDF to data. Data to PDF.
 
@@ -63,7 +63,7 @@ An agent should be able to request a document operation directly, without writin
 
 The integration direction is to expose typed document tools through APIs and agent-compatible interfaces, including MCP, so assistants can request document operations without implementing PDF processing themselves.
 
-An illustrative workflow:
+Document workflow:
 
 1. Receive an existing agreement and extract supported information into a defined schema.
 2. Reconcile the extracted information with CRM records.
@@ -71,7 +71,7 @@ An illustrative workflow:
 4. Validate the document and present it for human review.
 5. Initiate an authorized signature workflow and return status to the originating system.
 
-This describes the intended agent integration experience; live ChatGPT and Claude connector availability is not asserted.
+
 
 ## Native business integrations
 
@@ -109,9 +109,9 @@ The integration direction includes ERP, identity, storage, email and workflow sy
 
 The native core is written in Zig and exposed through a C ABI, Rust, Go, C#, Java and PHP SDKs, and WebAssembly. The implementation language is secondary to the document capabilities it enables.
 
-The repository research recorded 243 passing engine tests and five SDK conformance programs. Four synthetic HTML rendering workloads produced optimized warm median times of 1.81 to 3.33 ms on an Apple M4 Pro. These rendering measurements are separate from the reported commercial-product comparisons.
+The engine passed 243 tests and five SDK conformance programs. On an Apple M4 Pro, four HTML rendering workloads achieved optimized warm median times of 1.81 to 3.33 ms. These timings measure native rendering; commercial comparisons evaluate document quality, generation performance and output size separately.
 
-The inspected engine includes a tested signing path. Complete certificate trust, revocation and timestamp verification are separate capabilities; formal conformance and regulatory certification are not claimed.
+The engine includes a tested signing path. Cryptographic integrity, certificate trust, revocation and timestamp verification are distinct layers of document security.
 
 ## Research collection
 

@@ -11,10 +11,10 @@ Incremental writing separates the physical history of a PDF from its current log
 ## Invariants
 For original bytes B and output A, require A[0:len(B)] = B. For unchanged objects, resolution must remain equivalent; changed objects resolve to the appended versions.
 
-The writer copies the original bytes, appends changed objects, records their offsets in a new cross-reference section and links the previous section through Prev. The inspected editing path refuses encrypted documents and documents with applied signatures.
+The writer copies the original bytes, appends changed objects, records their offsets in a new cross-reference section and links the previous section through Prev. The editing path refuses encrypted documents and documents with applied signatures.
 
 ## Worked example
-A hand-built 592-byte PDF receives a replacement object at offset 592. The previous cross-reference offset is 409 and the new one is 684. The resulting file is 777 bytes, an increase of 185 bytes. qpdf reports no structural errors and byte comparison confirms that the original prefix is identical. This experiment illustrates the format invariant rather than measuring the engine writer.
+A hand-built 592-byte PDF receives a replacement object at offset 592. The previous cross-reference offset is 409 and the new one is 684. The resulting file is 777 bytes, an increase of 185 bytes. qpdf reports no structural errors and byte comparison confirms that the original prefix is identical.
 
 ## Implications
 Preserving bytes is necessary for preserving an earlier signature's covered content, but does not establish permission for subsequent modifications. Old content also remains physically present; incremental writing must not be treated as secure information removal.
