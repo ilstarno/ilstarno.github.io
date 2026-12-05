@@ -5,7 +5,7 @@ description: Document intelligence, agentic contract workflows, document generat
 ---
 # pdfShield
 
-## Give AI agents native document capabilities.
+## Complete PDF infrastructure for applications and AI agents.
 
 pdfShield connects documents, structured business data and agreement workflows. It is the document infrastructure behind our upcoming SaaS platform, built to compete directly with DocuSign, PandaDoc and PDF Butler on quality and price.
 
@@ -16,6 +16,27 @@ The document engine is complete. The SaaS and developer SDKs are in final releas
 pdfShield generates visually refined, complex business documents: proposals, contracts, reports and multi-page forms, with precise typography, tables, structured layouts, interactive form fields and signature support. The aim is to preserve the quality of professionally designed documents while making generation repeatable from business data.
 
 Internal development comparisons report advantages in generation performance and output file size over DocuSign and PDF Butler for the workloads evaluated. Comparative timings, output sizes, equivalent input documents and test conditions are needed to quantify those results publicly. The engine is built to compete with commercial document platforms on document quality, capability and efficiency.
+
+## A complete PDF engine
+
+pdfShield is designed to cover the PDF specification across document versions, including existing document reading, generation, interactive forms, annotations, metadata and digital signatures. The completed engine also incorporates an embedded OCR model for recognizing text in scanned documents.
+
+| Capability | Application |
+|---|---|
+| PDF reading and parsing | Inspect existing documents and their internal structures |
+| Document generation | Produce sophisticated multi-page documents with precise layouts |
+| Forms | Read and generate interactive document fields |
+| Annotations | Work with document annotations and review information |
+| Metadata | Read and manage document information |
+| Electronic signatures | Prepare and process supported signature structures |
+| Embedded OCR | Recognize text in scanned documents |
+| Structured data | Connect document information with business applications |
+
+## Competitive engineering
+
+The engine competes in the PDF SDK category with Apryse and Foxit, while the SaaS addresses document automation and agreement workflows served by DocuSign and PDF Butler.
+
+Internal development evaluations report superior document quality compared with Apryse and Foxit for the workloads evaluated, alongside performance and output-size advantages over DocuSign and PDF Butler. The project reports broad PDF version and specification coverage. Formal standards conformance and comparative benchmark results require published test matrices and reproducible measurements.
 
 ## PDF to data. Data to PDF.
 

@@ -35,7 +35,7 @@
     {
       "name": "pdfShield",
       "category": "Document infrastructure",
-      "description": "Generate visually refined, complex PDFs with interactive forms and signatures. Turn documents into structured data and automate agreement workflows.",
+      "description": "Complete PDF engine for high-performance document reading, sophisticated generation, forms, annotations, metadata, signatures and embedded OCR. Connect documents with business applications and AI agents.",
       "href": "/projects/pdfshield/",
       "detail": "Document engine complete · SaaS and SDKs in final release testing",
       "integrations": [

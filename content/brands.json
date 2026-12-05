@@ -138,5 +138,13 @@
   {
     "name": "LinkedIn",
     "slug": "linkedin"
+  },
+  {
+    "name": "Apryse",
+    "slug": "apryse"
+  },
+  {
+    "name": "Foxit",
+    "slug": "foxit"
   }
 ]
