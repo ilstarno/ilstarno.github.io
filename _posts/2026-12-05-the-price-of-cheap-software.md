@@ -7,28 +7,28 @@ topic: "Economics"
 archive_order: 44
 ---
 
-A software license can be inexpensive while the system it enables is costly. Conversely, an expensive product may save money if it replaces substantial operational work. Comparing purchase prices alone confuses a component of cost with the cost of an activity.
+Software procurement often compares the only cost that is easy to quote: the license. The costs that determine whether a system remains useful are distributed across departments, budgets and future decisions. This makes the apparent precision of a license comparison misleading.
 
-## A small accounting model
+## The unit of comparison
 
-Consider an illustrative application that costs 100 units per month and requires ten hours of manual reconciliation. Another costs 300 units and requires one hour. If an hour of reconciliation costs 30 units, the first arrangement costs 400 units and the second 330, before considering errors or migration.
+Suppose one product costs 100 units per month and requires ten hours of reconciliation. Another costs 300 and requires one hour. At 30 units per hour, the respective monthly resource costs are 400 and 330. The more expensive license becomes the cheaper process.
 
-The calculation is intentionally simple. Real organizations have fixed costs, varying workloads and employees whose time cannot always be converted directly into cash savings. The important point is that the unit of comparison should be the completed business process.
+The break-even labor valuation is 200 divided by nine, approximately 22.22 units per hour. Below that threshold the first option wins under these assumptions; above it the second wins. Neither calculation establishes cash savings unless the organization can actually reduce expenditure or redirect the recovered capacity to useful work.
 
-## The cost of change
+This distinction matters when suppliers advertise hours saved as money saved. Capacity, avoided expenditure and additional revenue are different economic outcomes.
 
-A system that is cheap to acquire may be expensive to modify. Its data model may not match the business. Its integrations may require specialist consultants. A change to a contract template may require a new development cycle.
+## The option to change
 
-These costs are difficult to estimate before purchase because they depend on future requirements. One way to reduce uncertainty is to test a representative change during evaluation rather than only testing the initial setup.
+A procurement evaluation should include a representative change: introduce a new business rule, modify a document template and export the resulting records. Measure the time and external dependencies involved. A product that looks inexpensive in its initial configuration may impose substantial costs on every subsequent change.
 
-Ask a supplier to add a new field, change a workflow and export the resulting data. The effort involved reveals something about the architecture that a polished demonstration may conceal.
+Exit costs deserve the same treatment. If an alternative system can import only customer names but not contractual history, audit evidence or workflow state, the apparent ability to export data is incomplete.
 
-## Building versus buying
+## When building is rational
 
-Building software internally is not automatically cheaper. It creates an obligation to maintain security, documentation, compatibility and operational support. Buying software transfers some of those obligations, but not all of them.
+Internal development creates maintenance obligations. It is not justified simply because an existing license is expensive. The comparison must include security, support, migration, operational risk and the opportunity cost of engineering time.
 
-The sensible boundary depends on whether a capability is central to the business and whether the organization can maintain it. A generic payroll system may be a poor candidate for reinvention. A specialized planning process that determines the company's competitive advantage may deserve different treatment.
+A specialized planning capability that directly affects operating margins may justify ownership; a commodity administrative function may not. The decision should be made at the level of a capability, not as an ideological choice between buying and building.
 
-The objective is not to minimize spending on software. It is to obtain useful, dependable capabilities at a cost the business can sustain.
+A useful procurement model therefore compares the cost of operating, changing and leaving each alternative over the same time horizon. It should also show which assumptions would reverse the decision. A single total with no sensitivity analysis offers more certainty than the evidence supports.
 
-A procurement decision should therefore include the price of leaving, the price of changing and the price of failure, not only the price of entering.
+The figures above are hypothetical and do not represent any customer's commercial arrangements.

@@ -7,30 +7,28 @@ topic: "Science"
 archive_order: 42
 ---
 
-A demonstration answers the question of whether something can happen under a chosen set of conditions. An experiment tries to determine what those conditions mean. The distinction is particularly important when a result is intended to support a general claim.
+An experiment becomes particularly valuable when it can distinguish between explanations that would otherwise produce the same attractive demonstration. This is a stronger standard than asking whether an experiment confirms an expectation.
 
-A program that processes one document quickly may be an impressive demonstration. To establish that its parser is faster than another parser, one must define the documents, hardware, operations and measurement procedure. To establish that it is correct requires a different set of tests.
+## Two explanations for one result
 
-## The importance of a negative result
+Suppose a parser processes a document in half the time after a change. One explanation is that the parsing algorithm improved. Another is that the new implementation reused cached data while the old implementation read from storage. Both explanations are consistent with the observed timing.
 
-Suppose an optimization reduces execution time on a small input but increases it on a large one. Reporting only the small input creates a simple story. Reporting both results creates a more useful question: which property of the input changes the outcome?
+To distinguish them, compare cold and warm runs separately, control the input and verify that both implementations perform equivalent work. If the advantage disappears in cold runs, that is not automatically a failed optimization. It is evidence that the original explanation was incomplete.
 
-Perhaps the optimization improves locality until a working set exceeds a cache. Perhaps an allocation cost becomes dominant. The negative result helps locate the boundary of the explanation.
+A benchmark should specify in advance which observations would contradict its claim. Otherwise, an unexpected result can always be explained away after the event.
 
-An experiment that contradicts an expectation is not automatically a good experiment. It may contain a measurement error. But it is an opportunity to inspect the assumptions that produced the expectation.
+## The median can hide the user
 
-## Measurement changes the object
+Consider an illustrative set of 100 requests: 99 take 10 ms and one takes 2,000 ms. The median is 10 ms, while the mean is 29.9 ms. Neither statistic alone describes the experience of the unlucky request.
 
-Measuring a system can change its behavior. Logging adds work, instrumentation consumes memory and timing a cold process measures something different from timing a warmed process. Even the choice of a statistic matters: a median describes a typical observation, while a high percentile may better represent the experience of a user encountering an occasional delay.
+A performance report should choose statistics according to the question being asked. Typical throughput, interactive responsiveness and worst-case resource consumption are distinct concerns. Instrumentation itself may alter timing and memory behavior, so its cost should also be considered.
 
-A responsible report describes what was measured and what was not. This is not a ceremonial disclaimer. It allows another person to decide whether the result applies to a different situation.
+## From engineering to public reasoning
 
-## Scientific habits outside laboratories
+The same distinction between observation and explanation matters outside software. If an economic indicator improves after a policy change, the temporal sequence is evidence of sequence, not sufficient evidence of causation. Other policies, demographic changes and external economic conditions may also contribute.
 
-The same habits are useful in public discussion. A policy followed by an improvement does not by itself establish that the policy caused the improvement. Other conditions may have changed. A comparison group, a plausible mechanism and alternative explanations matter.
+Controlled experiments are not always possible. Historical and observational evidence can still support useful conclusions when competing explanations are examined and uncertainty is acknowledged.
 
-Not every decision can wait for a controlled experiment. Governments, businesses and individuals often act with incomplete information. The useful scientific habit is to distinguish what is observed from what is inferred, and to remain willing to revise the inference.
+The intellectual value of a negative result is that it can reduce the space of plausible explanations. A culture that rewards only successful demonstrations loses precisely that information.
 
-Certainty is pleasant. A result that survives an attempt to disprove it is more valuable.
-
-Further reading: [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/).
+Further reading: [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/). The parser and latency examples are hypothetical.

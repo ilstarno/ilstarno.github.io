@@ -7,34 +7,33 @@ topic: "Technology"
 archive_order: 39
 ---
 
-Buying a tool once and paying for access to a service are different arrangements. Both can be sensible. A service that continuously operates infrastructure, maintains security and delivers new information has continuing costs. A program that performs a calculation on hardware already owned by its user has a different economic structure.
+The distinction between owning a document and controlling the ability to read it has become increasingly important. A file stored on a personal computer may still depend on a remote authorization service, a proprietary interpreter or a subscription that has expired.
 
-The trouble begins when the distinction becomes difficult to see.
+## A practical ownership test
 
-## The network as a dependency
+Imagine a supplier disappears tomorrow. Can the customer open existing documents, export their contents and continue essential work? These are separate questions. A downloadable file is insufficient if its interpretation depends on an unavailable service. An export is insufficient if it omits relationships, attachments or audit history.
 
-Imagine a document editor whose files are stored locally but whose ability to open them depends on a remote authorization service. The file belongs to the user in one sense. In another sense, the ability to use it belongs to the operator of the service.
+This suggests a practical evaluation of software independence:
 
-There may be legitimate reasons for the arrangement: license enforcement, collaboration or centralized administration. Yet the dependency deserves to be explicit. If the service disappears, the user should know whether the document remains accessible.
+- Can existing work be accessed without contacting the supplier?
+- Can data be interpreted through a documented format?
+- Can essential operations be transferred to another implementation?
+- Can the system be recovered from a backup without the original operator?
 
-The same question applies to AI. A remote model can offer capabilities beyond those of a consumer computer. A local model can provide predictable access without a network connection. Neither arrangement is inherently superior for every task.
+Not every product needs to satisfy every condition. A live information service necessarily depends on continuing access to information. A local document transformation has a different dependency structure.
 
-## Ownership is not free maintenance
+## Local AI and the economics of control
 
-Local software shifts responsibilities. Someone must maintain the device, install updates, manage storage and protect data. An organization with hundreds of computers may reasonably prefer a managed service to maintaining an equivalent local system.
+A remote model can offer capabilities that exceed consumer hardware. A local model can reduce dependence on connectivity and external authorization. But local execution has costs: memory, energy, updates, hardware replacement and responsibility for security.
 
-A meaningful choice therefore requires more than the availability of a downloadable binary. It requires documentation, portable data formats, an update policy and a way to recover when hardware fails.
+The meaningful comparison is not local versus remote in the abstract. It is whether a particular workload benefits from retaining local control, and whether its quality and latency requirements can be met on the available hardware.
 
-Open source helps with some of these problems, but a license alone does not create a sustainable maintenance community. Software can be legally available and practically impossible to operate.
+This is one reason to distinguish model ownership, runtime ownership and data ownership. A locally installed runtime may still require a remotely hosted model; a downloaded model may have restrictive licensing; an open-source runtime may be difficult to maintain.
 
-## An exit is a feature
+## Competition through portability
 
-A useful way to evaluate software is to ask how a customer leaves. Can the data be exported in a documented format? Can an alternative application interpret it? Does the user retain access to previous work after a subscription ends?
+A service that retains customers because it remains useful has a different incentive structure from one that retains them because departure is technically difficult. Documented data contracts and migration procedures reduce the latter dependency.
 
-These questions are often treated as procurement details. They are architectural questions. A system built around stable data contracts can make migration less painful than one whose internal representation is inseparable from its service.
-
-Competition works better when switching is possible. A vendor that earns continued use through reliability and useful improvements has a different relationship with its customers from one that depends on the difficulty of departure.
-
-The objective is not to eliminate services. It is to preserve the possibility of choosing them.
+Software freedom does not eliminate maintenance costs. It creates options for deciding who bears them. The most useful measure of independence is therefore not whether a product is called local, open or cloud-based, but which essential capabilities survive the loss of a supplier.
 
 Further reading: [GNU, What is free software?](https://www.gnu.org/philosophy/free-sw.html).

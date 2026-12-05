@@ -7,32 +7,34 @@ topic: "Technology"
 archive_order: 37
 ---
 
-A compiler offers a useful distinction between a program that is grammatically acceptable and a program that does what its author intended. The first property is largely mechanical. The second depends on a description of the world outside the program. A perfectly typed application can calculate the wrong tax, assign the wrong employee to a shift or authorize a payment that should have been refused.
+Automatic code generation changes the economics of software development, but it does not remove the cost of establishing correctness. In some circumstances it makes that cost more visible: implementations can be produced faster than their assumptions can be examined.
 
-The distinction becomes more important when machines produce code. The scarce resource shifts from the ability to express an implementation toward the ability to specify and evaluate one.
+## The timeout that syntax cannot explain
 
-## What an abstraction conceals
+A payment request times out. There are at least two plausible histories: the remote service never processed it, or it processed it and the response was lost. The client observes the same timeout in both cases.
 
-Consider a payment request that times out. The application knows that it has not received a response; it does not know whether the payment occurred. Retrying may be correct, or it may charge the customer twice. No amount of syntactic fluency resolves the ambiguity. The solution requires a protocol that gives repeated requests a stable identity and allows their outcome to be reconciled.
+A generated retry loop cannot distinguish these histories merely by being well typed. The protocol needs a stable operation identity and a means of reconciling its outcome. The important engineering work is identifying the ambiguity and deciding which guarantee the application needs.
 
-Understanding this problem changes the questions asked of a library. Instead of asking whether it supports retries, one asks what a retry means, how long its identity remains valid, and which failures can be distinguished.
+This is why library evaluation should examine failure semantics, not just feature lists. A retry mechanism is useful only when the operation being retried has a suitable contract.
 
-This is not an argument for implementing everything independently. Libraries are valuable precisely because other people have invested in understanding problems that recur. The useful skill is identifying the assumptions on which their guarantees depend.
+## The evaluation bottleneck
 
-## Education after automatic code generation
+Imagine an illustrative team that can produce ten candidate implementations per day but can rigorously evaluate only two. Increasing generation to twenty does not double the number of evaluated implementations. It increases the inventory of candidates, unless selection and verification improve as well.
 
-An educational exercise that asks a student to implement a sorting algorithm is not valuable because the world lacks sorting algorithms. Its value lies in discovering invariants, the consequences of input distribution and the difference between a plausible result and a correct one.
+The numbers are hypothetical, but the constraint is real in principle: a process cannot deliver more verified work than its verification capacity permits. Tests, executable specifications, independent checkers and operational feedback can increase that capacity. They are not merely obstacles placed after implementation.
 
-A student who delegates the exercise entirely may obtain a correct answer without acquiring the ability the exercise was designed to develop. Conversely, a student who uses an assistant to generate counterexamples or compare implementations can learn something difficult to obtain from a static textbook.
+## Education and delegation
 
-The distinction is the purpose of the activity. If the purpose is production, delegation can be efficient. If the purpose is learning, delegation must preserve the intellectual work that matters.
+A sorting exercise teaches more than the mechanics of sorting. It teaches the relationship between an invariant, an input and a proof of correctness. Delegating the entire exercise can produce a correct program without developing that ability.
 
-## The cost of evaluation
+An assistant can instead generate counterexamples, challenge a proposed invariant or compare two implementations. In that role it expands the student's opportunities to reason rather than replacing the reasoning.
 
-Generating ten alternatives is useful only when there is a way to choose among them. An organization that increases its production of code without improving testing, review and operational feedback may simply increase its inventory of unexamined decisions.
+The distinction is the purpose of the task. Production work can legitimately delegate implementation. Learning must preserve the intellectual activity being learned.
 
-The most valuable engineering tools may therefore be those that improve the ability to reject bad answers: executable specifications, independent verifiers, small experiments, traces and carefully designed tests.
+## What should be automated next
 
-There is an attractive possibility here. Automation could free people from repetitive implementation and allow more attention to the actual problems. But this outcome is not automatic. It depends on treating understanding as a goal rather than an incidental consequence of writing code.
+The most interesting opportunity is not simply generating more code. It is making evidence about code cheaper to obtain: reproducing failures, checking invariants, exploring boundary cases and recording why a decision was accepted.
+
+A system that generates an implementation and independently tests the properties that matter is more useful than one that merely generates a convincing explanation of its own output. Understanding remains valuable because it determines which properties matter in the first place.
 
 Further reading: [Dijkstra, The Humble Programmer](https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html).
