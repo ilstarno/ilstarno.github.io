@@ -1,7 +1,8 @@
 ---
-import Share from '../../components/Share.jsx';
 import {papers} from '../../lib/content.js';
 import Site from '../../layouts/Site.astro';
+import Share from '../../components/Share.jsx';
 const essays=papers().filter(p=>p.category==='personal');
+const topics=[...new Set(essays.map(p=>p.topic||'Life'))].sort();
 ---
-<Site title="Personal blog" description="Essays on technology, work and life."><h1>Personal blog</h1><p>Notes on technology, work and life outside the screen.</p>{essays.map(p=><article class="entry"><h2><a href={'/blog/'+p.slug+'/'}>{p.title}</a></h2><p>{p.description}</p><div class="entry-share"><Share client:visible title={p.title} description={p.description} url={new URL('/blog/'+p.slug+'/',Astro.site).href}/></div></article>)}</Site>
+<Site title="Personal blog" description="Independent essays on technology, science, life, economics, Europe, politics and geopolitics."><h1>Personal blog</h1><p>Essays on technology, science, life and the institutions that shape them.</p><nav aria-label="Essay topics">{topics.map(t=><a href={'#'+t.toLowerCase()}>{t} · </a>)}</nav>{topics.map(t=><section id={t.toLowerCase()}><h2>{t}</h2>{essays.filter(p=>(p.topic||'Life')===t).map(p=><article class="entry"><h3><a href={'/blog/'+p.slug+'/'}>{p.title}</a></h3><p>{p.description}</p><div class="entry-share"><Share client:visible title={p.title} description={p.description} url={new URL('/blog/'+p.slug+'/',Astro.site).href}/></div></article>)}</section>)}</Site>
