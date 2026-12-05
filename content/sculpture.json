@@ -1,0 +1,42 @@
+{
+  "label": "Interactive mechanical sculpture",
+  "instructions": "Drag to examine the structure.",
+  "open": "Explore",
+  "projects": [
+    {
+      "name": "Orchestrata",
+      "href": "/projects/orchestrata/",
+      "description": "Constraint optimization"
+    },
+    {
+      "name": "Commodo AI",
+      "href": "/projects/commodo-ai/",
+      "description": "Local inference"
+    },
+    {
+      "name": "pdfShield",
+      "href": "/projects/pdfshield/",
+      "description": "Document integrity"
+    },
+    {
+      "name": "ZarkWAF",
+      "href": "/projects/zarkwaf/",
+      "description": "Application security"
+    },
+    {
+      "name": "pgShield",
+      "href": "/projects/pgshield/",
+      "description": "Database security"
+    },
+    {
+      "name": "Research",
+      "href": "/blog/",
+      "description": "Technical papers"
+    }
+  ],
+  "material": {
+    "metal": "#b6b5af",
+    "dark": "#343432",
+    "accent": "#b86b36"
+  }
+}

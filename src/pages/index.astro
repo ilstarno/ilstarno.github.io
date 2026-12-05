@@ -1,7 +1,7 @@
 ---
 import { page, papers } from '../lib/content.js';
 import Site from '../layouts/Site.astro';
-import EngineeringCube from '../components/cube/EngineeringCube.jsx';
+import EngineeringSculpture from '../components/sculpture/EngineeringSculpture.jsx';
 import home from '../../content/home.json';
 import '../components/home.css';
 
@@ -19,7 +19,7 @@ const recent = papers().slice(0, 6);
           {home.links.map(link => <a href={link.href}>{link.label} →</a>)}
         </div>
       </div>
-      <EngineeringCube client:visible />
+      <EngineeringSculpture client:visible />
       <a class="scroll-cue" href="#independent-work">{home.scrollLabel} ↓</a>
     </section>
     <section class="home-section" id="independent-work" data-reveal>
