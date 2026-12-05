@@ -141,3 +141,11 @@
 .immersive-home .home-intro h1 { max-width: 14ch; font-size: clamp(44px,8vw,100px); overflow-wrap: normal; letter-spacing: -.055em; }
 .immersive-home .hero-copy > p { max-width: 52ch; }
 @media(max-width:800px){.immersive-home .home-intro{padding:40px 0 64px}.immersive-home .home-intro h1{font-size:clamp(38px,9vw,64px);max-width:100%;line-height:1.08}.immersive-home .hero-copy{width:100%;min-width:0}.immersive-home .home-kicker{letter-spacing:.06em;font-size:11px;white-space:normal}.immersive-home .home-links{flex-wrap:wrap}}
+
+/* Restore a readable, self-contained opening composition. */
+.immersive-home .home-intro { display: block; min-height: 0; padding: clamp(48px,10vw,140px) 0 64px; }
+.immersive-home .hero-copy { max-width: 850px; padding: 0; }
+.immersive-home .home-intro h1 { font-size: clamp(42px,7.5vw,100px); max-width: 14ch; overflow-wrap: normal; letter-spacing: -.055em; }
+.immersive-home .hero-copy > p { max-width: 55ch; }
+.immersive-home .scroll-cue { position: static; display: inline-block; margin-top: 32px; }
+@media(max-width:800px) { .immersive-home .home-intro { padding: 40px 0 36px; } .immersive-home .home-intro h1 { font-size: clamp(36px,9vw,60px); max-width: 100%; } .immersive-home .hero-copy { text-shadow: none; } .immersive-home .home-links { flex-wrap: wrap; } }
