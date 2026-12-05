@@ -30,6 +30,11 @@ serialize -> temporary file -> validate -> flush -> replace
 
 Permissions, ownership and directory durability require platform-specific treatment. Concurrent writers also need coordination if lost updates are unacceptable.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/automix-configuration-io.svg" alt="Configuration replacement" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. The old file remains visible until replacement; durability depends on the filesystem contract.</figcaption>
+</figure>
+
 ## 5. Verification
 
 Test empty paths, missing files, invalid encoding, malformed syntax, concurrent replacement and interruption during writes. Verify that readers see either the previous complete configuration or the replacement under the selected filesystem contract.

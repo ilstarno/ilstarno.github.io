@@ -40,6 +40,11 @@ Assigning A to shift 1 and B to shift 2 costs 11. Assigning B to shift 1 and A t
 
 For larger instances, a relaxation may supply a lower bound. If a feasible incumbent costs 120 and a valid lower bound is 100, the absolute gap is 20. Under the convention gap = (U-L)/max(1,abs(U)), the relative gap is approximately 16.67%. Other conventions exist; the API must identify its convention.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/constraint-solver-results.svg" alt="Bounds and incumbent" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. The optimum lies in the interval bounded by a valid lower bound and a feasible incumbent.</figcaption>
+</figure>
+
 ## 4. Result schema
 
 ```json

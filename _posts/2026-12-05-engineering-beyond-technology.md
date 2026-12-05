@@ -15,6 +15,11 @@ Sometimes the right solution is building something new. Sometimes it's improving
 
 I still enjoy writing code and exploring new technologies. But I don't think the value of an engineer should be measured by how many technologies they know.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/engineering-beyond-technology.svg" alt="From operational problem to deployed system" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. Engineering decisions are evaluated against the operational problem.</figcaption>
+</figure>
+
 For me, the most rewarding part of engineering is seeing something that started as an idea become a useful part of someone's daily work.
 
 That's what keeps me interested in this profession.

@@ -26,6 +26,11 @@ request: method, target, headers, body
 
 The lifetime of a request ends before its connection necessarily ends. Keeping these lifetimes distinct allows connection reuse without retaining unrelated request headers. A bounded header collection should report capacity exhaustion instead of silently ignoring an insertion.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/fasty-http-boundaries.svg" alt="Ownership and message boundaries" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. Process configuration, transport state and message state have distinct lifetimes.</figcaption>
+</figure>
+
 ## 3. Framing
 
 HTTP/1.1 framing operates on bytes. RFC 9112 section 2.2 explains why interpreting the entire message as Unicode before determining boundaries can introduce ambiguity. A robust parser should establish message boundaries before interpreting field values, enforce length limits and distinguish incomplete input from malformed input.

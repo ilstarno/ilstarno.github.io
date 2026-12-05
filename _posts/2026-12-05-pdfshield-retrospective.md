@@ -16,4 +16,9 @@ I don't think every company should build its own document engine. The decision d
 
 For me, the interesting part is taking a complicated standard and making it useful to other software.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/pdfshield-retrospective.svg" alt="Document processing boundaries" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. A reusable document engine separates parsing from application workflows.</figcaption>
+</figure>
+
 [More about pdfShield](/projects/pdfshield/)

@@ -22,6 +22,11 @@ localized source -> lexer -> tokens -> parser -> AST -> IR -> execution
 
 This separation is an architectural analysis, not a reconstruction of Eagle's actual implementation. A JVM does not inherently require English keywords: a frontend can translate localized syntax into bytecode. The historical documentation's choice of a separate VM is therefore distinct from the technical necessity of localization.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/eagle-language-localization.svg" alt="Language frontend and execution" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. Localized spelling is resolved at the frontend; execution operates on language-independent structures.</figcaption>
+</figure>
+
 ## 3. Unicode and diagnostics
 
 A localized lexer needs an explicit source encoding and identifier policy. Canonically equivalent Unicode sequences may compare differently unless normalization is defined. Keyword matching and case handling must be specified rather than inherited from the host machine's locale.

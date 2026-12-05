@@ -46,6 +46,11 @@ At 32768 tokens the ideal weights and cache alone require about 16.57 GiB. This 
 
 For heterogeneous layers, sum each layer's cache separately. Sliding windows, compressed attention and quantized caches change the formula. Multiple sequences add their own cache requirements unless sharing is explicitly supported.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/local-inference-memory.svg" alt="Memory budget" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. At 32,768 tokens, ideal weights and cache already exceed 16 GiB.</figcaption>
+</figure>
+
 ## 4. Admission procedure
 
 ```text

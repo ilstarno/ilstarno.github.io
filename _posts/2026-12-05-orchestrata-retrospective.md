@@ -18,4 +18,9 @@ The engine is open source. It separates exact and bounded search approaches and 
 
 I would rather build something a planner can understand and question than something that produces an impressive score nobody knows how to interpret.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/orchestrata-retrospective.svg" alt="Constraint optimization pipeline" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. The model and verification stages are distinct from the search procedure.</figcaption>
+</figure>
+
 [Orchestrata website](https://ilstarno.github.io/Orchestrata/) · [Engine repository](https://github.com/ilstarno/orchestrata-engine)

@@ -27,6 +27,11 @@ Optimize computes the removal term for each vertex in advance, scans insertion p
 
 For example, if removing j saves 5 units and inserting it elsewhere costs 2, the objective decreases by 3. No complete tour traversal is required to evaluate that move.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/routesolver-local-search.svg" alt="Relocation of vertex j" width="720" height="210" loading="lazy">
+  <figcaption>Figure 1. Remove j from between a and b; insert it between i and c.</figcaption>
+</figure>
+
 ## 3. Segment reversal
 
 For symmetric distances, reversing a segment changes only its boundary-edge costs. For directed distances, every internal edge changes direction. ImproveCross accumulates the differences between reverse and forward costs as it scans the segment. This is important for travel matrices where one-way roads or directional travel times make d(a,b) different from d(b,a).

@@ -38,6 +38,11 @@ Construct a revision-specific object resolver. For a given revision, a newer ent
 
 A practical implementation can retain a persistent index or construct revision views on demand. Copying the complete index for every revision simplifies reasoning but may be expensive for large files with many updates.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/pdf-incremental-updates.svg" alt="Signed revision and incremental update" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. Byte coverage excludes the signature container; later revisions lie outside the signed range.</figcaption>
+</figure>
+
 ## 4. Byte coverage
 
 For the common detached signature profile, ByteRange contains two offset-length pairs. The following is an illustrative layout, not a complete PDF:

@@ -29,6 +29,11 @@ A job record includes job_id, operation_id, payload fingerprint, attempt, lease 
 
 The uncertain state represents an external effect whose outcome is not known. Treating it as an ordinary failure can cause duplicate effects.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/retrying-distributed-work.svg" alt="Durable execution and recovery" width="720" height="205" loading="lazy">
+  <figcaption>Figure 1. A lost response leads to reconciliation, not an unconditional retry.</figcaption>
+</figure>
+
 ## 3. Execution protocol
 
 Claim a job using a conditional update that increments its fencing token. Persist the operation identity before invoking an external service. Where the service supports idempotency, send the same operation key and equivalent payload on every retry.

@@ -18,4 +18,9 @@ Performance, memory consumption and model compatibility are central engineering 
 
 The project is also a reminder of why I enjoy engineering. There is always something more to understand.
 
+<figure class="technical-figure">
+  <img src="/assets/diagrams/commodo-ai-retrospective.svg" alt="Local inference execution" width="720" height="160" loading="lazy">
+  <figcaption>Figure 1. Admission accounts for device limits before computation begins.</figcaption>
+</figure>
+
 [More about Commodo AI](/projects/commodo-ai/)
