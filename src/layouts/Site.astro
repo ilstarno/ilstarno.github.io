@@ -1,16 +1,20 @@
 ---
+import Share from '../components/Share.jsx';
+import '../components/share.css';
 import SectionIcon from '../components/SectionIcon.astro';
 import Tools from '../components/Tools.jsx';
 import site from '../../content/site.json';
 
-const { title, description, paper = false, experience = false } = Astro.props;
+const { title, description, paper = false, experience = false, article = null } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site);
 import identities from '../../content/project-imagery.json';
 const slug = Astro.url.pathname.split('/').filter(Boolean).at(-1);
 const identity = Object.values(identities).find(item =>
   item.href === Astro.url.pathname || item.slugs.includes(slug) ||
   (item.prefix && slug?.startsWith(item.prefix)));
-const image = identity ? new URL(identity.image, Astro.site) : null;
+const image = new URL(identity?.image || '/assets/social-card.svg', Astro.site);
+const summary=description||'Engineering, independent software products, technical research and personal essays.';
+const schema={ '@context':'https://schema.org','@type':paper?'Article':'WebPage',headline:title,description:summary,url:url.href,image:image.href,inLanguage:'en',author:{'@type':'Person',name:'Indrit Zeqiri',url:new URL('/about/',Astro.site).href},...(paper?{mainEntityOfPage:url.href,articleSection:article?.category==='personal'?'Personal essays':'Technical research'}:{})};
 ---
 <!doctype html>
 <html lang="en">
@@ -18,15 +22,25 @@ const image = identity ? new URL(identity.image, Astro.site) : null;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={summary} />
     <link rel="canonical" href={url} />
     <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={summary} />
     <meta property="og:url" content={url} />
     <meta property="og:type" content={paper ? "article" : "website"} />
     {image && <meta property="og:image" content={image} />}
-    {image && <meta property="og:image:alt" content={identity.alt} />}
+    {image && <meta property="og:image:alt" content={identity?.alt||"Engineering, software and research"} />}
     <meta name="twitter:card" content={image ? "summary_large_image" : "summary"} />
+    <meta property="og:site_name" content={site.brand}/>
+    <meta property="og:locale" content="en_US"/>
+    <meta name="twitter:title" content={title}/>
+    <meta name="twitter:description" content={summary}/>
+    <meta name="twitter:image" content={image.href}/>
+    <meta name="author" content="Indrit Zeqiri"/>
+    <meta name="robots" content="index,follow,max-image-preview:large"/>
+    {paper && <meta property="article:author" content={new URL('/about/',Astro.site).href}/>}
+    {paper && <meta property="article:section" content={schema.articleSection}/>}
+    <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g,'\\u003c')}/>
     <link rel="alternate" type="application/rss+xml" href="/feed.xml" />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/theme.css" />
@@ -42,9 +56,9 @@ const image = identity ? new URL(identity.image, Astro.site) : null;
     <a class="skip" href="#content">Skip to content</a>
     <header>
       <a class="brand" href="/">{site.brand}</a>
-      <details class="experience-menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}><SectionIcon label={label}/></a>)}<Tools client:load paper={paper} title={title}/></nav></details>
+      <div class="header-actions"><Share client:load title={title} url={url.href} description={summary}/><details class="experience-menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}><SectionIcon label={label}/></a>)}<Tools client:load paper={paper} title={title}/></nav></details></div>
     </header>
-    <main id="content"><slot /></main>
+    <main id="content"><slot /><div class="page-share"><Share client:visible title={title} url={url.href} description={summary}/></div></main>
     <footer class="site-footer">
       <div class="footer-main">
         <section class="footer-contact">

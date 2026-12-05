@@ -9,9 +9,9 @@ export function getStaticPaths() {
 
 const { p } = Astro.props;
 ---
-<Site title={p.title} description={p.description} paper={true}>
+<Site title={p.title} description={p.description} paper={true} article={p}>
   <article class="reading">
-    <a href="/blog/">All writing</a>
+    <a href={p.category==='personal'?'/personal/':'/blog/'}>All writing</a>
     <h1>{p.title}</h1>
     <ProjectIdentity slug={p.slug} />
     <div set:html={p.html}></div>

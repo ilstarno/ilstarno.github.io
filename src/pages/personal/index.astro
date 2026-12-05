@@ -1,6 +1,7 @@
 ---
+import Share from '../../components/Share.jsx';
 import {papers} from '../../lib/content.js';
 import Site from '../../layouts/Site.astro';
 const essays=papers().filter(p=>p.category==='personal');
 ---
-<Site title="Personal blog" description="Essays on technology, work and life."><h1>Personal blog</h1><p>Notes on technology, work and life outside the screen.</p>{essays.map(p=><article class="entry"><h2><a href={'/blog/'+p.slug+'/'}>{p.title}</a></h2><p>{p.description}</p></article>)}</Site>
+<Site title="Personal blog" description="Essays on technology, work and life."><h1>Personal blog</h1><p>Notes on technology, work and life outside the screen.</p>{essays.map(p=><article class="entry"><h2><a href={'/blog/'+p.slug+'/'}>{p.title}</a></h2><p>{p.description}</p><div class="entry-share"><Share client:visible title={p.title} description={p.description} url={new URL('/blog/'+p.slug+'/',Astro.site).href}/></div></article>)}</Site>
