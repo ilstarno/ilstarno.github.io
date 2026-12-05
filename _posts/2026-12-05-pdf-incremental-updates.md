@@ -2,6 +2,7 @@
 layout: post
 title: "Revision-aware validation of PDF signatures"
 description: "A validation procedure for signed PDF revisions, incremental updates and certificate evidence."
+archive_order: 10
 ---
 
 ## Abstract
@@ -113,3 +114,10 @@ Related project: [pdfShield](/projects/pdfshield/).
 RFC 5652 (2009) defines a general syntax for cryptographic protection of content. It permits signed attributes and nested protection structures. It does not define PDF revision semantics. A CMS verifier therefore cannot, by itself, establish whether a later PDF modification is permitted. The document-specific policy layer is necessary even when the underlying signature container is valid.
 
 Reference: [Housley, Cryptographic Message Syntax, RFC 5652 (2009)](https://www.rfc-editor.org/rfc/rfc5652).
+
+
+## Byte-range execution trace
+
+<figure class="technical-figure"><img src="/assets/diagrams/pdf-byte-offsets.svg" alt="PDF byte offsets" width="720" height="160" loading="lazy"><figcaption>Figure 2. Half-open intervals of the illustrative signed file; widths are schematic.</figcaption></figure>
+
+The first digest update consumes 4000 bytes, the second consumes 8000 bytes. Total authenticated input is 12000 bytes. The 8000-byte signature gap is excluded and the 4000-byte later revision is outside the signed revision. A streaming implementation need not allocate a concatenated 12000-byte buffer. These counts describe the example, not a real signature verification result.

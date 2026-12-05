@@ -61,6 +61,6 @@ The implementation languages vary with the workload: Java and Go for enterprise 
 
 Technical notes on architecture, algorithms, document formats and systems programming.
 
-{% for post in site.posts limit:6 %}<div class="entry"><a href="{{ post.url }}">{{ post.title | escape }}</a></div>{% endfor %}
+{% assign papers = site.posts | sort: 'archive_order' %}{% for post in papers limit:6 %}<div class="entry"><a href="{{ post.url }}">{{ post.title | escape }}</a></div>{% endfor %}
 
 [All writing](/blog/)

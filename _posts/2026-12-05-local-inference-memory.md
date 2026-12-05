@@ -2,6 +2,7 @@
 layout: post
 title: "Memory admission and bandwidth limits in local inference"
 description: "A memory admission procedure with worked transformer cache and bandwidth calculations."
+archive_order: 14
 ---
 
 ## Abstract
@@ -103,3 +104,18 @@ Related project: [Commodo AI](/projects/commodo-ai/).
 Ainslie et al. (2023) describe grouped-query attention as an intermediate configuration between multi-head and multi-query attention. Their reported experiments concern uptraining and the quality/speed trade-off of the resulting models. The cache arithmetic in this note follows from the number of key/value heads, not the number of query heads. For example, replacing 32 KV heads with eight reduces the ideal cache allocation by a factor of four, holding the remaining dimensions constant. This arithmetic does not imply a fourfold end-to-end throughput improvement.
 
 Reference: [Ainslie et al., GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints (2023)](https://arxiv.org/abs/2305.13245).
+
+
+## Cache addressing and admission trace
+
+<figure class="technical-figure"><img src="/assets/diagrams/inference-kv-layout.svg" alt="Illustrative contiguous KV cache layout" width="720" height="245" loading="lazy"><figcaption>Figure 2. One possible token-major layout for separate K and V buffers in a layer.</figcaption></figure>
+
+For this illustrative layout, the byte offset within either buffer is ((t × Hkv + h) × D + d) × B. At token 7, head 3, dimension 5, the offset is 15,114 bytes. This is a layout example, not an assertion about the current Commodo allocator.
+
+| Admission step | Cumulative ideal allocation |
+|---|---:|
+| Packed weights | 12.57 GiB |
+| Add 32,768-token cache | 16.57 GiB |
+| Compare against 16 GiB pool | Reject before workspace reservation |
+
+The decision follows from the arithmetic without allocating the model. Actual admission also needs runtime overhead and physical-pool accounting.

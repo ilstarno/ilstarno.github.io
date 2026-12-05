@@ -2,6 +2,7 @@
 layout: post
 title: "Recovery semantics for distributed jobs"
 description: "A durable execution protocol for retries, external effects and worker failure."
+archive_order: 8
 ---
 
 ## Abstract
@@ -103,3 +104,18 @@ Lamport's 1978 paper establishes a causal partial order over distributed events.
 RFC 9110 (2022), section 9.2.2, distinguishes idempotent HTTP methods by their intended effects. It does not guarantee identical responses or prohibit incidental effects such as logging. The operation-key contract proposed here is an application-level requirement, not a property automatically supplied by HTTP.
 
 References: [Lamport, Time, Clocks, and the Ordering of Events in a Distributed System (1978)](https://lamport.azurewebsites.net/pubs/time-clocks.pdf); [Fielding et al., RFC 9110 (2022), section 9.2.2](https://www.rfc-editor.org/rfc/rfc9110#section-9.2.2).
+
+
+## Sequence trace: lost response
+
+<figure class="technical-figure"><img src="/assets/diagrams/distributed-recovery-sequence.svg" alt="Lost response and reconciliation sequence" width="720" height="365" loading="lazy"><figcaption>Figure 2. The replacement worker reads the durable intent and queries the remote operation before recording completion.</figcaption></figure>
+
+| Step | Durable state | External state |
+|---|---|---|
+| 1 | Intent P42 | Not observed |
+| 2 | Intent P42 | Accepted |
+| 3 | Intent P42; worker stopped | Accepted, response lost |
+| 4 | Replacement worker claims | Query returns accepted |
+| 5 | Completed | Accepted |
+
+The trace assumes a remote status query with a definitive result. Without that contract, step 4 may remain uncertain. This is an illustrative execution trace.

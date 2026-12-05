@@ -2,6 +2,8 @@
 layout: post
 title: "Local search on directed tour representations"
 description: "An analysis of the 2020 RouteSolver implementation and its move evaluation."
+archive_order: 5
+project_year: 2020
 ---
 
 ## Abstract
@@ -51,3 +53,12 @@ The fixed absolute tolerance is scale-dependent. A reproducible experiment shoul
 ## 6. Source
 
 [RouteSolver repository](https://github.com/ilstarno/RouteSolver), C# Solver/Graph.cs, Solver/Way.cs and Solver/RouteSolver.cs. Repository creation date is historical evidence, not the publication date of this analysis. No runtime measurements were taken.
+
+
+## Array layout and worked execution trace
+
+Number vertices a,j,b,i,c as 0,1,2,3,4. The initial cycle is 0→1→2→3→4→0. Relocate vertex 1 after vertex 3. The resulting cycle is 0→2→3→1→4→0. The diagram shows the logical contents of the two Int32 arrays, not CLR object headers or physical addresses. Each array has a payload of 4n bytes; the pair uses 8n bytes before managed allocation overhead.
+
+<figure class="technical-figure"><img src="/assets/diagrams/routesolver-array-trace.svg" alt="Predecessor and successor array trace" width="720" height="265" loading="lazy"><figcaption>Figure 2. Shaded cells are the entries changed by the relocation.</figcaption></figure>
+
+For a synthetic matrix let d(0,1)=4, d(1,2)=6, d(0,2)=5, d(3,4)=3, d(3,1)=2 and d(1,4)=3. The removal delta is -5, insertion delta is +2 and total delta is -3. If the unchanged edges d(2,3) and d(4,0) cost 7 and 8, the full objective moves from 28 to 25. These are hand-calculated test inputs, not a runtime log.

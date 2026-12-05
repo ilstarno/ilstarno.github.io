@@ -2,6 +2,8 @@
 layout: post
 title: "Framing and transaction boundaries in peripheral protocols"
 description: "Protocol engineering notes associated with the 2016 ccTalkPlusPlus repository."
+archive_order: 2
+project_year: 2016
 ---
 
 ## Abstract

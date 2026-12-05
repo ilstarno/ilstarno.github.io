@@ -2,6 +2,8 @@
 layout: post
 title: "State ownership and HTTP boundaries in a C web runtime"
 description: "A source-based examination of the 2018 fasty core."
+archive_order: 3
+project_year: 2018
 ---
 
 ## Abstract

@@ -3,4 +3,4 @@ layout: default
 title: Writing
 description: Notes on engineering, architecture, business and independent projects.
 ---
-<h1>Writing</h1><p class="lead">Technical papers and notes on software systems.</p>{% for post in site.posts %}<article class="entry"><h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2><p>{{ post.description | escape }}</p></article>{% endfor %}<p><a href="/feed.xml">Subscribe via RSS</a></p>
+<h1>Writing</h1><p class="lead">Technical papers and notes on software systems.</p>{% assign papers = site.posts | sort: 'archive_order' %}{% for post in papers %}<article class="entry"><h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2>{% if post.project_year %}<p class="meta">Project origin: {{ post.project_year }}</p>{% endif %}<p>{{ post.description | escape }}</p></article>{% endfor %}<p><a href="/feed.xml">Subscribe via RSS</a></p>

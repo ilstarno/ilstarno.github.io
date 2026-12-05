@@ -2,6 +2,7 @@
 layout: post
 title: "Why I wanted to understand PDF"
 description: "A retrospective on the document processing problems behind pdfShield."
+archive_order: 9
 ---
 
 PDF is one of those formats that looks simple from the outside. You open a document, read it, perhaps sign it, and move on. Building software that handles those documents is a different matter.

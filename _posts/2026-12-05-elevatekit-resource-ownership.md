@@ -2,6 +2,8 @@
 layout: post
 title: "Ownership of Windows handles across a Rust FFI boundary"
 description: "Resource lifetime and error propagation in the 2024 ElevateKit source."
+archive_order: 6
+project_year: 2024
 ---
 
 ## Abstract

@@ -2,6 +2,7 @@
 layout: post
 title: "A result contract for constraint optimization"
 description: "A solver result contract separating feasibility, objective bounds and termination."
+archive_order: 12
 ---
 
 ## Abstract

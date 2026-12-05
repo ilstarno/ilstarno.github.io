@@ -2,6 +2,7 @@
 layout: post
 title: "Planning is more than finding a route"
 description: "A retrospective on operational planning and the ideas behind Orchestrata."
+archive_order: 11
 ---
 
 My interest in optimization goes back to a logistics problem: how to coordinate vehicles, deliveries and tracking across a distributed network. The resulting routing and tracking platform went into production across multiple branches.

@@ -2,6 +2,7 @@
 layout: post
 title: "Why I want AI to run on my own machine"
 description: "A retrospective on the motivation behind Commodo AI."
+archive_order: 13
 ---
 
 I use AI, but I also like understanding the software I depend on. Local inference is particularly interesting because it brings the limitations of the hardware back into the conversation.

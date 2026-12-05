@@ -2,6 +2,8 @@
 layout: post
 title: "Localized syntax and the separation of language from execution"
 description: "Historical notes on the Eagle programming language documentation."
+archive_order: 1
+project_year: 2016
 ---
 
 ## Abstract

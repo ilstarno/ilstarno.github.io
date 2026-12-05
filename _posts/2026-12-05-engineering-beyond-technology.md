@@ -2,6 +2,7 @@
 layout: post
 title: Engineering beyond technology
 description: Why understanding the business matters more than choosing a technology.
+archive_order: 7
 ---
 Something I've learned over the years is that the hardest part of an enterprise software project is rarely choosing the technology.
 

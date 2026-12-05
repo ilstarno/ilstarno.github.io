@@ -2,6 +2,8 @@
 layout: post
 title: "Configuration files as a persistence boundary"
 description: "An examination of file encoding, concurrent access and durability in Automix."
+archive_order: 4
+project_year: 2019
 ---
 
 ## Abstract
