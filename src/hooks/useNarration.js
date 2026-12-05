@@ -19,7 +19,7 @@ export function useNarration() {
 
   function stop() {
     generation.current++;
-    window.speechSynthesis.cancel();
+    window.speechSynthesis?.cancel();
     setStatus('idle');
     setCompleted(0);
   }
@@ -53,7 +53,7 @@ export function useNarration() {
       utterance.lang = 'en';
       utterance.rate = rate;
       utterance.onstart = () => { if(generation.current===run)setPulse(v=>v+1); };
-      utterance.onboundary = e => { if(generation.current===run){setPulse(v=>v+1);setCompleted(done+words(utterance.text.slice(0,e.charIndex)));} };
+      utterance.onboundary = e => { if(generation.current===run){setPulse(v=>v+1);setCompleted(done+words(utterance.text.slice(0,e?.charIndex??0)));} };
       utterance.onend = () => {if(generation.current!==run)return;done+=words(utterance.text);setCompleted(done);speakNext();};
       utterance.onerror = () => {
         if (generation.current === run) setStatus('idle');
