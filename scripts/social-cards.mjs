@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import matter from 'gray-matter';
 import sharp from 'sharp';
 import {socialKey,socialContext} from '../src/lib/social.js';
-const pages=[['/','Engineering for the real economy.'],['/blog/','Research and technical writing'],['/personal/','Personal blog'],['/404.html','Page not found']];
+const pages=[['/','Engineering for the real economy.'],['/blog/','Research and technical writing'],['/personal/','Personal blog'],['/404/','Page not found']];
 for(const path of ['about','work','projects','projects/commodo-ai','projects/pdfshield','projects/orchestrata','projects/zarkwaf','projects/pgshield']){
  const {data}=matter(fs.readFileSync(path+'/index.md','utf8'));pages.push(['/'+path+'/',data.title]);
 }
@@ -11,7 +11,7 @@ for(const file of fs.readdirSync('_posts').filter(f=>f.endsWith('.md'))){
 }
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function wrap(text,n){const lines=[];let line='';for(const word of text.split(/\s+/)){if(line&&line.length+word.length+1>n){lines.push(line);line=word;}else line+=(line?' ':'')+word;}if(line)lines.push(line);return lines;}
-const accents={'Local AI':'#8cb5ff','Document infrastructure':'#e3bc86','Optimization':'#8bd6c7','Science':'#b6c8ff','Europe':'#9cb8ff','Politics':'#e3bc86','Geopolitics':'#e3bc86','Life':'#d9b8a0','Economics':'#8bd6c7','Technology':'#8cb5ff'};
+const accents={'History':'#d8b27c','Local AI':'#8cb5ff','Document infrastructure':'#e3bc86','Optimization':'#8bd6c7','Science':'#b6c8ff','Europe':'#9cb8ff','Politics':'#e3bc86','Geopolitics':'#e3bc86','Life':'#d9b8a0','Economics':'#8bd6c7','Technology':'#8cb5ff'};
 fs.mkdirSync('public/assets/social',{recursive:true});
 for(const [path,title,article] of pages){
  const topic=socialContext(path,article),accent=accents[topic]||'#c5a572';
