@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/prepare.mjs && astro build",
+    "build": "node scripts/prepare.mjs && node scripts/social-cards.mjs && astro build",
     "dev": "astro dev",
     "test:browser": "playwright test"
   },
@@ -22,7 +22,8 @@
     "gsap": "^3.13.0",
     "@gsap/react": "^2.1.2",
     "lucide-react": "^0.468.0",
-    "simple-icons": "^15.0.0"
+    "simple-icons": "^15.0.0",
+    "sharp": "^0.34.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.51.0"
