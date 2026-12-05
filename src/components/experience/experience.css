@@ -47,3 +47,6 @@ body.experience-page { margin:0; background:var(--experience-background); color:
 .experience-page .opening{padding-top:12px;padding-bottom:48px;}
 }
 .experience-object{contain:layout paint;}
+
+.experience-interactive{position:relative;width:100%;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto}.experience-interactive .experience-canvas{position:relative;inset:auto;min-height:0}.experience-controls{display:flex;align-items:center;justify-content:center;gap:16px;padding:8px;color:var(--ink)}.experience-controls button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}.experience-controls button[data-disabled]{opacity:.35}.experience-controls span{font-size:14px}.experience-interactive canvas{touch-action:none!important}
+@media(max-width:760px){.experience-page .experience-visual{height:clamp(250px,42svh,380px);position:relative;top:auto}.experience-page .experience-chapters{padding-inline:var(--page-gutter)}.experience-page .experience-chapter{min-height:0;scroll-margin-top:var(--header-height)}}
