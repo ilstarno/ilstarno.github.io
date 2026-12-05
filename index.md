@@ -14,9 +14,9 @@ Much of my work involves understanding how a business operates, finding what cou
 
 ## Selected work
 
-<div class="entry"><h3><a href="/work/#logistics">A routing platform for logistics operations</a></h3><p>Led ten engineers from concept to production deployment across UPS Italy branches.</p></div>
-<div class="entry"><h3><a href="/work/#enterprise">Enterprise software in education</a></h3><p>Building integrated systems for enrollment, communications and business operations.</p></div>
-<div class="entry"><h3><a href="/work/#identity">Digital identity and electronic signatures</a></h3><p>Architecture and delivery for regulated European industries.</p></div>
+<div class="entry"><h3><a href="/work/#logistics">A routing platform for logistics operations</a></h3><p>Coordinating vehicle routes and tracking across a distributed delivery network.</p></div>
+<div class="entry"><h3><a href="/work/#enterprise">Enterprise software in education</a></h3><p>Bringing enrollment, communications and business workflows into an integrated system.</p></div>
+<div class="entry"><h3><a href="/work/#identity">Digital identity and electronic signatures</a></h3><p>Connecting identity verification, document signing and secure infrastructure for regulated workflows.</p></div>
 
 ## Independent work
 

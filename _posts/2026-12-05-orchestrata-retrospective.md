@@ -6,7 +6,7 @@ description: "A retrospective on operational planning and the ideas behind Orche
 
 *Retrospective topic: August 2026. Written and published in December 2026; project milestones are not dated to this period.*
 
-My interest in optimization goes back to my work in logistics. At Randazzo I led a team of ten engineers building a vehicle routing and tracking platform that was deployed across UPS Italy branches.
+My interest in optimization goes back to a logistics problem: how to coordinate vehicles, deliveries and tracking across a distributed network. The resulting routing and tracking platform went into production across multiple branches.
 
 A route on a map is only a small part of the problem. People have working hours, vehicles have limitations, customers have expectations and plans change. A solution that ignores those realities is not particularly useful.
 

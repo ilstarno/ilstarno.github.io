@@ -9,15 +9,11 @@ I started working in software in 2012. Since then I've worked in logistics, post
 
 I enjoy understanding the work people do before deciding what software they need. My roles have involved leading teams, making architectural decisions and staying involved in implementation.
 
-## Career
+## Problems that interest me
 
-- **160 Digital Learning / 160 Driving Academy** — Staff Engineer / Technical Lead, January 2025–present.
-- **Brainwave Software GmbH** — Technology Architect & Tech Lead, December 2024–August 2026 (concurrent contract).
-- **Ikanbi Group** — Lead Solution Engineer, June 2020–October 2024.
-- **Poste Italiane (Printivery)** — Software Engineer, February 2018–March 2020.
-- **Randazzo SRL** — Project Lead / Team Lead, February 2016–September 2018.
-- **Sistem Automazioni Industriali** — Software Engineer, part-time, 2014–2016.
-- **DiceWeb SRL** — Software Developer, part-time, 2012–2014.
+How do you replace fragmented business systems without disrupting daily operations? How do you coordinate limited resources when requirements change? How do you establish trust in a digital document or identity? How do you keep distributed systems reliable when individual components fail?
+
+These questions have shaped much of my work. I approach them through architecture, implementation and collaboration with the people who use the software.
 
 I'm open to international remote engineering and architecture roles, including permanent employment and long-term B2B engagements.
 
