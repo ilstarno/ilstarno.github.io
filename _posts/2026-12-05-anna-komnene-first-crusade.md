@@ -8,6 +8,8 @@ tags: [Anna Komnene, Alexiad, Byzantine Empire]
 archive_order: 59
 ---
 
+The central disagreement was not simply cultural hostility. It concerned the ownership of territory recovered through cooperation between actors with different political objectives. An oath could establish an obligation without creating a shared interpretation of its scope. Antioch exposes this distinction: the parties could agree that cooperation was necessary while disagreeing about the conditions under which recovered territory should return to imperial authority. Reading the Latin and Byzantine narratives together makes this institutional conflict more intelligible than treating either side's account as a complete explanation.
+
 In 1095 Pope Urban II called for an expedition to the East at Clermont. The armies that subsequently arrived in Byzantine territory presented Alexios I with a political and logistical problem as well as an opportunity. The emperor sought assistance against opponents in Anatolia, but the movement that emerged in western Europe had its own leadership, religious commitments and ambitions.
 
 Anna Komnene's account in Books X and XI of the Alexiad provides a perspective that differs markedly from Latin narratives of the First Crusade.

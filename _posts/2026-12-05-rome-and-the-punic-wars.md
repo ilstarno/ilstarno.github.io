@@ -7,6 +7,8 @@ topic: History
 archive_order: 53
 ---
 
+The Punic Wars invite a distinction between winning engagements and sustaining political cooperation after defeat. Rome's alliance network was neither universally loyal nor based on equal rights. Its resilience therefore needs explanation through the particular obligations and interests of its communities, rather than an assumed collective Roman identity. The later Social War provides a useful counterpoint: a network capable of sustaining external expansion could still contain unresolved disputes about membership and political power.
+
 The First Punic War began in 264 BCE over a conflict in Sicily. Rome and Carthage had previously maintained relations through treaties, but their competing interests brought them into a prolonged struggle. By 241 BCE, Rome had acquired its first overseas province in Sicily.
 
 The Second Punic War, from 218 to 201 BCE, tested Rome's capacity to sustain a major conflict despite severe reverses. Hannibal's victories did not produce the complete dissolution of Rome's Italian alliance network. Roman institutions continued to mobilize resources and appoint commanders.

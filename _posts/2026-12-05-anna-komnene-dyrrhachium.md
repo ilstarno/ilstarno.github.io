@@ -8,6 +8,8 @@ tags: [Anna Komnene, Alexiad, Byzantine Empire]
 archive_order: 58
 ---
 
+The significance of Dyrrhachium is best understood as a problem of political geography, not as a contest over which modern nation can claim its medieval inhabitants. A useful comparison is between control of the port, control of the inland communications network and the ability to collect resources from surrounding communities. These are three different forms of authority. Anna's narrative of imperial recovery should be tested against each rather than assuming that a change of possession on a map establishes effective government.
+
 When Alexios I became emperor in 1081, the western approaches to the empire were threatened by Robert Guiscard's Norman forces. Dyrrhachium, present-day Durrës, occupied an important position on the Adriatic coast and near the western end of the Via Egnatia. Its significance extended beyond the city itself: communications between the Adriatic and the interior of the Balkans depended upon a wider network of settlements and roads.
 
 Anna Komnene devotes considerable attention to the Norman conflict in Books IV and V of the Alexiad. Her narrative presents the difficulties of a newly established emperor facing a formidable opponent while attempting to organize the resources of his government.

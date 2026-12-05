@@ -7,6 +7,8 @@ topic: History
 archive_order: 55
 ---
 
+Constantine's reign challenges the habit of locating historical transformation in a single founding date. The toleration agreement of 313, sole rule in 324 and inauguration of Constantinople in 330 describe distinct changes in religious policy, political authority and imperial geography. Combining them into one moment of Byzantine birth obscures the persistence of Roman institutions. The more useful interpretation is a transformation of an existing empire whose administrative and religious arrangements continued to evolve.
+
 Constantine was born at Naissus, modern Niš, in the Balkan provinces of the Roman Empire. His career emerged from the political arrangements created by Diocletian's Tetrarchy, a system intended to distribute imperial responsibilities among several rulers.
 
 After his father's death in 306 CE, Constantine was proclaimed emperor by troops in Britain. His rise involved years of rivalry with other claimants. By 324 he had defeated Licinius and become sole ruler.

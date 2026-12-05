@@ -8,6 +8,8 @@ tags: [Anna Komnene, Alexiad, Byzantine Empire]
 archive_order: 60
 ---
 
+There is a methodological danger in using Anna's later historical work as retrospective evidence of an earlier conspiracy. The existence of a narrative favorable to Alexios does not establish an intention to overthrow John. To make that argument requires independent evidence of political action, not merely a plausible psychological explanation. The distinction matters because a compelling biography can become circular: presumed resentment explains the book, and the book is then used to establish resentment.
+
 Alexios I died in August 1118 after thirty-seven years as emperor. His son John succeeded him. The transition has become inseparable in popular accounts from the claim that Anna Komnene attempted to obtain the throne for herself or her husband, Nikephoros Bryennios.
 
 The story is compelling, but the evidence requires more careful treatment than the familiar portrait of a defeated and resentful princess.

@@ -7,6 +7,8 @@ topic: History
 archive_order: 54
 ---
 
+The most useful question about Illyrian continuity is not whether a modern identity can be assigned to an ancient kingdom, but which forms of continuity the evidence can actually establish. A settlement sequence may demonstrate occupation across centuries without identifying the language spoken by its inhabitants. A linguistic reconstruction may suggest descent without establishing political continuity. Keeping these claims separate makes the investigation of Albanian origins more rigorous, not less meaningful.
+
 The eastern Adriatic was not occupied by a single uniform political community in antiquity. Greek and Roman writers used the name Illyrian for various peoples, and its geographical meaning changed over time. Coastal settlements, inland communities and kingdoms maintained different relationships with their neighbors.
 
 ## The wars with Rome

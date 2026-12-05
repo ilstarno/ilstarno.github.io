@@ -7,6 +7,8 @@ topic: History
 archive_order: 56
 ---
 
+Justinian's legal achievement and territorial restoration should be evaluated on different time horizons. A territorial acquisition depends on continuing military and fiscal capacity; a legal text can survive the political system that produced it and be adapted by later institutions. This distinction helps explain why the reception of Justinian's law cannot be measured simply by the durability of his conquests. It also cautions against interpreting the reign through a single verdict of success or failure.
+
 Justinian ruled the Eastern Roman Empire from 527 to 565 CE. Born in the Balkan region at Tauresium, whose precise modern identification has been debated, he inherited a state with substantial administrative and military resources.
 
 His reign is remarkable for the simultaneous pursuit of legal reform, religious unity, monumental construction and territorial expansion.
