@@ -45,3 +45,10 @@ test('workflow examples render real line breaks and valid JSON',async({page})=>{
  await expect(pdf.locator('pre')).toContainText('annualValue');
  expect(JSON.parse(await pdf.locator('pre').textContent()).annualValue).toBe(12000);
 });
+
+test('workflow examples preserve real line breaks and valid JSON',async({page})=>{
+ await page.goto('/');const flow=page.locator('.editorial-feature .project-flow');await expect(flow).toHaveAttribute('data-ready','true');
+ const output=flow.locator('pre');expect(await output.textContent()).toContain('\n');expect(await output.textContent()).not.toContain('\\n');
+ await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(output).toContainText('annualValue');
+ expect(JSON.parse(await output.textContent())).toMatchObject({annualValue:12000,currency:'EUR'});
+});
