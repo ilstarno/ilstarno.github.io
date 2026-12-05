@@ -45,5 +45,93 @@
     "body": "#b9b8ae",
     "edge": "#454642",
     "accent": "#ad7853"
+  },
+  "scene": {
+    "camera": {
+      "position": [
+        4.8,
+        3.4,
+        6.8
+      ],
+      "fov": 38
+    },
+    "pixelRatio": [
+      1,
+      1.5
+    ],
+    "lights": {
+      "ambient": 1.4,
+      "key": {
+        "position": [
+          4,
+          6,
+          5
+        ],
+        "intensity": 2.5
+      },
+      "fill": {
+        "position": [
+          -4,
+          2,
+          -3
+        ],
+        "intensity": 1.2
+      }
+    },
+    "geometry": {
+      "radius": 1.12,
+      "height": 0.28,
+      "sides": 6,
+      "capRadius": 1.04,
+      "capHeight": 0.025,
+      "capOffset": 0.15,
+      "markerRadius": 0.94,
+      "markerSize": [
+        0.13,
+        0.08,
+        0.22
+      ]
+    },
+    "motion": {
+      "damping": 4,
+      "initialAngle": 0.35,
+      "chapterAngle": 0.68,
+      "oscillationSpeed": 0.35,
+      "oscillationAmplitude": 0.08,
+      "initialTilt": -0.12,
+      "chapterTilt": 0.045,
+      "layerHeight": 0.33,
+      "viewportAnchor": 0.58
+    },
+    "states": [
+      {
+        "spacing": 0.12
+      },
+      {
+        "spacing": 0.12,
+        "twist": 0.14,
+        "offset": 0.72
+      },
+      {
+        "spacing": 0.48,
+        "offset": 0.72
+      },
+      {
+        "spacing": 0.33,
+        "offset": 0.72,
+        "fan": 0.08
+      },
+      {
+        "spacing": 0.12,
+        "offset": 0.72
+      },
+      {
+        "spacing": 0.12,
+        "offset": 0.72
+      }
+    ]
+  },
+  "navigation": {
+    "menu": "Menu"
   }
 }
