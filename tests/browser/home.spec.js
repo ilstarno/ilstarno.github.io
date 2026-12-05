@@ -16,3 +16,13 @@ test('shared theme',async({page})=>{
  await page.goto('/');const bg=await page.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor);
  await page.goto('/blog/');expect(await page.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor)).toBe(bg);
 });
+
+test('navy and platinum themes',async({page})=>{
+ await page.goto('/');
+ for(const [theme,color] of [['dark','rgb(8, 20, 38)'],['light','rgb(245, 248, 252)']]){
+  await page.evaluate(t=>{localStorage.setItem('site-theme',t);document.documentElement.dataset.theme=t},theme);
+  await expect(page.locator('body')).toHaveCSS('background-color',color);
+  await page.goto('/blog/');await expect(page.locator('body')).toHaveCSS('background-color',color);
+  await page.goto('/');
+ }
+});
