@@ -57,6 +57,6 @@ The implementation languages vary with the workload: Java and Go for enterprise 
 
 Technical notes on architecture, algorithms, document formats and systems programming.
 
-{% for post in site.posts limit:6 %}<div class="entry"><a href="{{ post.url }}">{{ post.title | escape }}</a><p class="meta">{{ post.date | date: "%-d %B %Y" }}</p></div>{% endfor %}
+{% for post in site.posts limit:6 %}<div class="entry"><a href="{{ post.url }}">{{ post.title | escape }}</a></div>{% endfor %}
 
 [All writing](/blog/)
