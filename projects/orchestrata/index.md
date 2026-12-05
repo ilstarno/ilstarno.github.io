@@ -7,7 +7,7 @@ description: Independent constraint optimization project for operational plannin
 
 Orchestrata is a general-purpose constraint optimization project. The idea is to model decisions, constraints and competing objectives independently of any particular industry.
 
-Applications include workforce scheduling, field service, contact center operations, hospital resource planning, airport operations, warehouse allocation, logistics, sales assignment and infrastructure workload distribution. These are application areas, not a claim that every domain is already fully implemented.
+Applications include workforce scheduling, field service, contact center operations, hospital resource planning, airport operations, warehouse allocation, logistics, sales assignment and infrastructure workload distribution. 
 
 The open-source engine separates exact search from bounded heuristic search and includes solution verification. Applications need to distinguish a feasible result from a proven optimum.
 

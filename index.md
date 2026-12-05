@@ -53,6 +53,10 @@ The implementation languages vary with the workload: Java and Go for enterprise 
 
 [pdfShield](/projects/pdfshield/) — reusable document processing.
 
+[ZarkWAF](/projects/zarkwaf/) — web application security.
+
+[pgShield](/projects/pgshield/) — PostgreSQL security.
+
 ## Writing
 
 Technical notes on architecture, algorithms, document formats and systems programming.

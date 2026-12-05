@@ -8,3 +8,6 @@
 - [Commodo AI](https://ilstarno.github.io/projects/commodo-ai/)
 - [pdfShield](https://ilstarno.github.io/projects/pdfshield/)
 - [Writing](https://ilstarno.github.io/blog/)
+
+- [ZarkWAF](https://ilstarno.github.io/projects/zarkwaf/)
+- [pgShield](https://ilstarno.github.io/projects/pgshield/)

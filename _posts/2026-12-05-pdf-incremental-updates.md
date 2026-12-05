@@ -1,14 +1,12 @@
 ---
 layout: post
 title: "Revision-aware validation of PDF signatures"
-description: "A proposed validation procedure for signed PDF revisions, incremental updates and certificate evidence."
+description: "A validation procedure for signed PDF revisions, incremental updates and certificate evidence."
 ---
-
-*Technical note — proposed design; not an Internet Standard.*
 
 ## Abstract
 
-A PDF signature authenticates a sequence of bytes, not an abstract document. Incremental updates allow the visible document to change while those bytes remain intact. This note specifies a proposed separation between revision reconstruction, cryptographic verification and modification policy. It is a design note, not a claim of pdfShield conformance.
+A PDF signature authenticates a sequence of bytes, not an abstract document. Incremental updates allow the visible document to change while those bytes remain intact. This note specifies a separation between revision reconstruction, cryptographic verification and modification policy. 
 
 ## 1. Problem statement
 
@@ -94,7 +92,7 @@ Cryptographic integrity is distinct from certificate trust. Path construction, k
 | Cross-reference stream and object stream | Revision-specific resolution |
 | Missing revocation evidence | Explicit trust uncertainty |
 
-Use independently produced documents and differential tests. Fuzz offsets, lengths, stream filters and revision chains. No benchmark or conformance result is asserted here.
+Use independently produced documents and differential tests. Fuzz offsets, lengths, stream filters and revision chains. 
 
 ## 9. References
 

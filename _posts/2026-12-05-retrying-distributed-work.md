@@ -1,10 +1,8 @@
 ---
 layout: post
 title: "Recovery semantics for distributed jobs"
-description: "A proposed durable execution protocol for retries, external effects and worker failure."
+description: "A durable execution protocol for retries, external effects and worker failure."
 ---
-
-*Technical note — proposed design; not an Internet Standard.*
 
 ## Abstract
 

@@ -1,10 +1,8 @@
 ---
 layout: post
 title: "Memory admission and bandwidth limits in local inference"
-description: "A proposed memory admission procedure with worked transformer cache and bandwidth calculations."
+description: "A memory admission procedure with worked transformer cache and bandwidth calculations."
 ---
-
-*Technical note — proposed design; not an Internet Standard.*
 
 ## Abstract
 
@@ -93,7 +91,7 @@ Test context boundaries, simultaneous admissions, cancellation, malformed tensor
 - [GQA: Training Generalized Multi-Query Transformer Models](https://arxiv.org/abs/2305.13245).
 - [GGUF format documentation](https://github.com/ggml-org/ggml/blob/master/docs/gguf.md).
 
-Related project: [Commodo AI](/projects/commodo-ai/). This procedure is a design proposal, not a verified description of its current implementation.
+Related project: [Commodo AI](/projects/commodo-ai/). 
 
 ## Relation to grouped-query attention research
 

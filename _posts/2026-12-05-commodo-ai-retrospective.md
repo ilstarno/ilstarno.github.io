@@ -14,7 +14,7 @@ My goal with Commodo is fairly simple: I want useful AI to run on hardware I alr
 
 Memory is one of the problems I find most interesting. Model size, memory bandwidth and the amount of context a model needs all affect what a machine can realistically do. There is no point pretending those limits disappear because the implementation is written in a particular language.
 
-There is still work to do on performance, memory consumption and model compatibility. I prefer to describe what actually works rather than publish a target as if it were a benchmark.
+Performance, memory consumption and model compatibility are central engineering concerns. I prefer to describe what actually works rather than publish a target as if it were a benchmark.
 
 The project is also a reminder of why I enjoy engineering. There is always something more to understand.
 

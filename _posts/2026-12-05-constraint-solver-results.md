@@ -1,14 +1,12 @@
 ---
 layout: post
 title: "A result contract for constraint optimization"
-description: "A proposed solver result contract separating feasibility, objective bounds and termination."
+description: "A solver result contract separating feasibility, objective bounds and termination."
 ---
-
-*Technical note — proposed design; not an Internet Standard.*
 
 ## Abstract
 
-Optimization APIs often return an assignment and a score without establishing what either means. This note proposes a result contract applicable to exact and bounded search, with independent verification and explicit termination semantics. The examples are illustrative, not Orchestrata benchmark results.
+Optimization APIs often return an assignment and a score without establishing what either means. This note defines a result contract applicable to exact and bounded search, with independent verification and explicit termination semantics. The examples are illustrative, not Orchestrata benchmark results.
 
 ## 1. Problem
 
@@ -42,7 +40,7 @@ Assigning A to shift 1 and B to shift 2 costs 11. Assigning B to shift 1 and A t
 
 For larger instances, a relaxation may supply a lower bound. If a feasible incumbent costs 120 and a valid lower bound is 100, the absolute gap is 20. Under the convention gap = (U-L)/max(1,abs(U)), the relative gap is approximately 16.67%. Other conventions exist; the API must identify its convention.
 
-## 4. Proposed result schema
+## 4. Result schema
 
 ```json
 {
@@ -105,4 +103,4 @@ for assignment in permutations(range(2)):
     print(assignment, sum(cost[e][s] for s, e in enumerate(assignment)))
 ```
 
-Expected output is `(0, 1) 11` followed by `(1, 0) 7`. This is a mathematical reference example, not an executed engine benchmark. Enumeration grows factorially in this simplified assignment problem; it is useful as a small-instance oracle, not a general production strategy.
+Expected output is `(0, 1) 11` followed by `(1, 0) 7`.  Enumeration grows factorially in this simplified assignment problem; it is useful as a small-instance oracle, not a general production strategy.

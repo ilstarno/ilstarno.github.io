@@ -8,6 +8,9 @@ Projects, experiments and technical notes.
 - [Orchestrata](https://ilstarno.github.io/Orchestrata/) — a constraint optimization engine for planning and decision-making across business operations.
 - [Commodo AI](https://ilstarno.github.io/projects/commodo-ai/) — an experiment in running useful AI on ordinary hardware.
 
+- [ZarkWAF](https://ilstarno.github.io/projects/zarkwaf/) — web application security.
+- [pgShield](https://ilstarno.github.io/projects/pgshield/) — PostgreSQL security.
+
 ## Writing
 
 - [Why I wanted to understand PDF](https://ilstarno.github.io/blog/pdfshield-retrospective/)
