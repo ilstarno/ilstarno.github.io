@@ -27,3 +27,8 @@
 .landscape-index h2{font-size:clamp(24px,3vw,42px);letter-spacing:-.045em}
 .landscape-index h2 a{text-decoration:none;color:var(--ink)}
 @media(max-width:760px){.landscape-index article{grid-template-columns:1fr;gap:8px}.landscape-copy h1{max-width:100%}.landscape-detail a{min-height:44px}}
+
+.landscape-stage{overflow:hidden;contain:layout paint}
+.terrain-pin{background:var(--bg);border:0;border-bottom:1px solid var(--link);font-weight:500;padding:8px 12px}
+.landscape-projects{gap:0 18px}
+@media(max-width:760px){.landscape-copy h1{margin-bottom:18px}.landscape-copy p{margin-bottom:12px}.landscape-stage{height:clamp(230px,70vw,340px)}.landscape-projects{gap:0 14px}}

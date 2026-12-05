@@ -53,7 +53,7 @@ function Landscape({selected,onSelect}){
       <mesh position={[0,settings.pin.height,0]} onClick={e=>{e.stopPropagation();onSelect(i);}}>
         <sphereGeometry args={[settings.pin.radius,16,12]}/><meshStandardMaterial color={settings.route} emissive={settings.route} emissiveIntensity={selected===i?.7:.12}/>
       </mesh>
-      <Html position={[0,settings.pin.labelHeight,0]} center><button className="terrain-pin" aria-pressed={selected===i} onClick={()=>onSelect(i)}>{p.name}</button></Html>
+      {selected===i && <Html position={[0,settings.pin.labelHeight,0]} center><button className="terrain-pin" aria-pressed={true} onClick={()=>onSelect(i)}>{p.name}</button></Html>}
     </group>)}
   </group>;
 }
