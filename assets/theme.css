@@ -23,3 +23,5 @@ body .reading th{background:var(--panel)}
 ::selection{background:var(--action);color:var(--action-ink)}
 
 .brand-mention{display:inline-flex;align-items:baseline;gap:.28em;white-space:nowrap}.brand-mention svg{width:.88em;height:.88em;align-self:center;flex:none;color:var(--link)}
+
+.section-icon{display:inline-flex;align-items:center;gap:.45em}.section-icon svg{flex:none;color:currentColor}

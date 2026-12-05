@@ -3,7 +3,7 @@ import brands from '../../content/brands.json';
 const registry=Object.values(icons).filter(x=>x&&typeof x==='object'&&x.slug&&x.path);
 const entries=brands.map(b=>({...b,icon:registry.find(i=>i.slug===b.slug)})).filter(b=>b.icon);
 const escaped=entries.map(b=>b.name.replace(/[.*+?^$${}()|[\]\\]/g,'\\$&'));
-const pattern=new RegExp('\\b('+escaped.join('|')+')\\b','g');
+const pattern=new RegExp('(?<![\\w])('+escaped.join('|')+')(?![\\w])','g');
 export function brandMarkup(html){
  if(!entries.length)return html;
  let blocked=0;

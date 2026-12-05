@@ -74,5 +74,65 @@
   {
     "name": "Inkling Mini",
     "slug": "thinkingmachineslab"
+  },
+  {
+    "name": "Zig",
+    "slug": "zig"
+  },
+  {
+    "name": "Rust",
+    "slug": "rust"
+  },
+  {
+    "name": "Java",
+    "slug": "openjdk"
+  },
+  {
+    "name": "Python",
+    "slug": "python"
+  },
+  {
+    "name": "Go",
+    "slug": "go"
+  },
+  {
+    "name": "C#",
+    "slug": "csharp"
+  },
+  {
+    "name": "C++",
+    "slug": "cplusplus"
+  },
+  {
+    "name": "PHP",
+    "slug": "php"
+  },
+  {
+    "name": "JavaScript",
+    "slug": "javascript"
+  },
+  {
+    "name": "TypeScript",
+    "slug": "typescript"
+  },
+  {
+    "name": "React",
+    "slug": "react"
+  },
+  {
+    "name": "WebAssembly",
+    "slug": "webassembly"
+  },
+  {
+    "name": "Node.js",
+    "slug": "nodedotjs"
+  },
+  {
+    "name": "Kotlin",
+    "slug": "kotlin"
+  },
+  {
+    "name": "Swift",
+    "slug": "swift"
   }
 ]
