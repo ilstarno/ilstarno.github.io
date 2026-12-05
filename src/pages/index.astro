@@ -9,7 +9,8 @@ const p = page('index.md');
 const recent = papers().slice(0, 6);
 ---
 <Site title={p.title} description={p.description}>
-  <div class="home-experience">
+  <div class="home-experience immersive-home">
+    <div class="immersive-world" aria-hidden="true"><EngineeringSculpture client:load /></div>
     <section class="home-intro">
       <div class="hero-copy">
         <p class="home-kicker">{home.kicker}</p>
@@ -19,7 +20,6 @@ const recent = papers().slice(0, 6);
           {home.links.map(link => <a href={link.href}>{link.label} →</a>)}
         </div>
       </div>
-      <EngineeringSculpture client:visible />
       <a class="scroll-cue" href="#independent-work">{home.scrollLabel} ↓</a>
     </section>
     <section class="home-section" id="independent-work" data-reveal>
@@ -27,9 +27,9 @@ const recent = papers().slice(0, 6);
         <h2>{home.projectsHeading}</h2>
         <p>{home.projectIntro}</p>
       </div>
-      <div class="project-index">
+      <div class="immersive-projects">
         {home.projects.map(([name, slug, description], index) => (
-          <a class="project-tile" href={'/projects/' + slug + '/'}>
+          <a class="immersive-project" href={'/projects/' + slug + '/'}>
             <span class="project-number">{String(index + 1).padStart(2, '0')}</span>
             <strong>{name}</strong>
             <p>{description}</p>

@@ -44,17 +44,6 @@ export default function EngineeringSculpture() {
             reducedMotion={reducedMotion} />
         </SceneBoundary>}
       </div>
-      <p className="sculpture-instructions">{config.instructions}</p>
-      <div className="sculpture-navigation" role="group" aria-label={config.label}>
-        {config.projects.map((item, index) => (
-          <Button key={item.name} aria-pressed={index === selected}
-            onPress={() => setSelected(index)}>{item.name}</Button>
-        ))}
-      </div>
-      <div className="sculpture-selection" aria-live="polite">
-        <div><strong>{project.name}</strong><p>{project.description}</p></div>
-        <a href={project.href}>{config.open} →</a>
-      </div>
     </section>
   );
 }

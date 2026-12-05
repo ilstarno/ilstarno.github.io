@@ -112,3 +112,35 @@
   .home-experience .project-tile { transition: none; }
   .home-experience .project-tile:hover { transform: none; }
 }
+
+/* The scene is a viewport environment, not a card. */
+.immersive-home { position: relative; isolation: isolate; }
+.immersive-world { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.immersive-world .engineering-sculpture, .immersive-world .sculpture-stage { width: 100%; height: 100%; }
+.immersive-world .sculpture-stage > div { inset: 0 -22% 0 18%; }
+.immersive-home .home-intro { display: flex; align-items: center; min-height: 90svh; padding: 0 0 64px; }
+.immersive-home .home-intro::before { display: none; }
+.immersive-home .hero-copy { max-width: 49%; }
+.immersive-home .home-intro h1 { font-size: clamp(56px, 8.5vw, 128px); }
+.immersive-home .home-section { position: relative; border: 0; padding-block: clamp(64px, 12vh, 160px); }
+.immersive-home .section-intro { display: block; max-width: 45%; }
+.immersive-home .section-intro p { margin-top: 20px; }
+.immersive-projects { display: flex; flex-direction: column; }
+.immersive-project { min-height: 58svh; width: 46%; display: flex; flex-direction: column; justify-content: center; position: relative; border-top: 1px solid var(--line); text-decoration: none; padding: 36px 30px 36px 0; }
+.immersive-project strong { font-size: clamp(40px, 6vw, 82px); letter-spacing: -.06em; line-height: 1; }
+.immersive-project p { font-size: clamp(16px, 2vw, 22px); max-width: 30ch; }
+.immersive-project .project-number { margin-bottom: 24px; }
+.immersive-project .project-arrow { top: 36px; right: 12px; }
+.immersive-home .writing-section, .immersive-home .practice-section { background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
+@media(max-width:800px) {
+  .immersive-world .sculpture-stage > div { inset: -12% -25% 22%; }
+  .immersive-home .home-intro { min-height: 94svh; align-items: flex-end; padding-bottom: 70px; }
+  .immersive-home .hero-copy { max-width: 100%; padding-top: 48svh; }
+  .immersive-home .home-intro h1 { font-size: clamp(46px, 11vw, 80px); }
+  .immersive-home .section-intro { max-width: 100%; }
+  .immersive-project { width: 100%; min-height: 65svh; justify-content: flex-end; padding-bottom: 40px; }
+  .immersive-project strong, .immersive-project p, .immersive-home .hero-copy { text-shadow: 0 0 12px var(--bg), 0 0 24px var(--bg); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .immersive-world { position: absolute; height: 90svh; }
+}
