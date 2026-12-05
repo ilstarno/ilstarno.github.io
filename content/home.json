@@ -1,6 +1,6 @@
 {
-  "heading": "Software and notes.",
-  "intro": "Engineering work, algorithms and systems. From operational problems to the details of memory, protocols and execution.",
+  "heading": "Systems worth understanding.",
+  "intro": "Software engineering, computational research and the work behind reliable systems.",
   "links": [
     {
       "label": "Read the papers",
@@ -66,5 +66,8 @@
       "kind": "pdf",
       "image": "/assets/diagrams/pdf-byte-offsets.svg"
     }
-  ]
+  ],
+  "projectIntro": "Independent engineering across optimization, local inference, document processing and infrastructure.",
+  "writingIntro": "Experiments, numerical evidence and the details that make systems work.",
+  "scrollLabel": "Explore the work"
 }
