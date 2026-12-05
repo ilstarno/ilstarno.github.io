@@ -10,7 +10,6 @@ const recent = papers().slice(0, 6);
 ---
 <Site title={p.title} description={p.description}>
   <div class="home-experience immersive-home">
-    <div class="immersive-world" aria-hidden="true"><EngineeringSculpture client:load /></div>
     <section class="home-intro">
       <div class="hero-copy">
         <p class="home-kicker">{home.kicker}</p>
@@ -20,6 +19,7 @@ const recent = papers().slice(0, 6);
           {home.links.map(link => <a href={link.href}>{link.label} →</a>)}
         </div>
       </div>
+      <div class="hero-art" aria-hidden="true"><EngineeringSculpture client:load /></div>
       <a class="scroll-cue" href="#independent-work">{home.scrollLabel} ↓</a>
     </section>
     <section class="home-section" id="independent-work" data-reveal>

@@ -38,7 +38,7 @@ function ScrollCamera({ reducedMotion }) {
   const { camera } = useThree();
   useFrame((_, delta) => {
     if (reducedMotion) return;
-    const progress = Math.min(1, window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight));
+    const progress = Math.min(1, window.scrollY / Math.max(1, window.innerHeight));
     const angle = .65 + progress * Math.PI * 1.4;
     const distance = 6.8 - Math.sin(progress * Math.PI) * 1.4;
     const blend = 1 - Math.exp(-delta * 3);

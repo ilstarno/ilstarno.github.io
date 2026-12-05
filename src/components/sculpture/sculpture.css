@@ -11,3 +11,6 @@
 .sculpture-selection { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid var(--line); padding: 16px 0; margin-top: 16px; }
 .sculpture-selection p { margin: 4px 0 0; font-size: 14px; }
 @media(max-width:480px) { .sculpture-stage { height: 310px; } }
+
+.hero-art .sculpture-stage { height: clamp(260px,42vw,540px); }
+@media(max-width:800px){.hero-art .sculpture-stage{height:clamp(230px,75vw,380px)}}
