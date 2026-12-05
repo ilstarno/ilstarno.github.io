@@ -21,17 +21,17 @@
         {
           "title": "PDF",
           "description": "An incoming agreement contains business information.",
-          "example": "Agreement #1042\\nCustomer: Northwind\\nAnnual value: €12,000"
+          "example": "Agreement #1042\nCustomer: Northwind\nAnnual value: €12,000"
         },
         {
           "title": "Data",
           "description": "A structured representation can be passed to an application or agent.",
-          "example": "{\\n  \"agreement\": 1042,\\n  \"annualValue\": 12000,\\n  \"currency\": \"EUR\"\\n}"
+          "example": "{\n  \"agreement\": 1042,\n  \"annualValue\": 12000,\n  \"currency\": \"EUR\"\n}"
         },
         {
           "title": "Contract",
           "description": "Approved data populates a reusable agreement template.",
-          "example": "Agreement #1042\\nReview → Approval → Signature"
+          "example": "Agreement #1042\nReview → Approval → Signature"
         }
       ]
     },
@@ -44,17 +44,17 @@
         {
           "title": "Demand",
           "description": "Work arrives with different requirements.",
-          "example": "Job A: electrical\\nJob B: inspection"
+          "example": "Job A: electrical\nJob B: inspection"
         },
         {
           "title": "Constraints",
           "description": "Skills and availability restrict assignments.",
-          "example": "Alex: electrical\\nSam: inspection"
+          "example": "Alex: electrical\nSam: inspection"
         },
         {
           "title": "Allocation",
           "description": "A feasible illustrative assignment.",
-          "example": "Alex → Job A\\nSam → Job B"
+          "example": "Alex → Job A\nSam → Job B"
         }
       ]
     },
@@ -77,7 +77,7 @@
         {
           "title": "Execution",
           "description": "Admit the workload only when the budget permits.",
-          "example": "Available: 8 GiB\\nRequired: 7 GiB"
+          "example": "Available: 8 GiB\nRequired: 7 GiB"
         }
       ]
     },
