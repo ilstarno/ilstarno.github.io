@@ -43,5 +43,28 @@
   "allPapers": "All papers",
   "practiceHeading": "Engineering practice",
   "practice": "Enterprise systems, optimization, document integrity, communications and distributed processing. The work spans implementation, technical direction and production delivery.",
-  "practiceLink": "Problems and solutions"
+  "practiceLink": "Problems and solutions",
+  "kicker": "Engineering / Research / Software",
+  "sketches": [
+    {
+      "label": "Optimization",
+      "description": "Compare feasible assignments and their costs.",
+      "href": "/blog/constraint-solver-results/",
+      "kind": "assignment"
+    },
+    {
+      "label": "Memory",
+      "description": "Inspect the allocation of model weights and cache.",
+      "href": "/blog/local-inference-memory/",
+      "kind": "memory",
+      "image": "/assets/diagrams/inference-kv-layout.svg"
+    },
+    {
+      "label": "Documents",
+      "description": "Follow the byte ranges of a signed revision.",
+      "href": "/blog/pdf-incremental-updates/",
+      "kind": "pdf",
+      "image": "/assets/diagrams/pdf-byte-offsets.svg"
+    }
+  ]
 }

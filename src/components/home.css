@@ -21,3 +21,36 @@
 .project-index p { color: var(--muted); margin: 6px 0 0; }
 @media(max-width:720px) { .home-intro,.project-index { grid-template-columns: 1fr; } }
 @media(prefers-reduced-motion:reduce) { .assignment-edges { animation: none; } .project-index a { transition: none; } }
+
+.home-intro {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  min-height: 430px;
+  padding-block: clamp(32px, 7vw, 90px);
+}
+.home-intro h1 { font-size: clamp(44px, 7vw, 86px); letter-spacing: -.065em; }
+.home-intro .home-kicker { font: 12px/1.5 monospace; letter-spacing: .06em; margin-bottom: 24px; }
+.home-links a { padding-block: 8px; }
+.engineering-atlas { min-width: 0; border: 1px solid var(--line); background: var(--panel); }
+.atlas-tabs { display: flex; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+.atlas-tabs button { flex: 1; min-height: 44px; padding: 10px; font: inherit; font-size: 13px; background: transparent; color: var(--ink); border: 0; cursor: pointer; }
+.atlas-tabs button[aria-pressed=true] { box-shadow: inset 0 -2px var(--link); background: var(--bg); }
+.atlas-stage { min-height: 230px; display: grid; align-items: center; padding: 12px; animation: atlas-enter .3s ease-out; }
+.atlas-stage img { width: 100%; height: auto; display: block; }
+.atlas-stage .constraint-sketch { border: 0; padding: 4px; }
+.atlas-caption { padding: 16px 20px; border-top: 1px solid var(--line); font-size: 14px; }
+.atlas-caption p { font-size: 14px; margin: 0 0 8px; }
+.home-section { padding-block: 18px 36px; }
+.home-section > h2 { font-size: clamp(28px,4vw,40px); }
+.project-index { grid-template-columns: repeat(auto-fit,minmax(min(100%,250px),1fr)); }
+.project-index a { min-height: 112px; }
+@keyframes atlas-enter { from { opacity: .35; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+@media(max-width: 800px) {
+  .home-intro { grid-template-columns: 1fr; min-height: 0; }
+  .home-intro h1 { max-width: 18ch; }
+}
+@media(max-width: 400px) {
+  .atlas-stage { padding: 6px; min-height: 160px; }
+  .atlas-tabs button { padding: 8px 5px; font-size: 12px; }
+  .home-intro h1 { font-size: 42px; }
+}
+@media(prefers-reduced-motion:reduce) { .atlas-stage { animation: none; } }

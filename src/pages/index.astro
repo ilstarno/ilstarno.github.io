@@ -1,7 +1,7 @@
 ---
 import { page, papers } from '../lib/content.js';
 import Site from '../layouts/Site.astro';
-import ConstraintSketch from '../components/ConstraintSketch.jsx';
+import EngineeringAtlas from '../components/EngineeringAtlas.jsx';
 import '../components/home.css';
 
 const p = page('index.md');
@@ -12,15 +12,16 @@ const projects = home.projects;
 <Site title={p.title} description={p.description}>
   <section class="home-intro">
     <div>
+      <p class="home-kicker">{home.kicker}</p>
       <h1>{home.heading}</h1>
       <p>{home.intro}</p>
       <div class="home-links">
         {home.links.map(link => <a href={link.href}>{link.label} →</a>)}
       </div>
     </div>
-    <ConstraintSketch client:visible />
+    <EngineeringAtlas client:visible sketches={home.sketches} />
   </section>
-  <section>
+  <section class="home-section">
     <h2>{home.projectsHeading}</h2>
     <div class="project-index">
       {projects.map(([name, slug, description]) => (
@@ -31,7 +32,7 @@ const projects = home.projects;
       ))}
     </div>
   </section>
-  <section>
+  <section class="home-section">
     <h2>{home.writingHeading}</h2>
     {recent.map(paper => (
       <article class="entry">
@@ -41,7 +42,7 @@ const projects = home.projects;
     ))}
     <a href="/blog/">{home.allPapers} →</a>
   </section>
-  <section>
+  <section class="home-section">
     <h2>{home.practiceHeading}</h2>
     <p>{home.practice}</p>
     <a href="/work/">{home.practiceLink} →</a>
