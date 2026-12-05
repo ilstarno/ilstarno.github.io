@@ -27,3 +27,5 @@ body .reading th{background:var(--panel)}
 .section-icon{display:inline-flex;align-items:center;gap:.45em}.section-icon svg{flex:none;color:currentColor}
 
 body .brand-mention,body .section-icon{display:inline-flex;align-items:center;gap:.38em;vertical-align:middle;line-height:inherit}body .brand-mention svg,body .section-icon svg{display:block;width:1em;height:1em;flex:0 0 1em;align-self:center;margin:0;vertical-align:middle}body .experience-menu nav a,body .site-footer nav a{display:flex;align-items:center;gap:.4em}body .reading h2 .brand-mention,body .reading h3 .brand-mention{vertical-align:baseline}body .flow-steps button{align-items:center;justify-content:center}body .flow-steps button svg{display:block;margin:0;flex-shrink:0}
+
+.article-listen{margin-block:16px;scroll-margin-top:100px}.entry-share{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.essay-listen{display:inline-flex;align-items:center;min-height:40px}

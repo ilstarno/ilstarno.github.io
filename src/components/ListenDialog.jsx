@@ -8,7 +8,7 @@ export default function ListenDialog() {
   const label = { idle: 'Play', playing: 'Pause', paused: 'Resume' }[speech.status];
 
   return (
-    <ReaderDialog label="Listen" title="Listen to this paper">
+    <ReaderDialog label="Listen" title="Listen to this article">
       {speech.supported ? (
         <>
           <p>Read aloud using your browser's speech engine.</p>

@@ -1,4 +1,6 @@
 ---
+import ListenDialog from '../../components/ListenDialog.jsx';
+import '../../components/tools.css';
 import ProjectIdentity from '../../components/ProjectIdentity.astro';
 import { papers } from '../../lib/content.js';
 import Site from '../../layouts/Site.astro';
@@ -13,6 +15,7 @@ const { p } = Astro.props;
   <article class="reading">
     <a href={p.category==='personal'?'/personal/':'/blog/'}>All writing</a>
     <h1>{p.title}</h1>
+    <div id="listen" class="article-listen reader-tools"><ListenDialog client:load /></div>
     <ProjectIdentity slug={p.slug} />
     <div set:html={p.html}></div>
     <p><a href={'/blog/' + p.slug + '.md'}>Markdown source</a></p>
