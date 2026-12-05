@@ -259,6 +259,433 @@
       "radius": 0.13,
       "height": 0.12,
       "labelHeight": 0.3
+    },
+    "asset": {
+      "url": "/models/engineering-landscape.gltf",
+      "columnSegments": 24,
+      "materials": {
+        "stone": "#77736a",
+        "concrete": "#b4b0a4",
+        "dark": "#343632",
+        "bronze": "#a47a50",
+        "glass": "#65716d"
+      },
+      "terraces": [
+        {
+          "size": [
+            7,
+            0.32,
+            5.8
+          ],
+          "position": [
+            0,
+            -0.16,
+            0
+          ],
+          "material": "stone"
+        },
+        {
+          "size": [
+            5.8,
+            0.36,
+            4.7
+          ],
+          "position": [
+            0.25,
+            0.18,
+            -0.2
+          ],
+          "material": "concrete"
+        },
+        {
+          "size": [
+            3.7,
+            0.36,
+            3.3
+          ],
+          "position": [
+            0.8,
+            0.54,
+            -0.5
+          ],
+          "material": "stone"
+        }
+      ],
+      "landmarks": [
+        {
+          "elevation": 0.02,
+          "elements": [
+            {
+              "kind": "box",
+              "size": [
+                1.1,
+                0.12,
+                0.9
+              ],
+              "position": [
+                0,
+                0.06,
+                0
+              ],
+              "material": "concrete"
+            },
+            {
+              "kind": "column",
+              "radius": 0.065,
+              "height": 0.65,
+              "position": [
+                -0.4,
+                0.42,
+                -0.3
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "column",
+              "radius": 0.065,
+              "height": 0.65,
+              "position": [
+                -0.4,
+                0.42,
+                0.3
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "column",
+              "radius": 0.065,
+              "height": 0.65,
+              "position": [
+                0,
+                0.42,
+                -0.3
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "column",
+              "radius": 0.065,
+              "height": 0.65,
+              "position": [
+                0,
+                0.42,
+                0.3
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "column",
+              "radius": 0.065,
+              "height": 0.65,
+              "position": [
+                0.4,
+                0.42,
+                -0.3
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "column",
+              "radius": 0.065,
+              "height": 0.65,
+              "position": [
+                0.4,
+                0.42,
+                0.3
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "box",
+              "size": [
+                1.15,
+                0.12,
+                0.95
+              ],
+              "position": [
+                0,
+                0.8,
+                0
+              ],
+              "material": "bronze"
+            }
+          ]
+        },
+        {
+          "elevation": 0.36,
+          "elements": [
+            {
+              "kind": "box",
+              "size": [
+                0.85,
+                0.12,
+                0.7
+              ],
+              "position": [
+                0,
+                0.1,
+                0
+              ],
+              "material": "concrete"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.85,
+                0.12,
+                0.7
+              ],
+              "position": [
+                0,
+                0.29000000000000004,
+                0
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.85,
+                0.12,
+                0.7
+              ],
+              "position": [
+                0,
+                0.48,
+                0
+              ],
+              "material": "concrete"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.85,
+                0.12,
+                0.7
+              ],
+              "position": [
+                0,
+                0.67,
+                0
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.12,
+                0.85,
+                0.12
+              ],
+              "position": [
+                -0.35,
+                0.45,
+                0.25
+              ],
+              "material": "bronze"
+            }
+          ]
+        },
+        {
+          "elevation": 0.36,
+          "elements": [
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.065,
+                0.65
+              ],
+              "position": [
+                0,
+                0.1,
+                0
+              ],
+              "material": "concrete"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.065,
+                0.65
+              ],
+              "position": [
+                0.045,
+                0.20500000000000002,
+                0
+              ],
+              "material": "concrete"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.065,
+                0.65
+              ],
+              "position": [
+                0.09,
+                0.31,
+                0
+              ],
+              "material": "concrete"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.065,
+                0.65
+              ],
+              "position": [
+                0.135,
+                0.41500000000000004,
+                0
+              ],
+              "material": "concrete"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.065,
+                0.65
+              ],
+              "position": [
+                0.18,
+                0.52,
+                0
+              ],
+              "material": "concrete"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.22,
+                0.15,
+                0.22
+              ],
+              "position": [
+                0.25,
+                0.68,
+                0
+              ],
+              "material": "bronze"
+            }
+          ]
+        },
+        {
+          "elevation": 0.72,
+          "elements": [
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.1,
+                0.9
+              ],
+              "position": [
+                0,
+                0.05,
+                0
+              ],
+              "material": "concrete"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.12,
+                0.75,
+                0.9
+              ],
+              "position": [
+                -0.38,
+                0.45,
+                0
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.12,
+                0.75,
+                0.9
+              ],
+              "position": [
+                0.38,
+                0.45,
+                0
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "box",
+              "size": [
+                0.9,
+                0.12,
+                0.9
+              ],
+              "position": [
+                0,
+                0.87,
+                0
+              ],
+              "material": "bronze"
+            }
+          ]
+        },
+        {
+          "elevation": 0.36,
+          "elements": [
+            {
+              "kind": "column",
+              "radius": 0.23,
+              "height": 0.65,
+              "position": [
+                -0.25,
+                0.35,
+                0
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "column",
+              "radius": 0.23,
+              "height": 0.65,
+              "position": [
+                0.25,
+                0.35,
+                0
+              ],
+              "material": "dark"
+            },
+            {
+              "kind": "column",
+              "radius": 0.25,
+              "height": 0.08,
+              "position": [
+                -0.25,
+                0.72,
+                0
+              ],
+              "material": "bronze"
+            },
+            {
+              "kind": "column",
+              "radius": 0.25,
+              "height": 0.08,
+              "position": [
+                0.25,
+                0.72,
+                0
+              ],
+              "material": "bronze"
+            }
+          ]
+        }
+      ]
     }
   }
 }
