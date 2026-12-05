@@ -1,4 +1,10 @@
 ---
-import {page,papers} from '../lib/content.js';import Site from '../layouts/Site.astro';const p=page('index.md');
+import { page, papers } from '../lib/content.js';
+import Site from '../layouts/Site.astro';
+const p = page('index.md');
+const recent = papers().slice(0, 6);
 ---
-<Site title={p.title} description={p.description}><div set:html={p.html}/>{papers().slice(0,6).map(a=><div class="entry"><a href={'/blog/'+a.slug+'/'}>{a.title}</a></div>)}</Site>
+<Site title={p.title} description={p.description}>
+  <div set:html={p.html}></div>
+  {recent.map((a) => <div class="entry"><a href={'/blog/' + a.slug + '/'}>{a.title}</a></div>)}
+</Site>

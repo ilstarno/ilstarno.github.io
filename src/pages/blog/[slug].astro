@@ -1,4 +1,18 @@
 ---
-import {papers} from '../../lib/content.js';import Site from '../../layouts/Site.astro';export function getStaticPaths(){return papers().map(p=>({params:{slug:p.slug},props:{p}}))}const {p}=Astro.props;
+import { papers } from '../../lib/content.js';
+import Site from '../../layouts/Site.astro';
+
+export function getStaticPaths() {
+  return papers().map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+
+const { p } = Astro.props;
 ---
-<Site title={p.title} description={p.description} paper={true}><article class="reading"><a href="/blog/">All writing</a><h1>{p.title}</h1><div set:html={p.html}/></article></Site>
+<Site title={p.title} description={p.description} paper={true}>
+  <article class="reading">
+    <a href="/blog/">All writing</a>
+    <h1>{p.title}</h1>
+    <div set:html={p.html}></div>
+    <p><a href={'/blog/' + p.slug + '.md'}>Markdown source</a></p>
+  </article>
+</Site>
