@@ -52,3 +52,17 @@ test('workflow examples preserve real line breaks and valid JSON',async({page})=
  await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(output).toContainText('annualValue');
  expect(JSON.parse(await output.textContent())).toMatchObject({annualValue:12000,currency:'EUR'});
 });
+
+test('workflow examples contain real line breaks and valid JSON',async({page})=>{
+ await page.goto('/');
+ for(const flow of await page.locator('.project-flow').all()){
+  await expect(flow).toHaveAttribute('data-ready','true');
+  for(const button of await flow.getByRole('button').all()){
+   await button.click();
+   const output=await flow.locator('pre').textContent();
+   expect(output).not.toContain(String.fromCharCode(92)+'n');
+   expect(output).toContain(String.fromCharCode(10));
+   if(output.trim().startsWith('{'))expect(()=>JSON.parse(output)).not.toThrow();
+  }
+ }
+});
