@@ -1,4 +1,5 @@
 ---
+import ProjectIdentity from '../components/ProjectIdentity.astro';
 import { page } from '../lib/content.js';
 import Site from '../layouts/Site.astro';
 
@@ -13,5 +14,6 @@ export function getStaticPaths() {
 const { p } = Astro.props;
 ---
 <Site title={p.title} description={p.description}>
+  <ProjectIdentity project={Astro.params.path === 'projects/commodo-ai' ? 'commodo' : Astro.params.path === 'projects/orchestrata' ? 'orchestrata' : undefined} />
   <div set:html={p.html}></div>
 </Site>

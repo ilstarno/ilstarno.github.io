@@ -56,3 +56,17 @@ Verification, rejection and the cost of speculative work.
 ### [Preparing model storage without changing tensor bytes](/blog/commodo-model-layout/)
 
 An experimental aligned tensor layout and its verification boundary.
+
+## Numerical kernels and memory research
+
+### [When vector instructions preserve the scalar result](/blog/commodo-vector-kernels/)
+
+Ordered quantized arithmetic and paired CPU latency measurements.
+
+### [The identity of an attention checkpoint](/blog/commodo-cache-checkpoints/)
+
+Exact prefix reuse and the separation of cache state from durable progress.
+
+### [Physical memory, address space and device budgets](/blog/commodo-memory-pools/)
+
+Why memory observations cannot be treated as interchangeable capacity.

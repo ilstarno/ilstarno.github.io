@@ -1,0 +1,19 @@
+---
+import identities from '../../content/project-imagery.json';
+const { slug, project } = Astro.props;
+const identity = project ? identities[project] : Object.values(identities).find(item => item.slugs.includes(slug) || (item.prefix && slug?.startsWith(item.prefix)));
+---
+{identity && (
+  <aside class="project-identity">
+    <a href={identity.href}>
+      <img src={identity.image} alt={identity.alt} loading="lazy" />
+      <span>{identity.name} →</span>
+    </a>
+  </aside>
+)}
+<style>
+.project-identity { margin: 24px 0 36px; border: 1px solid var(--line); }
+.project-identity a { display: block; text-decoration: none; }
+.project-identity img { display: block; width: 100%; max-height: 170px; object-fit: contain; background: #faf9f5; }
+.project-identity span { display: block; padding: 12px 16px; border-top: 1px solid var(--line); font: 14px/1.5 system-ui,sans-serif; }
+</style>

@@ -1,0 +1,26 @@
+{
+  "commodo": {
+    "name": "Commodo AI",
+    "href": "/projects/commodo-ai/",
+    "image": "/assets/diagrams/inference-kv-layout.svg",
+    "alt": "Key and value cache memory layout",
+    "slugs": [
+      "local-inference-memory",
+      "commodo-ai-retrospective",
+      "commodo-vector-kernels",
+      "commodo-cache-checkpoints",
+      "commodo-memory-pools"
+    ],
+    "prefix": "commodo-"
+  },
+  "orchestrata": {
+    "name": "Orchestrata",
+    "href": "/projects/orchestrata/",
+    "image": "/assets/diagrams/routesolver-local-search.svg",
+    "alt": "Tour relocation and constraint optimization",
+    "slugs": [
+      "constraint-solver-results",
+      "orchestrata-retrospective"
+    ]
+  }
+}
