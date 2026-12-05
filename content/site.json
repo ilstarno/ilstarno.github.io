@@ -1,0 +1,67 @@
+{
+  "brand": "ilstarno",
+  "navigation": [
+    [
+      "Work",
+      "/work/"
+    ],
+    [
+      "Projects",
+      "/projects/"
+    ],
+    [
+      "Writing",
+      "/blog/"
+    ],
+    [
+      "About",
+      "/about/"
+    ]
+  ],
+  "footer": {
+    "heading": "Correspondence",
+    "description": "Technical questions, corrections and discussions.",
+    "contact": "Get in touch",
+    "contactUrl": "https://www.linkedin.com/in/indrit-z-3b6b8ba6/",
+    "groups": [
+      {
+        "heading": "Explore",
+        "links": [
+          [
+            "Writing",
+            "/blog/"
+          ],
+          [
+            "Projects",
+            "/projects/"
+          ],
+          [
+            "Engineering work",
+            "/work/"
+          ]
+        ]
+      },
+      {
+        "heading": "Elsewhere",
+        "links": [
+          [
+            "GitHub",
+            "https://github.com/ilstarno"
+          ],
+          [
+            "LinkedIn",
+            "https://www.linkedin.com/in/indrit-z-3b6b8ba6/"
+          ],
+          [
+            "RSS",
+            "/feed.xml"
+          ],
+          [
+            "Agent index",
+            "/llms.txt"
+          ]
+        ]
+      }
+    ]
+  }
+}

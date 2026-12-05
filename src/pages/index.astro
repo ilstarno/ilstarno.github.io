@@ -6,28 +6,22 @@ import '../components/home.css';
 
 const p = page('index.md');
 const recent = papers().slice(0, 6);
-const projects = [
-  ['Orchestrata', 'orchestrata', 'Constraint optimization and operational planning.'],
-  ['Commodo AI', 'commodo-ai', 'Local inference and memory-aware execution.'],
-  ['pdfShield', 'pdfshield', 'Document processing and signature integrity.'],
-  ['ZarkWAF', 'zarkwaf', 'HTTP boundaries and application security.'],
-  ['pgShield', 'pgshield', 'Database security.']
-];
+import home from '../../content/home.json';
+const projects = home.projects;
 ---
 <Site title={p.title} description={p.description}>
   <section class="home-intro">
     <div>
-      <h1>Software and notes.</h1>
-      <p>Engineering work, algorithms and systems. From operational problems to the details of memory, protocols and execution.</p>
+      <h1>{home.heading}</h1>
+      <p>{home.intro}</p>
       <div class="home-links">
-        <a href="/blog/">Read the papers →</a>
-        <a href="/work/">Engineering work →</a>
+        {home.links.map(link => <a href={link.href}>{link.label} →</a>)}
       </div>
     </div>
     <ConstraintSketch client:visible />
   </section>
   <section>
-    <h2>Independent work</h2>
+    <h2>{home.projectsHeading}</h2>
     <div class="project-index">
       {projects.map(([name, slug, description]) => (
         <a href={'/projects/' + slug + '/'}>
@@ -38,18 +32,18 @@ const projects = [
     </div>
   </section>
   <section>
-    <h2>Writing</h2>
+    <h2>{home.writingHeading}</h2>
     {recent.map(paper => (
       <article class="entry">
         <h3><a href={'/blog/' + paper.slug + '/'}>{paper.title}</a></h3>
         <p>{paper.description}</p>
       </article>
     ))}
-    <a href="/blog/">All papers →</a>
+    <a href="/blog/">{home.allPapers} →</a>
   </section>
   <section>
-    <h2>Engineering practice</h2>
-    <p>Enterprise systems, optimization, document integrity, communications and distributed processing. The work spans implementation, technical direction and production delivery.</p>
-    <a href="/work/">Problems and solutions →</a>
+    <h2>{home.practiceHeading}</h2>
+    <p>{home.practice}</p>
+    <a href="/work/">{home.practiceLink} →</a>
   </section>
 </Site>
