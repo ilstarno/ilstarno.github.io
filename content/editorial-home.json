@@ -12,9 +12,15 @@
       "href": "/projects/pdfshield/",
       "detail": "SaaS and SDKs in final testing",
       "diagram": [
-        "PDF",
+        "PDF documents",
         "Structured data",
-        "Agreements"
+        "Contracts"
+      ],
+      "integrations": [
+        "Salesforce",
+        "HubSpot",
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
@@ -23,9 +29,9 @@
       "description": "Plan work, allocate resources and make better decisions under real operational constraints.",
       "href": "/projects/orchestrata/",
       "diagram": [
-        "Resources",
+        "Demand",
         "Constraints",
-        "Plans"
+        "Allocation"
       ]
     },
     {
@@ -35,8 +41,8 @@
       "href": "/projects/commodo-ai/",
       "diagram": [
         "Model",
-        "Device",
-        "Execution"
+        "Memory budget",
+        "Local execution"
       ]
     },
     {

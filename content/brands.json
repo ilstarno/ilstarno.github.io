@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Salesforce",
+    "slug": "salesforce"
+  },
+  {
+    "name": "HubSpot",
+    "slug": "hubspot"
+  },
+  {
+    "name": "ChatGPT",
+    "slug": "openai"
+  },
+  {
+    "name": "Claude",
+    "slug": "claude"
+  },
+  {
+    "name": "DocuSign",
+    "slug": "docusign"
+  },
+  {
+    "name": "PandaDoc",
+    "slug": "pandadoc"
+  },
+  {
+    "name": "PDF Butler",
+    "slug": "pdfbutler"
+  },
+  {
+    "name": "GitHub",
+    "slug": "github"
+  },
+  {
+    "name": "Microsoft",
+    "slug": "microsoft"
+  },
+  {
+    "name": "Google",
+    "slug": "google"
+  },
+  {
+    "name": "AWS",
+    "slug": "amazonwebservices"
+  },
+  {
+    "name": "ServiceNow",
+    "slug": "servicenow"
+  },
+  {
+    "name": "Workday",
+    "slug": "workday"
+  },
+  {
+    "name": "SAP",
+    "slug": "sap"
+  },
+  {
+    "name": "NetSuite",
+    "slug": "oracle"
+  },
+  {
+    "name": "Cursor",
+    "slug": "cursor"
+  }
+]

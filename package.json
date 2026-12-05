@@ -21,7 +21,8 @@
     "@react-three/drei": "^10.7.0",
     "gsap": "^3.13.0",
     "@gsap/react": "^2.1.2",
-    "lucide-react": "^0.468.0"
+    "lucide-react": "^0.468.0",
+    "simple-icons": "^15.0.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.51.0"

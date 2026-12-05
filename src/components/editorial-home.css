@@ -32,3 +32,6 @@
 .editorial-project:not(.editorial-feature){padding-inline:4px}
 .editorial-section-title{color:var(--muted);font-weight:600}
 .editorial-intro a:focus-visible{outline-offset:5px}
+
+.editorial-integrations{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:20px;font-size:14px;color:var(--muted)}
+.editorial-flow{position:relative;gap:8px;align-content:center;min-height:100px}.editorial-flow span:not(.editorial-arrow){flex:1;min-width:85px;text-align:center;padding:14px 8px}.editorial-feature .editorial-flow{min-height:160px;border-block:1px solid var(--line)}

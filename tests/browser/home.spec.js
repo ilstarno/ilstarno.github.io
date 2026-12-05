@@ -26,3 +26,5 @@ test('navy and platinum themes',async({page})=>{
   await page.goto('/');
  }
 });
+
+test('brand icons are embedded locally',async({page})=>{await page.goto('/projects/pdfshield/');await expect(page.locator('.brand-mention').filter({hasText:'Salesforce'}).first().locator('svg')).toBeVisible();});
