@@ -114,3 +114,15 @@ Expected output is `(0, 1) 11` followed by `(1, 0) 7`.  Enumeration grows factor
 ## Reproducing the numerical example
 
 The [reference checks](https://github.com/ilstarno/ilstarno.github.io/blob/main/examples/reference_checks.py) use Python 3 and the standard library. Run `python3 examples/reference_checks.py` from a checkout of the website repository. These checks reproduce the arithmetic in the papers; they do not benchmark the engines or validate real PDF signatures.
+
+## A constraint that changes the answer
+
+Return to the two-shift example. Suppose employee B loses eligibility for shift 1. The assignment with cost 7 is no longer feasible. The remaining assignment costs 11. The objective did not change; the feasible region did. This is why comparing scores across different versions of a model without recording the input is misleading.
+
+Now remove B's eligibility for shift 2 as well. No assignment satisfies both coverage and overlap. A useful diagnostic identifies the conflicting requirements rather than merely returning an empty schedule. One can test a subset of constraints for infeasibility, remove constraints one at a time and retain a smaller conflicting set. The resulting irreducible set need not be the smallest possible conflict, and the cost of finding it can be substantial.
+
+For operational use, the distinction matters: an unavailable employee is a different problem from insufficient staffing. Relaxing either constraint requires a different decision. A solver should expose the conflict in domain terms rather than suggest that an arbitrary penalty is equivalent to authorization.
+
+## Incremental scoring and verification
+
+Consider moving one assignment from employee A to B. Coverage may remain unchanged, while working hours, consecutive shifts and preference costs change for both employees. An incremental evaluator can maintain per-employee aggregates and update only affected constraints. Its dependency index must include every constraint that reads the modified assignment. A full evaluator provides an independent oracle. Comparing the two after randomly generated moves is a practical way to detect stale scores before they contaminate search decisions.

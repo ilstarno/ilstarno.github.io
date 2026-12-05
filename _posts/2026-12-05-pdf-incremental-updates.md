@@ -125,3 +125,13 @@ The first digest update consumes 4000 bytes, the second consumes 8000 bytes. Tot
 ## Reproducing the numerical example
 
 The [reference checks](https://github.com/ilstarno/ilstarno.github.io/blob/main/examples/reference_checks.py) use Python 3 and the standard library. Run `python3 examples/reference_checks.py` from a checkout of the website repository. These checks reproduce the arithmetic in the papers; they do not benchmark the engines or validate real PDF signatures.
+
+## Object identity across revisions
+
+Consider object 12, generation 0, at offset 800 in the signed revision. A later cross-reference section maps the same object number and generation to offset 21000. Resolving object 12 in the signed view must return the first definition; resolving it in the current view returns the second. The object identifier alone is insufficient as a cache key. A revision identifier must be part of the lookup context.
+
+A cache keyed only by object number can contaminate historical rendering with later objects. A useful regression test resolves the same object in alternating revision order and checks that the result remains stable. The test should also cover free entries and compressed objects. This is a correctness property independent of cryptographic verification.
+
+## Bounded parsing
+
+Cross-reference offsets, stream lengths and object counts originate in the document and must be treated as untrusted. A parser can use checked addition for offset plus length, cap decompressed output and track visited references. Resource limits should be expressed in diagnostics so that an unsupported document is distinguishable from a malformed signature. The verification result must not silently convert either condition into success.

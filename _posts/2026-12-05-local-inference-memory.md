@@ -123,3 +123,13 @@ The decision follows from the arithmetic without allocating the model. Actual ad
 ## Reproducing the numerical example
 
 The [reference checks](https://github.com/ilstarno/ilstarno.github.io/blob/main/examples/reference_checks.py) use Python 3 and the standard library. Run `python3 examples/reference_checks.py` from a checkout of the website repository. These checks reproduce the arithmetic in the papers; they do not benchmark the engines or validate real PDF signatures.
+
+## Context capacity is not a single number
+
+With the illustrative architecture above, a 16 GiB pool minus 12.57 GiB of ideal weights leaves 3.43 GiB. Dividing by 131072 bytes per token yields approximately 28,100 tokens before any other allocations. Reserve 2 GiB for the operating system and runtime, and the arithmetic falls to roughly 11,700 tokens. Neither value is a promise of usable context: workspace requirements and actual tensor storage still matter.
+
+A paged cache changes allocation behavior without changing the logical number of key and value elements. For pages of 16 tokens, the example consumes 2 MiB per page across all layers. A sequence with 17 tokens occupies two pages if pages are allocated exclusively. The final page has 15 unused token slots. Across many short sequences this internal fragmentation can become significant. Sharing prefixes requires reference counting and a clear copy-on-write rule when sequences diverge.
+
+## Measuring the bottleneck
+
+A useful experiment holds the model and sampling configuration constant while varying context length. Measure decode throughput after prefill at several context sizes. If throughput declines as context grows, cache traffic or attention computation may be contributing. Repeat with a different thread count and record effective memory bandwidth where the platform exposes it. The result should include both latency and numerical agreement with a reference. A faster kernel that changes the output beyond the accepted tolerance is a different implementation contract.

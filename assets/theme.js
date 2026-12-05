@@ -1,0 +1,1 @@
+(()=>{const control=document.getElementById('theme');if(!control)return;control.value=document.documentElement.dataset.theme||'system';control.addEventListener('change',()=>{const value=control.value;if(value==='system')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=value;try{localStorage.setItem('site-theme',value)}catch(e){}})})();

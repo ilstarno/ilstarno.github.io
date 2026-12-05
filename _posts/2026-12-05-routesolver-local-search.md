@@ -66,3 +66,9 @@ For a synthetic matrix let d(0,1)=4, d(1,2)=6, d(0,2)=5, d(3,4)=3, d(3,1)=2 and 
 ## Reproducing the numerical example
 
 The [reference checks](https://github.com/ilstarno/ilstarno.github.io/blob/main/examples/reference_checks.py) use Python 3 and the standard library. Run `python3 examples/reference_checks.py` from a checkout of the website repository. These checks reproduce the arithmetic in the papers; they do not benchmark the engines or validate real PDF signatures.
+
+## Directed reversal: a numerical example
+
+Take the segment 1→2→3 with forward costs 2 and 3, and reverse costs 8 and 7. Reversing the segment adds 10 units internally, even before considering the boundary edges. A symmetric 2-opt formula that accounts only for boundary changes would miss this term. The directed implementation accumulates reverse-minus-forward costs while scanning candidates.
+
+A useful regression matrix deliberately makes reverse edges expensive and checks the cached length against a full traversal after each accepted move. For small tours, enumerate all cycles with vertex zero fixed; this removes rotational duplicates but does not identify a directed tour with its reversal. Compare the heuristic's result to that reference and report the difference, not merely whether the search terminated.

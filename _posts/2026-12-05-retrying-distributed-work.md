@@ -119,3 +119,13 @@ References: [Lamport, Time, Clocks, and the Ordering of Events in a Distributed 
 | 5 | Completed | Accepted |
 
 The trace assumes a remote status query with a definitive result. Without that contract, step 4 may remain uncertain. This is an illustrative execution trace.
+
+## The indistinguishability problem
+
+Consider two executions with identical local durable state. In the first, a request never reaches the remote service. In the second, the service commits the operation and its response is lost. A recovery worker sees the same intent record in both executions. Without additional evidence it cannot distinguish them. Retrying may duplicate the second operation; declining to retry may leave the first unfinished.
+
+This is not solved by a longer timeout or a stronger local transaction. The remote system must participate through a status query, a durable idempotency contract or another coordination mechanism. If none exists, the application must choose an explicit business policy for uncertainty.
+
+## Retention and identity
+
+Suppose a remote service retains idempotency keys for 24 hours, but an abandoned job may be recovered after 72 hours. Reusing the key is no longer sufficient evidence that the operation will be deduplicated. The recovery deadline must be compatible with the remote retention window. Beyond that window, reconciliation is required before resubmission. This illustrates why the operation contract includes time as well as identity.
