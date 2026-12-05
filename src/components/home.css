@@ -1,0 +1,23 @@
+.home-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  padding: 28px 0 54px;
+  border-bottom: 1px solid var(--line);
+}
+.home-intro h1 { font-size: clamp(42px, 6vw, 68px); max-width: 14ch; }
+.home-intro p { font-size: 19px; color: var(--muted); }
+.home-links { display: flex; flex-wrap: wrap; gap: 24px; }
+.constraint-sketch { margin: 0; padding: 20px; border: 1px solid var(--line); }
+.constraint-sketch svg { display: block; width: 100%; font-family: monospace; }
+.constraint-sketch figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; justify-content: space-between; font-size: 13px; }
+.constraint-sketch button { font: inherit; background: var(--bg); color: var(--ink); border: 1px solid var(--line); padding: 8px; cursor: pointer; }
+.assignment-edges { animation: appear .35s ease-out; }
+@keyframes appear { from { opacity: .3; } to { opacity: 1; } }
+.project-index { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 32px; }
+.project-index a { display: block; border-top: 1px solid var(--line); padding: 20px 0; text-decoration: none; color: var(--ink); transition: padding-left .18s ease; }
+.project-index a:hover { padding-left: 8px; }
+.project-index p { color: var(--muted); margin: 6px 0 0; }
+@media(max-width:720px) { .home-intro,.project-index { grid-template-columns: 1fr; } }
+@media(prefers-reduced-motion:reduce) { .assignment-edges { animation: none; } .project-index a { transition: none; } }

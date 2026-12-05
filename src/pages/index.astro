@@ -1,10 +1,55 @@
 ---
 import { page, papers } from '../lib/content.js';
 import Site from '../layouts/Site.astro';
+import ConstraintSketch from '../components/ConstraintSketch.jsx';
+import '../components/home.css';
+
 const p = page('index.md');
 const recent = papers().slice(0, 6);
+const projects = [
+  ['Orchestrata', 'orchestrata', 'Constraint optimization and operational planning.'],
+  ['Commodo AI', 'commodo-ai', 'Local inference and memory-aware execution.'],
+  ['pdfShield', 'pdfshield', 'Document processing and signature integrity.'],
+  ['ZarkWAF', 'zarkwaf', 'HTTP boundaries and application security.'],
+  ['pgShield', 'pgshield', 'Database security.']
+];
 ---
 <Site title={p.title} description={p.description}>
-  <div set:html={p.html}></div>
-  {recent.map((a) => <div class="entry"><a href={'/blog/' + a.slug + '/'}>{a.title}</a></div>)}
+  <section class="home-intro">
+    <div>
+      <h1>Software and notes.</h1>
+      <p>Engineering work, algorithms and systems. From operational problems to the details of memory, protocols and execution.</p>
+      <div class="home-links">
+        <a href="/blog/">Read the papers →</a>
+        <a href="/work/">Engineering work →</a>
+      </div>
+    </div>
+    <ConstraintSketch client:visible />
+  </section>
+  <section>
+    <h2>Independent work</h2>
+    <div class="project-index">
+      {projects.map(([name, slug, description]) => (
+        <a href={'/projects/' + slug + '/'}>
+          <strong>{name} ↗</strong>
+          <p>{description}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+  <section>
+    <h2>Writing</h2>
+    {recent.map(paper => (
+      <article class="entry">
+        <h3><a href={'/blog/' + paper.slug + '/'}>{paper.title}</a></h3>
+        <p>{paper.description}</p>
+      </article>
+    ))}
+    <a href="/blog/">All papers →</a>
+  </section>
+  <section>
+    <h2>Engineering practice</h2>
+    <p>Enterprise systems, optimization, document integrity, communications and distributed processing. The work spans implementation, technical direction and production delivery.</p>
+    <a href="/work/">Problems and solutions →</a>
+  </section>
 </Site>
