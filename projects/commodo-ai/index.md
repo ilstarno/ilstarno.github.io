@@ -10,3 +10,31 @@ Local inference on existing hardware, without sending data to an external servic
 Commodo is a local inference engine written in Zig, used locally. Memory consumption, numerical correctness and model compatibility are ongoing areas of work.
 
 [My introduction on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7534788477641719808/)
+
+## Research collection
+
+Commodo brings together model storage, numerical reference operations, memory accounting, native execution and durable job evidence. The papers below examine these boundaries independently.
+
+### [Parallel projection without reassociating floating-point sums](/blog/commodo-ordered-projection/)
+
+Sharing weight rows across independent positions while retaining numerical order.
+
+### [Tensor storage, bounded reads and execution contracts](/blog/commodo-bounded-tensors/)
+
+Why model container compatibility is distinct from executable model compatibility.
+
+### [Memory accounting for hybrid attention](/blog/commodo-hybrid-memory/)
+
+Separating occupied cache rows, reserved capacity and repeated execution visits.
+
+### [Preparing repeated inference work once](/blog/commodo-prepared-execution/)
+
+A controlled experiment separating preparation from repeated arithmetic.
+
+### [Durable computation and the last verified state](/blog/commodo-durable-evidence/)
+
+Separating job evidence from disposable model execution state.
+
+### [Numerical evidence for native masked generation](/blog/commodo-masked-generation/)
+
+Bidirectional attention, checked text framing and reference comparisons.
