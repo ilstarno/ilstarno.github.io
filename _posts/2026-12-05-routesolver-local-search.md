@@ -62,3 +62,7 @@ Number vertices a,j,b,i,c as 0,1,2,3,4. The initial cycle is 0→1→2→3→4�
 <figure class="technical-figure"><img src="/assets/diagrams/routesolver-array-trace.svg" alt="Predecessor and successor array trace" width="720" height="265" loading="lazy"><figcaption>Figure 2. Shaded cells are the entries changed by the relocation.</figcaption></figure>
 
 For a synthetic matrix let d(0,1)=4, d(1,2)=6, d(0,2)=5, d(3,4)=3, d(3,1)=2 and d(1,4)=3. The removal delta is -5, insertion delta is +2 and total delta is -3. If the unchanged edges d(2,3) and d(4,0) cost 7 and 8, the full objective moves from 28 to 25. These are hand-calculated test inputs, not a runtime log.
+
+## Reproducing the numerical example
+
+The [reference checks](https://github.com/ilstarno/ilstarno.github.io/blob/main/examples/reference_checks.py) use Python 3 and the standard library. Run `python3 examples/reference_checks.py` from a checkout of the website repository. These checks reproduce the arithmetic in the papers; they do not benchmark the engines or validate real PDF signatures.

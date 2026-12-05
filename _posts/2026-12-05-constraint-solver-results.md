@@ -110,3 +110,7 @@ for assignment in permutations(range(2)):
 ```
 
 Expected output is `(0, 1) 11` followed by `(1, 0) 7`.  Enumeration grows factorially in this simplified assignment problem; it is useful as a small-instance oracle, not a general production strategy.
+
+## Reproducing the numerical example
+
+The [reference checks](https://github.com/ilstarno/ilstarno.github.io/blob/main/examples/reference_checks.py) use Python 3 and the standard library. Run `python3 examples/reference_checks.py` from a checkout of the website repository. These checks reproduce the arithmetic in the papers; they do not benchmark the engines or validate real PDF signatures.

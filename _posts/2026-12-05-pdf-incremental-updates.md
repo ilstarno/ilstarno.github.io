@@ -121,3 +121,7 @@ Reference: [Housley, Cryptographic Message Syntax, RFC 5652 (2009)](https://www.
 <figure class="technical-figure"><img src="/assets/diagrams/pdf-byte-offsets.svg" alt="PDF byte offsets" width="720" height="160" loading="lazy"><figcaption>Figure 2. Half-open intervals of the illustrative signed file; widths are schematic.</figcaption></figure>
 
 The first digest update consumes 4000 bytes, the second consumes 8000 bytes. Total authenticated input is 12000 bytes. The 8000-byte signature gap is excluded and the 4000-byte later revision is outside the signed revision. A streaming implementation need not allocate a concatenated 12000-byte buffer. These counts describe the example, not a real signature verification result.
+
+## Reproducing the numerical example
+
+The [reference checks](https://github.com/ilstarno/ilstarno.github.io/blob/main/examples/reference_checks.py) use Python 3 and the standard library. Run `python3 examples/reference_checks.py` from a checkout of the website repository. These checks reproduce the arithmetic in the papers; they do not benchmark the engines or validate real PDF signatures.

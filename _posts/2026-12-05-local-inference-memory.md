@@ -119,3 +119,7 @@ For this illustrative layout, the byte offset within either buffer is ((t × Hkv
 | Compare against 16 GiB pool | Reject before workspace reservation |
 
 The decision follows from the arithmetic without allocating the model. Actual admission also needs runtime overhead and physical-pool accounting.
+
+## Reproducing the numerical example
+
+The [reference checks](https://github.com/ilstarno/ilstarno.github.io/blob/main/examples/reference_checks.py) use Python 3 and the standard library. Run `python3 examples/reference_checks.py` from a checkout of the website repository. These checks reproduce the arithmetic in the papers; they do not benchmark the engines or validate real PDF signatures.
