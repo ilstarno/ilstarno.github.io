@@ -1,0 +1,49 @@
+{
+  "label": "Explore the engineering cube",
+  "instructions": "Drag to rotate. Select a face to explore.",
+  "open": "Explore",
+  "faces": [
+    {
+      "name": "Orchestrata",
+      "href": "/projects/orchestrata/",
+      "color": "#3b5149",
+      "pattern": "network",
+      "description": "Constraint optimization"
+    },
+    {
+      "name": "Commodo AI",
+      "href": "/projects/commodo-ai/",
+      "color": "#343d51",
+      "pattern": "tensor",
+      "description": "Local inference"
+    },
+    {
+      "name": "pdfShield",
+      "href": "/projects/pdfshield/",
+      "color": "#655144",
+      "pattern": "document",
+      "description": "Document integrity"
+    },
+    {
+      "name": "ZarkWAF",
+      "href": "/projects/zarkwaf/",
+      "color": "#454b4c",
+      "pattern": "network",
+      "description": "Application security"
+    },
+    {
+      "name": "pgShield",
+      "href": "/projects/pgshield/",
+      "color": "#4b5264",
+      "pattern": "tensor",
+      "description": "Database security"
+    },
+    {
+      "name": "Research",
+      "href": "/blog/",
+      "color": "#59594c",
+      "pattern": "document",
+      "description": "Technical papers"
+    }
+  ]
+}

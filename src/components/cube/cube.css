@@ -1,0 +1,15 @@
+.engineering-cube { min-width: 0; position: relative; }
+.cube-stage { position: relative; height: clamp(300px, 43vw, 570px); isolation: isolate; }
+.cube-stage > div:not(.cube-fallback) { position: absolute !important; inset: 0; }
+.cube-stage canvas { touch-action: pan-y !important; cursor: grab; }
+.cube-stage canvas:active { cursor: grabbing; }
+.cube-fallback { position: absolute; inset: 0; display: grid; place-content: center; z-index: -1; opacity: .12; }
+.cube-fallback div { width: 100px; height: 100px; border: 1px solid currentColor; transform: rotate(30deg) skew(-20deg); }
+.cube-fallback div + div { margin-top: -65px; }
+.cube-instructions { font-size: 12px !important; text-align: center; }
+.cube-navigation { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.cube-navigation button { font: 12px system-ui,sans-serif; min-height: 40px; padding: 8px 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
+.cube-navigation button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
+.cube-selection { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid var(--line); padding: 16px 0; margin-top: 16px; }
+.cube-selection p { margin: 4px 0 0; font-size: 14px; }
+@media(max-width:480px) { .cube-stage { height: 320px; } .cube-navigation button { min-height: 44px; } }
