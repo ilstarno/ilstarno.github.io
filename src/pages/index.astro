@@ -1,0 +1,4 @@
+---
+import {page,papers} from '../lib/content.js';import Site from '../layouts/Site.astro';const p=page('index.md');
+---
+<Site title={p.title} description={p.description}><div set:html={p.html}/>{papers().slice(0,6).map(a=><div class="entry"><a href={'/blog/'+a.slug+'/'}>{a.title}</a></div>)}</Site>

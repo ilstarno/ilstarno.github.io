@@ -1,0 +1,19 @@
+{
+  "name": "engineering-notes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/prepare.mjs && astro build",
+    "dev": "astro dev"
+  },
+  "dependencies": {
+    "astro": "^5.0.0",
+    "@astrojs/react": "^4.0.0",
+    "@astrojs/sitemap": "^3.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-aria-components": "^1.7.0",
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.0"
+  }
+}

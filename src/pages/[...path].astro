@@ -1,0 +1,4 @@
+---
+import {page} from '../lib/content.js';import Site from '../layouts/Site.astro';export function getStaticPaths(){return ['about','work','projects','projects/orchestrata','projects/pdfshield','projects/commodo-ai','projects/zarkwaf','projects/pgshield'].map(path=>({params:{path},props:{p:page(path+'/index.md')}}))}const {p}=Astro.props;
+---
+<Site title={p.title} description={p.description}><div set:html={p.html}/></Site>

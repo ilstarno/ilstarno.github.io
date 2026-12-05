@@ -1,0 +1,1 @@
+import {cpSync,mkdirSync} from 'node:fs';mkdirSync('public',{recursive:true});for(const p of ['assets','llms.txt','robots.txt','blog/2026'])cpSync(p,'public/'+p,{recursive:true});
