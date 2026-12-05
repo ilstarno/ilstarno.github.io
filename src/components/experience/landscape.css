@@ -1,0 +1,20 @@
+.experience-page #content{width:100%;max-width:none;padding:0}
+.landscape-home{max-width:1600px;margin:auto;padding-inline:var(--page-gutter)}
+.landscape-hero{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;min-height:calc(100svh - var(--header-height));gap:clamp(24px,4vw,64px)}
+.landscape-copy h1{font:400 clamp(44px,6.5vw,100px)/1.02 Georgia,serif;letter-spacing:-.055em;max-width:12ch}
+.landscape-copy p{font-size:clamp(17px,1.6vw,22px);color:var(--muted);max-width:38ch}
+.landscape-experience{min-width:0}
+.landscape-stage{height:clamp(320px,43vw,650px);position:relative;overflow:hidden;isolation:isolate}
+.terrain-pin{white-space:nowrap;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:6px 9px;font:12px system-ui;cursor:pointer}
+.terrain-pin[aria-pressed=true]{border-color:var(--link)}
+.landscape-projects{display:flex;flex-wrap:wrap;gap:8px 18px;border-top:1px solid var(--line);padding-top:12px}
+.landscape-projects button{background:none;border:0;border-bottom:1px solid transparent;color:var(--muted);padding:10px 0;cursor:pointer;font:inherit;font-size:14px}
+.landscape-projects button[aria-pressed=true]{color:var(--ink);border-color:var(--link)}
+.landscape-detail{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:14px}
+.landscape-detail p{margin:12px 0;color:var(--muted)}
+.landscape-detail a{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.landscape-index,.landscape-writing{padding-block:64px;border-top:1px solid var(--line)}
+.landscape-index article,.landscape-writing article{border-bottom:1px solid var(--line);padding:20px 0}
+.landscape-index h2,.landscape-writing h3{margin:0 0 8px}
+.landscape-index p,.landscape-writing p{color:var(--muted);margin:0}
+@media(max-width:760px){.landscape-hero{display:block;min-height:0;padding-top:36px}.landscape-copy h1{font-size:clamp(40px,10vw,64px)}.landscape-stage{height:clamp(250px,80vw,380px)}.landscape-detail{flex-wrap:wrap}.landscape-index,.landscape-writing{padding-block:36px}}

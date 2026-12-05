@@ -1,37 +1,21 @@
 ---
-import { papers, page } from '../lib/content.js';
+import {papers,page} from '../lib/content.js';
 import Site from '../layouts/Site.astro';
-import Scene from '../components/experience/Scene.jsx';
-import experience from '../../content/experience.json';
-import '../components/experience/experience.css';
-const p = page('index.md');
-const recent = papers().slice(0,6);
+import LandscapeExperience from '../components/experience/LandscapeExperience.jsx';
+import config from '../../content/experience.json';
+import '../components/experience/landscape.css';
+const p=page('index.md');
+const recent=papers().slice(0,6);
 ---
 <Site title={p.title} description={p.description} experience={true}>
-  <div class="experience">
-    <div class="experience-story">
-      <section class="experience-chapter opening" data-chapter="0">
-        <h1>{experience.title}</h1><p>{experience.intro}</p><a href="#chapter-1" class="experience-link">{experience.scroll} ↓</a>
-      </section>
-      <div class="experience-visual">
-        <div class="experience-object">
-          
-          <Scene client:load/>
-        </div>
-      </div>
-      <div class="experience-chapters">
-        {experience.chapters.map((chapter,index)=><section class="experience-chapter" id={'chapter-'+(index+1)} data-chapter={index+1}>
-          <p class="experience-name">{chapter.name}</p>
-          <h2>{chapter.headline}</h2>
-          <p>{chapter.description}</p>
-          <a class="experience-link" href={chapter.href}>{chapter.action} ↗</a>
-        </section>)}
-      </div>
-    </div>
-    <section class="experience-writing">
-      <h2>{experience.writing}</h2>
-      {recent.map(paper=><article><h3><a href={'/blog/'+paper.slug+'/'}>{paper.title}</a></h3><p>{paper.description}</p></article>)}
-      <a class="experience-link" href="/blog/">{experience.all} ↗</a>
-    </section>
-  </div>
+ <div class="landscape-home">
+  <section class="landscape-hero">
+   <div class="landscape-copy"><h1>{config.title}</h1><p>{config.intro}</p><a href="#projects">{config.scroll} ↓</a></div>
+   <LandscapeExperience client:load/>
+  </section>
+  <section id="projects" class="landscape-index">
+   {config.chapters.map(project=><article><h2><a href={project.href}>{project.name} ↗</a></h2><p>{project.description}</p></article>)}
+  </section>
+  <section class="landscape-writing"><h2>{config.writing}</h2>{recent.map(paper=><article><h3><a href={'/blog/'+paper.slug+'/'}>{paper.title}</a></h3><p>{paper.description}</p></article>)}<a href="/blog/">{config.all} ↗</a></section>
+ </div>
 </Site>

@@ -1,7 +1,7 @@
 name: Static publication
 on:
   push:
-    branches: [react-static, homepage-experience, experience-validation, main]
+    branches: [react-static, homepage-experience, experience-validation, main, landscape-experience]
   workflow_dispatch:
 permissions:
   contents: read

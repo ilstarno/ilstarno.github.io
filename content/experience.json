@@ -1,6 +1,6 @@
 {
-  "title": "Software and research.",
-  "intro": "Independent work on optimization, local inference, document integrity and infrastructure.",
+  "title": "Engineering beyond technology.",
+  "intro": "Software, optimization and computational research for real-world problems.",
   "scroll": "Explore the work",
   "chapters": [
     {
@@ -176,5 +176,59 @@
     "next": "Next project",
     "reset": "Reset view",
     "hint": "Drag to rotate. Select a module to explore."
+  },
+  "landscape": {
+    "size": 7,
+    "resolution": 80,
+    "relief": 1.35,
+    "seed": 19,
+    "frequency": 0.8,
+    "material": "#77736a",
+    "route": "#c9a47b",
+    "camera": {
+      "position": [
+        7,
+        6,
+        9
+      ],
+      "fov": 39
+    },
+    "points": [
+      {
+        "name": "Orchestrata",
+        "href": "/projects/orchestrata/",
+        "description": "Constraint optimization for scheduling, allocation and operational planning.",
+        "x": -2.5,
+        "z": 1.8
+      },
+      {
+        "name": "Commodo AI",
+        "href": "/projects/commodo-ai/",
+        "description": "Local model execution, numerical computing and memory-aware inference.",
+        "x": -1.3,
+        "z": -0.7
+      },
+      {
+        "name": "pdfShield",
+        "href": "/projects/pdfshield/",
+        "description": "PDF structure, document processing and signature integrity.",
+        "x": 0.1,
+        "z": 1.1
+      },
+      {
+        "name": "ZarkWAF",
+        "href": "/projects/zarkwaf/",
+        "description": "HTTP processing and application security.",
+        "x": 1.5,
+        "z": -1.6
+      },
+      {
+        "name": "pgShield",
+        "href": "/projects/pgshield/",
+        "description": "Database security and connection control.",
+        "x": 2.5,
+        "z": -0.4
+      }
+    ]
   }
 }
