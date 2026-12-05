@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/prepare.mjs && node scripts/create-landscape.mjs && astro build",
+    "build": "node scripts/prepare.mjs && astro build",
     "dev": "astro dev",
     "test:browser": "playwright test"
   },

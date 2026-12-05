@@ -1,0 +1,55 @@
+{
+  "title": "Engineering for real-world problems.",
+  "intro": "Independent software products and research in document automation, operational planning, local AI and infrastructure.",
+  "projectsLabel": "Projects",
+  "researchLabel": "Research and technical notes",
+  "allResearch": "All research",
+  "projects": [
+    {
+      "name": "pdfShield",
+      "category": "Document infrastructure",
+      "description": "Turn documents into data and data into documents. Automate agreements, electronic signatures and agentic contract workflows.",
+      "href": "/projects/pdfshield/",
+      "detail": "SaaS and SDKs in final testing",
+      "diagram": [
+        "PDF",
+        "Structured data",
+        "Agreements"
+      ]
+    },
+    {
+      "name": "Orchestrata",
+      "category": "Operational optimization",
+      "description": "Plan work, allocate resources and make better decisions under real operational constraints.",
+      "href": "/projects/orchestrata/",
+      "diagram": [
+        "Resources",
+        "Constraints",
+        "Plans"
+      ]
+    },
+    {
+      "name": "Commodo AI",
+      "category": "Local intelligence",
+      "description": "Run AI workloads on local hardware, with attention to memory, execution and durable work.",
+      "href": "/projects/commodo-ai/",
+      "diagram": [
+        "Model",
+        "Device",
+        "Execution"
+      ]
+    },
+    {
+      "name": "ZarkWAF",
+      "category": "Application security",
+      "description": "HTTP processing and application protection.",
+      "href": "/projects/zarkwaf/"
+    },
+    {
+      "name": "pgShield",
+      "category": "Data infrastructure",
+      "description": "Database security and connection control.",
+      "href": "/projects/pgshield/"
+    }
+  ]
+}

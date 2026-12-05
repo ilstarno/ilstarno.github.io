@@ -12,3 +12,5 @@ body .experience-menu nav{position:absolute;right:0;top:100%;min-width:min(240px
 body .experience-menu .reader-tools{justify-content:flex-start;flex-wrap:wrap}
 body .experience-menu nav a{color:var(--ink)}
 body .technical-figure img,.project-identity img{background:#faf9f5}
+
+.footer-privacy{font-size:13px;color:var(--muted);padding-block:16px;border-top:1px solid var(--line)}
