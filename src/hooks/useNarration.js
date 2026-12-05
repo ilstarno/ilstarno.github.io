@@ -12,7 +12,9 @@ export function useNarration(){
  useEffect(()=>{
   setSupported('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window);
   window.speechSynthesis?.getVoices?.();
-  return ()=>release();
+  const interrupted=()=>{if(document.hidden&&phase.current==='playing'){release();setCompleted(done.current);setError('Playback paused while the page was inactive. Tap Resume.');state('paused');}};
+  document.addEventListener('visibilitychange',interrupted);
+  return ()=>{document.removeEventListener('visibilitychange',interrupted);release();};
  },[]);
  function speak(run){
   if(run!==generation.current||phase.current!=='playing')return;
@@ -21,13 +23,15 @@ export function useNarration(){
   const utterance=new SpeechSynthesisUtterance(chunks.current[cursor.current]);
   active.current=utterance;utterance.lang=document.documentElement.lang||'en-US';utterance.rate=rate;
   const voices=engine.getVoices?.()||[];
-  const voice=voices.find(v=>v.localService&&v.lang===utterance.lang)||voices.find(v=>v.localService&&v.lang.startsWith('en'))||voices.find(v=>v.lang===utterance.lang);
+  const language=utterance.lang.toLowerCase().split('-')[0];
+  const matching=voices.filter(v=>v.lang.toLowerCase().split('-')[0]===language);
+  const voice=matching.find(v=>v.localService&&v.lang===utterance.lang)||matching.find(v=>v.localService)||matching.find(v=>v.lang===utterance.lang)||matching[0];
   if(voice)utterance.voice=voice;
-  function failed(message){if(run!==generation.current)return;release();setError(message);state('paused');}
+  function failed(message){if(run!==generation.current)return;release();setCompleted(done.current);setError(message);state('paused');}
   function watchdog(ms){clear();timer.current=setTimeout(()=>failed('Voice interrupted. Tap Resume to continue this passage.'),ms);}
   utterance.onstart=()=>{if(run!==generation.current)return;setPulse(v=>v+1);watchdog(Math.max(20000,words(utterance.text)*1200/rate+10000));};
   utterance.onboundary=e=>{if(run!==generation.current)return;setPulse(v=>v+1);setCompleted(done.current+words(utterance.text.slice(0,e?.charIndex??0)));};
-  utterance.onend=()=>{if(run!==generation.current)return;clear();done.current+=words(utterance.text);cursor.current++;setCompleted(done.current);active.current=null;speak(run);};
+  utterance.onend=()=>{if(run!==generation.current)return;clear();done.current+=words(utterance.text);cursor.current++;setCompleted(done.current);active.current=null;timer.current=setTimeout(()=>speak(run),0);};
   utterance.onerror=()=>failed('Browser voice interrupted. Tap Resume or choose another voice.');
   watchdog(12000);
   try{engine.speak(utterance);}catch{failed('Browser voice could not start. Tap Resume.');}
@@ -35,7 +39,7 @@ export function useNarration(){
  function toggle(){
   if(!supported)return;
   if(phase.current==='playing'){release();setCompleted(done.current);state('paused');return;}
-  if(phase.current==='idle'){chunks.current=narrationChunks();cursor.current=0;done.current=0;setCompleted(0);}
+  if(phase.current==='idle'){chunks.current=narrationChunks().flatMap(text=>{const parts=[];let current='';for(const word of text.split(/\s+/)){if(current&&current.length+word.length+1>180){parts.push(current);current='';}current+=(current?' ':'')+word;}if(current)parts.push(current);return parts;});cursor.current=0;done.current=0;setCompleted(0);}
   if(!chunks.current.length){setError('No readable article text found.');return;}
   if(owner&&owner!==token.current){setError('Close the other audio player first.');return;}
   owner=token.current;setError('');const engine=window.speechSynthesis;engine.resume?.();state('playing');speak(++generation.current);
