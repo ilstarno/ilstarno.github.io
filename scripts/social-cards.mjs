@@ -21,6 +21,8 @@ for(const [path,title,article] of pages){
   const size=Math.min(square?76:64,Math.floor((square?500:280)/Math.max(1,lines.length)),Math.floor((width-160)/(Math.max(...lines.map(l=>l.length))*0.66)));
   const start=Math.round(height*.48-(lines.length-1)*(size+10)/2);
   const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'"><rect width="100%" height="100%" fill="#081426"/><path d="M0 0H'+width+'V12H0Z" fill="'+accent+'"/><g fill="none" stroke="'+accent+'" opacity=".16">'+[0,1,2,3].map(i=>'<circle cx="'+(width-100)+'" cy="'+(height-80)+'" r="'+(90+i*75)+'"/>').join('')+'</g><g font-family="DejaVu Sans,sans-serif"><text x="80" y="94" fill="'+accent+'" font-size="26" font-weight="bold" letter-spacing="2">'+esc(topic.toUpperCase())+'</text>'+lines.map((l,i)=>'<text x="80" y="'+(start+i*(size+10))+'" fill="#f4f7fc" font-size="'+size+'" font-weight="bold">'+esc(l)+'</text>').join('')+'<path d="M80 '+(height-112)+'H'+(width-80)+'" stroke="#405b7b"/><text x="80" y="'+(height-65)+'" fill="#dbe6f5" font-size="25" font-weight="bold">ilstarno.github.io</text><text x="'+(width-80)+'" y="'+(height-65)+'" text-anchor="end" fill="'+accent+'" font-size="22">'+(article?'ESSAY / RESEARCH':'ENGINEERING')+'</text></g></svg>';
-  await sharp(Buffer.from(svg)).png({compressionLevel:9,palette:true,quality:90}).toFile('public/assets/social/'+socialKey(path)+(square?'-square':'')+'.png');
+  const key='public/assets/social/'+socialKey(path)+(square?'-square':'');
+  await sharp(Buffer.from(svg)).png({compressionLevel:9,palette:true,quality:90}).toFile(key+'.png');
+  if(!square)await sharp(Buffer.from(svg)).flatten({background:'#081426'}).jpeg({quality:88,mozjpeg:true}).toFile(key+'-v3.jpg');
  }
 }

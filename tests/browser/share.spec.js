@@ -3,7 +3,7 @@ test('article metadata and share links',async({page})=>{
  await page.goto('/blog/the-value-of-understanding/');
  await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content','article');
  await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute('content','The value of understanding');
- await expect(page.locator('meta[property="og:image:type"]')).toHaveAttribute('content','image/png');
+ await expect(page.locator('meta[property="og:image:type"]')).toHaveAttribute('content','image/jpeg');
  const image=await page.locator('meta[property="og:image"]').getAttribute('content');
  expect((await page.request.get(new URL(image).pathname)).ok()).toBeTruthy();
  const canonical=await page.locator('link[rel="canonical"]').getAttribute('href');
