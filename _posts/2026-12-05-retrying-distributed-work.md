@@ -2,6 +2,7 @@
 layout: post
 title: "Recovery semantics for distributed jobs"
 description: "A proposed durable execution protocol for retries, external effects and worker failure."
+research_period: "August 2024"
 ---
 
 *Technical note — proposed design; not an Internet Standard.*
@@ -92,3 +93,11 @@ This protocol applies to transactional printing, payments, communications and lo
 
 - [RFC 9110, section 9.2.2 — Idempotent Methods](https://www.rfc-editor.org/rfc/rfc9110#section-9.2.2).
 - [RFC 9562 — UUIDs](https://www.rfc-editor.org/rfc/rfc9562), for one possible operation identifier format.
+
+## Related work and limits of the protocol
+
+Lamport's 1978 paper establishes a causal partial order over distributed events. A logical clock can extend that order, but cannot establish whether an unobserved external side effect occurred. This is why the protocol requires evidence from the external system rather than inferring success from a timestamp or lease expiry.
+
+RFC 9110 (2022), section 9.2.2, distinguishes idempotent HTTP methods by their intended effects. It does not guarantee identical responses or prohibit incidental effects such as logging. The operation-key contract proposed here is an application-level requirement, not a property automatically supplied by HTTP.
+
+References: [Lamport, Time, Clocks, and the Ordering of Events in a Distributed System (1978)](https://lamport.azurewebsites.net/pubs/time-clocks.pdf); [Fielding et al., RFC 9110 (2022), section 9.2.2](https://www.rfc-editor.org/rfc/rfc9110#section-9.2.2).

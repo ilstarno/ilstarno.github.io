@@ -2,6 +2,7 @@
 layout: post
 title: "Memory admission and bandwidth limits in local inference"
 description: "A proposed memory admission procedure with worked transformer cache and bandwidth calculations."
+research_period: "October 2026"
 ---
 
 *Technical note — proposed design; not an Internet Standard.*
@@ -94,3 +95,9 @@ Test context boundaries, simultaneous admissions, cancellation, malformed tensor
 - [GGUF format documentation](https://github.com/ggml-org/ggml/blob/master/docs/gguf.md).
 
 Related project: [Commodo AI](/projects/commodo-ai/). This procedure is a design proposal, not a verified description of its current implementation.
+
+## Relation to grouped-query attention research
+
+Ainslie et al. (2023) describe grouped-query attention as an intermediate configuration between multi-head and multi-query attention. Their reported experiments concern uptraining and the quality/speed trade-off of the resulting models. The cache arithmetic in this note follows from the number of key/value heads, not the number of query heads. For example, replacing 32 KV heads with eight reduces the ideal cache allocation by a factor of four, holding the remaining dimensions constant. This arithmetic does not imply a fourfold end-to-end throughput improvement.
+
+Reference: [Ainslie et al., GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints (2023)](https://arxiv.org/abs/2305.13245).

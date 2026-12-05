@@ -2,6 +2,7 @@
 layout: post
 title: "A result contract for constraint optimization"
 description: "A proposed solver result contract separating feasibility, objective bounds and termination."
+research_period: "September 2025"
 ---
 
 *Technical note — proposed design; not an Internet Standard.*
@@ -93,3 +94,16 @@ For larger workloads, report instance size, constraint counts, seed, budget, har
 The contract applies to staffing, hospital resources, warehouse allocation, routing and infrastructure placement. Domain-specific constraints belong in the model; the semantics of a solver result should remain stable.
 
 Related project: [Orchestrata](/projects/orchestrata/).
+
+## Reproducible reference enumeration
+
+The two-shift example can be verified without an optimization library:
+
+```python
+from itertools import permutations
+cost = ((2, 4), (3, 9))
+for assignment in permutations(range(2)):
+    print(assignment, sum(cost[e][s] for s, e in enumerate(assignment)))
+```
+
+Expected output is `(0, 1) 11` followed by `(1, 0) 7`. This is a mathematical reference example, not an executed engine benchmark. Enumeration grows factorially in this simplified assignment problem; it is useful as a small-instance oracle, not a general production strategy.

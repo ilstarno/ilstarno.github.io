@@ -2,6 +2,7 @@
 layout: post
 title: "Revision-aware validation of PDF signatures"
 description: "A proposed validation procedure for signed PDF revisions, incremental updates and certificate evidence."
+research_period: "February 2025"
 ---
 
 *Technical note — proposed design; not an Internet Standard.*
@@ -104,3 +105,9 @@ Use independently produced documents and differential tests. Fuzz offsets, lengt
 - [RFC 3161 — Time-Stamp Protocol](https://www.rfc-editor.org/rfc/rfc3161).
 
 Related project: [pdfShield](/projects/pdfshield/).
+
+## Further distinction: CMS and document semantics
+
+RFC 5652 (2009) defines a general syntax for cryptographic protection of content. It permits signed attributes and nested protection structures. It does not define PDF revision semantics. A CMS verifier therefore cannot, by itself, establish whether a later PDF modification is permitted. The document-specific policy layer is necessary even when the underlying signature container is valid.
+
+Reference: [Housley, Cryptographic Message Syntax, RFC 5652 (2009)](https://www.rfc-editor.org/rfc/rfc5652).
