@@ -38,3 +38,21 @@ Separating job evidence from disposable model execution state.
 ### [Numerical evidence for native masked generation](/blog/commodo-masked-generation/)
 
 Bidirectional attention, checked text framing and reference comparisons.
+
+## Research questions and experiments
+
+### [The bandwidth cost of a generated token](/blog/commodo-bandwidth-budget/)
+
+An analytical treatment of weight traffic and single-stream inference.
+
+### [Storage capacity is not GPU residency](/blog/commodo-storage-residency/)
+
+A cross-platform research framework for bounded weight paging.
+
+### [Speculative decoding and committed state](/blog/commodo-speculation/)
+
+Verification, rejection and the cost of speculative work.
+
+### [Preparing model storage without changing tensor bytes](/blog/commodo-model-layout/)
+
+An experimental aligned tensor layout and its verification boundary.
