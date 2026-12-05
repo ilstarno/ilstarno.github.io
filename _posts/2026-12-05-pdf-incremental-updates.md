@@ -2,7 +2,6 @@
 layout: post
 title: "Revision-aware validation of PDF signatures"
 description: "A proposed validation procedure for signed PDF revisions, incremental updates and certificate evidence."
-research_period: "February 2025"
 ---
 
 *Technical note — proposed design; not an Internet Standard.*

@@ -2,7 +2,6 @@
 layout: post
 title: "Recovery semantics for distributed jobs"
 description: "A proposed durable execution protocol for retries, external effects and worker failure."
-research_period: "August 2024"
 ---
 
 *Technical note — proposed design; not an Internet Standard.*

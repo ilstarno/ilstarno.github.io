@@ -2,7 +2,6 @@
 layout: post
 title: "Memory admission and bandwidth limits in local inference"
 description: "A proposed memory admission procedure with worked transformer cache and bandwidth calculations."
-research_period: "October 2026"
 ---
 
 *Technical note — proposed design; not an Internet Standard.*

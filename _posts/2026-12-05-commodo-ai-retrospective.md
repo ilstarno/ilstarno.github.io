@@ -4,8 +4,6 @@ title: "Why I want AI to run on my own machine"
 description: "A retrospective on the motivation behind Commodo AI."
 ---
 
-*Retrospective topic: October 2026. Written and published in December 2026; project milestones are not dated to this period.*
-
 I use AI, but I also like understanding the software I depend on. Local inference is particularly interesting because it brings the limitations of the hardware back into the conversation.
 
 Part of the inspiration for Commodo AI came from Salvatore Sanfilippo (antirez) and his work on local inference. I don't agree with every view he has expressed about Zig, but I appreciate the willingness to explore a problem directly.

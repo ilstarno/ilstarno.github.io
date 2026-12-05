@@ -2,7 +2,6 @@
 layout: post
 title: "A result contract for constraint optimization"
 description: "A proposed solver result contract separating feasibility, objective bounds and termination."
-research_period: "September 2025"
 ---
 
 *Technical note — proposed design; not an Internet Standard.*

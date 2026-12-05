@@ -10,9 +10,9 @@ Projects, experiments and technical notes.
 
 ## Writing
 
-- [Why I wanted to understand PDF](https://ilstarno.github.io/blog/2026/12/05/pdfshield-retrospective/)
-- [Planning is more than finding a route](https://ilstarno.github.io/blog/2026/12/05/orchestrata-retrospective/)
-- [Why I want AI to run on my own machine](https://ilstarno.github.io/blog/2026/12/05/commodo-ai-retrospective/)
-- [Engineering beyond technology](https://ilstarno.github.io/blog/2026/12/05/engineering-beyond-technology/)
+- [Why I wanted to understand PDF](https://ilstarno.github.io/blog/pdfshield-retrospective/)
+- [Planning is more than finding a route](https://ilstarno.github.io/blog/orchestrata-retrospective/)
+- [Why I want AI to run on my own machine](https://ilstarno.github.io/blog/commodo-ai-retrospective/)
+- [Engineering beyond technology](https://ilstarno.github.io/blog/engineering-beyond-technology/)
 
 [Website](https://ilstarno.github.io/) · [RSS](https://ilstarno.github.io/feed.xml)

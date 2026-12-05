@@ -4,8 +4,6 @@ title: "Why I wanted to understand PDF"
 description: "A retrospective on the document processing problems behind pdfShield."
 ---
 
-*Retrospective topic: June 2026. Written and published in December 2026; project milestones are not dated to this period.*
-
 PDF is one of those formats that looks simple from the outside. You open a document, read it, perhaps sign it, and move on. Building software that handles those documents is a different matter.
 
 What interests me is the relationship between the document itself and the business process around it. Generating a document is only one part of the job. It may need to be filled in, signed, stored securely or passed to another application. A business should be able to change that workflow without having to replace everything underneath it.
