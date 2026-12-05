@@ -28,3 +28,5 @@ test('navy and platinum themes',async({page})=>{
 });
 
 test('brand icons are embedded locally',async({page})=>{await page.goto('/projects/pdfshield/');await expect(page.locator('.brand-mention').filter({hasText:'Salesforce'}).first().locator('svg')).toBeVisible();});
+
+test('document workflow changes output',async({page})=>{await page.goto('/');const flow=page.locator('.editorial-feature .project-flow');await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(flow.locator('pre')).toContainText('annualValue');});

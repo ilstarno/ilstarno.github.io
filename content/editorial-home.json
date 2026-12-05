@@ -11,16 +11,28 @@
       "description": "Turn documents into data and data into documents. Automate agreements, electronic signatures and agentic contract workflows.",
       "href": "/projects/pdfshield/",
       "detail": "SaaS and SDKs in final testing",
-      "diagram": [
-        "PDF documents",
-        "Structured data",
-        "Contracts"
-      ],
       "integrations": [
         "Salesforce",
         "HubSpot",
         "ChatGPT",
         "Claude"
+      ],
+      "steps": [
+        {
+          "title": "PDF",
+          "description": "An incoming agreement contains business information.",
+          "example": "Agreement #1042\\nCustomer: Northwind\\nAnnual value: €12,000"
+        },
+        {
+          "title": "Data",
+          "description": "A structured representation can be passed to an application or agent.",
+          "example": "{\\n  \"agreement\": 1042,\\n  \"annualValue\": 12000,\\n  \"currency\": \"EUR\"\\n}"
+        },
+        {
+          "title": "Contract",
+          "description": "Approved data populates a reusable agreement template.",
+          "example": "Agreement #1042\\nReview → Approval → Signature"
+        }
       ]
     },
     {
@@ -28,10 +40,22 @@
       "category": "Operational optimization",
       "description": "Plan work, allocate resources and make better decisions under real operational constraints.",
       "href": "/projects/orchestrata/",
-      "diagram": [
-        "Demand",
-        "Constraints",
-        "Allocation"
+      "steps": [
+        {
+          "title": "Demand",
+          "description": "Work arrives with different requirements.",
+          "example": "Job A: electrical\\nJob B: inspection"
+        },
+        {
+          "title": "Constraints",
+          "description": "Skills and availability restrict assignments.",
+          "example": "Alex: electrical\\nSam: inspection"
+        },
+        {
+          "title": "Allocation",
+          "description": "A feasible illustrative assignment.",
+          "example": "Alex → Job A\\nSam → Job B"
+        }
       ]
     },
     {
@@ -39,10 +63,22 @@
       "category": "Local intelligence",
       "description": "Run AI workloads on local hardware, with attention to memory, execution and durable work.",
       "href": "/projects/commodo-ai/",
-      "diagram": [
-        "Model",
-        "Memory budget",
-        "Local execution"
+      "steps": [
+        {
+          "title": "Model",
+          "description": "Select a model for local execution.",
+          "example": "Weights: 4 GiB"
+        },
+        {
+          "title": "Memory",
+          "description": "Account for weights, cache and workspace.",
+          "example": "4 + 2 + 1 = 7 GiB"
+        },
+        {
+          "title": "Execution",
+          "description": "Admit the workload only when the budget permits.",
+          "example": "Available: 8 GiB\\nRequired: 7 GiB"
+        }
       ]
     },
     {
@@ -57,5 +93,6 @@
       "description": "Database security and connection control.",
       "href": "/projects/pgshield/"
     }
-  ]
+  ],
+  "exampleLabel": "Illustrative workflow"
 }
