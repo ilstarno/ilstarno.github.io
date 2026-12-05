@@ -5,6 +5,10 @@ description: Local AI inference engine under active development.
 ---
 # Commodo AI
 
+
+## Development update
+
+Commodo AI has reached a new locally reported milestone: running Qwen 3.8 27B and the Mini model from Machine Intelligence Labs (model naming to be confirmed) on consumer hardware. [Read the development update](/blog/commodo-consumer-device-models/).
 Local inference on existing hardware, without sending data to an external service.
 
 Commodo is a local inference engine written in Zig, used locally. Memory consumption, numerical correctness and model compatibility are ongoing areas of work.
