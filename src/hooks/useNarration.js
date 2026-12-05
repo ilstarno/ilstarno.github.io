@@ -1,69 +1,44 @@
 import {narrationChunks,words} from '../lib/narration-text.js';
-import { useEffect, useRef, useState } from 'react';
+import {useEffect,useRef,useState} from 'react';
 
-export function useNarration() {
-  const [supported, setSupported] = useState(false);
-  const [status, setStatus] = useState('idle');
-  const [rate, setRate] = useState(1);
-  const [pulse,setPulse]=useState(0);
-  const generation = useRef(0);
-  const [completed,setCompleted]=useState(0);
-
-  useEffect(() => {
-    setSupported('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window);
-    return () => {
-      generation.current++;
-      window.speechSynthesis?.cancel();
-    };
-  }, []);
-
-  function stop() {
-    generation.current++;
-    window.speechSynthesis?.cancel();
-    setStatus('idle');
-    setCompleted(0);
-  }
-
-  function toggle() {
-    const engine = window.speechSynthesis;
-    if (status === 'playing') {
-      engine.pause();
-      setStatus('paused');
-      return;
-    }
-    if (status === 'paused') {
-      engine.resume();
-      setStatus('playing');
-      return;
-    }
-
-    const sentences=narrationChunks();
-    setCompleted(0);
-    let done=0;
-    const run = ++generation.current;
-    let index = 0;
-
-    function speakNext() {
-      if (generation.current !== run) return;
-      if (index >= sentences.length) {
-        setStatus('idle');
-        return;
-      }
-      const utterance = new SpeechSynthesisUtterance(sentences[index++]);
-      utterance.lang = 'en';
-      utterance.rate = rate;
-      utterance.onstart = () => { if(generation.current===run)setPulse(v=>v+1); };
-      utterance.onboundary = e => { if(generation.current===run){setPulse(v=>v+1);setCompleted(done+words(utterance.text.slice(0,e?.charIndex??0)));} };
-      utterance.onend = () => {if(generation.current!==run)return;done+=words(utterance.text);setCompleted(done);speakNext();};
-      utterance.onerror = () => {
-        if (generation.current === run) setStatus('idle');
-      };
-      engine.speak(utterance);
-    }
-
-    setStatus('playing');
-    speakNext();
-  }
-
-  return { supported, status, rate, setRate, toggle, stop, pulse, completed };
+let owner=null;
+export function useNarration(){
+ const [supported,setSupported]=useState(false),[status,setStatus]=useState('idle'),[rate,setRate]=useState(1),[pulse,setPulse]=useState(0),[completed,setCompleted]=useState(0),[error,setError]=useState('');
+ const generation=useRef(0),active=useRef(null),timer=useRef(null),cursor=useRef(0),chunks=useRef([]),done=useRef(0),phase=useRef('idle'),token=useRef({});
+ function state(s){phase.current=s;setStatus(s);}
+ function clear(){clearTimeout(timer.current);timer.current=null;}
+ function release(){generation.current++;clear();active.current=null;if(owner===token.current){owner=null;window.speechSynthesis?.cancel();}}
+ function stop(){release();cursor.current=0;done.current=0;setCompleted(0);setError('');state('idle');}
+ useEffect(()=>{
+  setSupported('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window);
+  window.speechSynthesis?.getVoices?.();
+  return ()=>release();
+ },[]);
+ function speak(run){
+  if(run!==generation.current||phase.current!=='playing')return;
+  if(cursor.current>=chunks.current.length){release();state('idle');return;}
+  const engine=window.speechSynthesis;
+  const utterance=new SpeechSynthesisUtterance(chunks.current[cursor.current]);
+  active.current=utterance;utterance.lang=document.documentElement.lang||'en-US';utterance.rate=rate;
+  const voices=engine.getVoices?.()||[];
+  const voice=voices.find(v=>v.localService&&v.lang===utterance.lang)||voices.find(v=>v.localService&&v.lang.startsWith('en'))||voices.find(v=>v.lang===utterance.lang);
+  if(voice)utterance.voice=voice;
+  function failed(message){if(run!==generation.current)return;release();setError(message);state('paused');}
+  function watchdog(ms){clear();timer.current=setTimeout(()=>failed('Voice interrupted. Tap Resume to continue this passage.'),ms);}
+  utterance.onstart=()=>{if(run!==generation.current)return;setPulse(v=>v+1);watchdog(Math.max(20000,words(utterance.text)*1200/rate+10000));};
+  utterance.onboundary=e=>{if(run!==generation.current)return;setPulse(v=>v+1);setCompleted(done.current+words(utterance.text.slice(0,e?.charIndex??0)));};
+  utterance.onend=()=>{if(run!==generation.current)return;clear();done.current+=words(utterance.text);cursor.current++;setCompleted(done.current);active.current=null;speak(run);};
+  utterance.onerror=()=>failed('Browser voice interrupted. Tap Resume or choose another voice.');
+  watchdog(12000);
+  try{engine.speak(utterance);}catch{failed('Browser voice could not start. Tap Resume.');}
+ }
+ function toggle(){
+  if(!supported)return;
+  if(phase.current==='playing'){release();setCompleted(done.current);state('paused');return;}
+  if(phase.current==='idle'){chunks.current=narrationChunks();cursor.current=0;done.current=0;setCompleted(0);}
+  if(!chunks.current.length){setError('No readable article text found.');return;}
+  if(owner&&owner!==token.current){setError('Close the other audio player first.');return;}
+  owner=token.current;setError('');const engine=window.speechSynthesis;engine.resume?.();state('playing');speak(++generation.current);
+ }
+ return {supported,status,rate,setRate,toggle,stop,pulse,completed,error};
 }

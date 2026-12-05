@@ -10,12 +10,12 @@ export function useLocalNarration(){
  useEffect(()=>()=>{generation.current++;try{source.current?.stop()}catch{}context.current?.close().catch(()=>{});},[]);
  async function toggle(){
   if(status==='playing'){await context.current?.suspend();setStatus('paused');return;}
-  if(status==='paused'){await context.current?.resume();setStatus('playing');return;}
+  if(status==='paused'){try{await context.current?.resume();if(context.current?.state==='running'){setError('');setStatus('playing');}else setError('Audio interrupted. Tap Resume again.');}catch{setError('Audio could not resume.');}return;}
   if(status==='loading')return;
   const run=++generation.current;setCompleted(0);let done=0;setError('');setStatus('loading');
   try{
    const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)throw new Error('Web Audio unavailable');
-   const ctx=new Audio();context.current=ctx;await ctx.resume();
+   const ctx=new Audio();context.current=ctx;ctx.onstatechange=()=>{if(run!==generation.current)return;if(ctx.state==='interrupted'||ctx.state==='suspended')setStatus('paused');};await ctx.resume();
    const a=ctx.createAnalyser();a.fftSize=1024;a.smoothingTimeConstant=.75;a.connect(ctx.destination);analyser.current=a;
    const tts=await model();if(run!==generation.current)return;
    const chunks=narrationChunks();
@@ -25,7 +25,7 @@ export function useLocalNarration(){
     if(run!==generation.current)return;
     const buffer=ctx.createBuffer(1,audio.audio.length,audio.sampling_rate);buffer.copyToChannel(audio.audio,0);
     const node=ctx.createBufferSource();node.buffer=buffer;node.connect(a);source.current=node;
-    if(ctx.state==='running')setStatus('playing');
+    if(ctx.state==='running')setStatus('playing');else setStatus('paused');
     await new Promise(resolve=>{node.onended=resolve;node.start();});if(run!==generation.current)return;source.current=null;done+=words(text);setCompleted(done);
    }
    if(run===generation.current)stop(false);
