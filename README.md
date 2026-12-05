@@ -1,6 +1,6 @@
 # Software and notes
 
-I write software for a living and often for the pleasure of understanding how things work.
+Projects, experiments and technical notes.
 
 ## Projects
 

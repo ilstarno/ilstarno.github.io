@@ -1,20 +1,16 @@
 ---
 layout: default
 title: About
-description: Professional background and engineering experience of Indrit Zeqiri.
+description: Engineering background across operational software, distributed systems and independent projects.
 ---
-# About me
+# Background
 
-I started working in software in 2012. Since then I've worked in logistics, postal operations, telecommunications, digital identity and education.
+Professional software development since 2012, across logistics, transactional printing, telecommunications, digital identity and education.
 
-I enjoy understanding the work people do before deciding what software they need. My roles have involved leading teams, making architectural decisions and staying involved in implementation.
+Experience spans implementation, architecture, technical direction and project delivery, including leading a team of ten engineers on a distributed logistics platform.
 
-## Problems that interest me
+Current areas of interest include constraint optimization, document processing, local inference and reliable distributed execution.
 
-How do you replace fragmented business systems without disrupting daily operations? How do you coordinate limited resources when requirements change? How do you establish trust in a digital document or identity? How do you keep distributed systems reliable when individual components fail?
+[Engineering work](/work/) · [Projects](/projects/) · [Writing](/blog/)
 
-These questions have shaped much of my work. I approach them through architecture, implementation and collaboration with the people who use the software.
-
-I'm open to international remote engineering and architecture roles, including permanent employment and long-term B2B engagements.
-
-[Get in touch on LinkedIn](https://www.linkedin.com/in/indrit-z-3b6b8ba6/)
+[LinkedIn](https://www.linkedin.com/in/indrit-z-3b6b8ba6/) · [GitHub](https://github.com/ilstarno)

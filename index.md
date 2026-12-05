@@ -3,26 +3,21 @@ layout: default
 title: Indrit Zeqiri — Software Engineer and Architect
 description: Staff engineer and software architect with experience leading enterprise projects across Europe and the United States.
 ---
-<p class="meta">Software engineering · Architecture · Technical leadership</p>
-# Engineering and independent work
+# Software and notes
 
-<p class="lead">I'm Indrit, a software engineer and architect. I've been building software professionally since 2012, working with companies across Europe and the United States.</p>
+Software architecture, operational systems, optimization and independent research. A collection of projects and technical notes drawn from engineering work since 2012.
 
-Much of my work involves understanding how a business operates, finding what could work better and leading the development of software to address those problems. I still write code.
-
-[Selected work](/work/) · [Independent projects](/projects/) · [About me](/about/)
-
-## Problems I have worked on
+## Engineering work
 
 ### Replacing fragmented enterprise systems
 
 When enrollment, customer records, payments and communications live in separate applications, the difficult part is often keeping their state consistent. A customer may exist in several systems, each with a different idea of what has happened.
 
-I have worked on bringing these operations into a modular application, replacing external CRM dependencies and building the infrastructure needed to run it. The interesting architectural question is where to draw boundaries between business capabilities without introducing unnecessary network calls and distributed transactions.
+A modular application brought these operations together, replacing external CRM dependencies and providing the infrastructure needed to run them. The interesting architectural question is where to draw boundaries between business capabilities without introducing unnecessary network calls and distributed transactions.
 
 ### Planning under constraints
 
-In logistics, I initiated a routing and tracking platform and led a team of ten engineers through its deployment across multiple branches. A delivery plan must account for more than distance: vehicles, working hours, service requirements and changing conditions all matter.
+A routing and tracking platform was developed from concept to production across multiple branches, with a team of ten engineers under my technical direction. A delivery plan must account for more than distance: vehicles, working hours, service requirements and changing conditions all matter.
 
 This experience informs Orchestrata, which addresses a broader class of optimization problems, from staffing and resource allocation to infrastructure and operational planning.
 
@@ -30,27 +25,25 @@ This experience informs Orchestrata, which addresses a broader class of optimiza
 
 In regulated workflows, a signature alone is insufficient. The identity of the signer, the bytes covered by the signature, certificate validation and the evidence retained for later verification are all part of the problem.
 
-My work has included electronic signature platforms, identity federation, document processing and tamper-evident audit records. I also developed pdfShield as a reusable document engine.
+The resulting architecture combined electronic signatures, identity federation, document processing and tamper-evident audit records. pdfShield is a separate reusable document engine.
 
 ### Real-time communications
 
-Connecting browser-based communication with existing telephony infrastructure involves several independent systems: signaling, media transport, session state and the business application. I have worked on enterprise contact center software integrating WebRTC, SIP and existing telephony components.
+Connecting browser-based communication with existing telephony infrastructure involves several independent systems: signaling, media transport, session state and the business application. An enterprise contact center platform integrated WebRTC, SIP and existing telephony components.
 
 ### Distributed processing and infrastructure
 
-Transactional printing introduced me to scheduling and queue-based processing. Later work involved cloud infrastructure, application security, backup systems and services that need to remain operational while individual components fail.
+Transactional printing requires scheduling and queue-based processing. Later work involved cloud infrastructure, application security, backup systems and services that need to remain operational while individual components fail.
 
 A recurring concern is how to recover work safely after interruption. Retrying an operation is easy; knowing whether it is safe to retry is harder.
 
 [More on these problems and solutions](/work/)
 
-## How I approach software
+## Architecture and implementation
 
-I prefer to understand the workflow before deciding on the architecture. For an enterprise application, that means identifying who owns each decision, which state must be consistent and what happens when a dependency is unavailable.
+Business boundaries, state consistency, failure recovery and operational maintenance are recurring concerns across these systems. Technical direction includes implementation, migration and production delivery, not just architecture diagrams.
 
-I have worked as an individual engineer, project lead, architect and technical lead. I enjoy taking an idea far enough that people can actually use it, including the less glamorous parts: deployment, migration, monitoring and maintenance.
-
-My implementation experience spans Java, Go, Rust, Zig and C++. I choose languages according to the problem. A document parser, an inference engine and an enrollment system have quite different requirements.
+The implementation languages vary with the workload: Java and Go for enterprise services, Rust, Zig and C++ for systems and document processing.
 
 ## Independent work
 
@@ -62,7 +55,7 @@ My implementation experience spans Java, Go, Rust, Zig and C++. I choose languag
 
 ## Writing
 
-I write about engineering, architecture and the decisions that come with building software.
+Technical notes on architecture, algorithms, document formats and systems programming.
 
 {% for post in site.posts limit:6 %}<div class="entry"><a href="{{ post.url }}">{{ post.title | escape }}</a><p class="meta">{{ post.date | date: "%-d %B %Y" }}</p></div>{% endfor %}
 

@@ -5,7 +5,7 @@ description: Orchestrata, Commodo AI and pdfShield.
 ---
 # Independent projects
 
-These are things I build outside my professional responsibilities.
+Software projects and experiments.
 
 <div class="entry"><h3><a href="/projects/orchestrata/">Orchestrata</a></h3><p>Constraint optimization for complex operational decisions.</p></div>
 <div class="entry"><h3><a href="/projects/commodo-ai/">Commodo AI</a></h3><p>Running useful AI locally.</p></div>
