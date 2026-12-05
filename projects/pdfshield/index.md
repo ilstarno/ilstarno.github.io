@@ -32,6 +32,53 @@ pdfShield supports the PDF specification across document versions, including exi
 | Embedded OCR | Recognize text in scanned documents |
 | Structured data | Connect document information with business applications |
 
+## PDF capabilities and standards
+
+PDF is an object-based document format, not simply a collection of rendered pages. pdfShield brings document structure, rendering, interactive content and signing into a single native engine.
+
+### Document structure and navigation
+
+| Area | Technical scope |
+|---|---|
+| Cross-reference structures | Traditional xref tables, cross-reference streams, hybrid references and revision chains |
+| Object model | Indirect objects, dictionaries, arrays, streams and compressed object streams |
+| Document revisions | Incremental updates, object replacement and preservation of existing byte ranges |
+| Page structure | Page trees, inherited resources, page boxes and coordinate transformations |
+| Bookmarks | Document outlines, hierarchical navigation and destinations |
+| Metadata | Document information dictionaries and XMP metadata |
+
+### Interactive documents
+
+AcroForms, annotations and document navigation are essential to business documents that must remain useful after generation.
+
+| Area | Technical scope |
+|---|---|
+| AcroForms | Text fields, checkboxes, radio buttons, choice fields, buttons and signature fields |
+| Form presentation | Widget annotations, field hierarchies, appearance streams and field values |
+| Annotations | Text, links, highlights, markup, stamps and review information |
+| Navigation | Bookmarks, named destinations and document links |
+| Document generation | Typography, embedded fonts, images, vector graphics, tables and pagination |
+
+### Signatures and electronic seals
+
+Digital signatures and electronic seals use cryptographic evidence to protect document integrity and establish the identity associated with a signing operation. Their legal meaning differs: signatures relate to natural persons, while electronic seals can establish the origin and integrity of data associated with legal persons.
+
+The document architecture addresses signature fields, ByteRange coverage, CMS signature containers, incremental signing and visible signature appearances. Certificate chains, OCSP, CRLs, trusted timestamps and PAdES profiles belong to the wider signature trust architecture.
+
+### PDF standards
+
+| Standard | Scope |
+|---|---|
+| PDF 1.x / ISO 32000-1 | Historical PDF versions and PDF 1.7 document structures |
+| PDF 2.0 / ISO 32000-2 | Modern core PDF specification |
+| PDF/A-1, PDF/A-2, PDF/A-3, PDF/A-4 | Archival document requirements, ISO 19005 series |
+| PDF/UA | Accessible PDF, ISO 14289 series |
+| PDF/X | Print production, ISO 15930 series |
+| PDF/E | Engineering documents, ISO 24517 series |
+| PAdES | PDF advanced electronic signatures, ETSI EN 319 142 series |
+
+These standards define the technical scope of document interoperability. Individual profiles impose additional requirements on fonts, color management, metadata, accessibility, attachments, encryption or signature evidence.
+
 ## Competitive engineering
 
 The engine competes in the PDF SDK category with Apryse and Foxit, while the SaaS addresses document automation and agreement workflows served by DocuSign and PDF Butler.
