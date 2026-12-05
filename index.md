@@ -20,7 +20,7 @@ Much of my work involves understanding how a business operates, finding what cou
 
 ## Independent work
 
-[Orchestrata](/projects/orchestrata/) — operational planning and resource allocation.
+[Orchestrata](/projects/orchestrata/) — constraint optimization for business operations.
 
 [Commodo AI](/projects/commodo-ai/) — useful AI running locally.
 

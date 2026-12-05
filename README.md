@@ -5,7 +5,7 @@ I write software for a living and often for the pleasure of understanding how th
 ## Projects
 
 - [pdfShield](https://ilstarno.github.io/projects/pdfshield/) — a PDF processing engine written in Zig.
-- [Orchestrata](https://ilstarno.github.io/Orchestrata/) — a constraint optimization engine for scheduling, routing and resource allocation.
+- [Orchestrata](https://ilstarno.github.io/Orchestrata/) — a constraint optimization engine for planning and decision-making across business operations.
 - [Commodo AI](https://ilstarno.github.io/projects/commodo-ai/) — an experiment in running useful AI on ordinary hardware.
 
 ## Writing
