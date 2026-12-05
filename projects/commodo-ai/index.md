@@ -70,3 +70,13 @@ Exact prefix reuse and the separation of cache state from durable progress.
 ### [Physical memory, address space and device budgets](/blog/commodo-memory-pools/)
 
 Why memory observations cannot be treated as interchangeable capacity.
+
+## Repeated-layer architectures
+
+### [Repeated layers and independent execution state](/blog/commodo-repeated-layers/)
+
+A traversal model for shared-layer recurrent depth.
+
+### [Learned state mixing in repeated-layer models](/blog/commodo-learned-controller/)
+
+Low-rank controls, normalization and transactional numerical output.

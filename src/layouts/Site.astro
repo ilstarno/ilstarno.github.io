@@ -4,6 +4,12 @@ import site from '../../content/site.json';
 
 const { title, description, paper = false } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site);
+import identities from '../../content/project-imagery.json';
+const slug = Astro.url.pathname.split('/').filter(Boolean).at(-1);
+const identity = Object.values(identities).find(item =>
+  item.href === Astro.url.pathname || item.slugs.includes(slug) ||
+  (item.prefix && slug?.startsWith(item.prefix)));
+const image = identity ? new URL(identity.image, Astro.site) : null;
 ---
 <!doctype html>
 <html lang="en">
@@ -16,6 +22,10 @@ const url = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
+    <meta property="og:type" content={paper ? "article" : "website"} />
+    {image && <meta property="og:image" content={image} />}
+    {image && <meta property="og:image:alt" content={identity.alt} />}
+    <meta name="twitter:card" content={image ? "summary_large_image" : "summary"} />
     <link rel="alternate" type="application/rss+xml" href="/feed.xml" />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="icon" href="/assets/icon.svg" />
