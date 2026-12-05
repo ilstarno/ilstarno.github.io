@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
+import { OrbitControls } from '@react-three/drei';
 import { MathUtils } from 'three';
 import config from '../../../content/experience.json';
 import { buildScene, layerTarget } from './sceneModel.js';
@@ -81,10 +82,11 @@ export default function Monolith(){
       window.removeEventListener('resize',update);
     };
   },[]);
-  return <div style={{width:'100%',height:'100%',touchAction:'pan-y'}} onPointerDown={event=>{const d=drag.current;d.pointer=event.pointerId;d.x=event.clientX;d.y=event.clientY;}} onPointerMove={event=>{const d=drag.current;if(d.pointer!==event.pointerId)return;d.yaw+=(event.clientX-d.x)*model.motion.pointerSensitivity;if(event.pointerType==='mouse')d.pitch=MathUtils.clamp(d.pitch+(event.clientY-d.y)*model.motion.pointerSensitivity,-model.motion.pitchLimit,model.motion.pitchLimit);d.x=event.clientX;d.y=event.clientY;}} onPointerUp={()=>{drag.current.pointer=null;}} onPointerCancel={()=>{drag.current.pointer=null;}} onPointerLeave={()=>{drag.current.pointer=null;}}><Canvas camera={model.camera} dpr={model.pixelRatio} fallback={null} gl={{alpha:true,antialias:true}}>
+  return <div style={{width:'100%',height:'100%'}}><Canvas camera={model.camera} dpr={model.pixelRatio} fallback={null} gl={{alpha:true,antialias:true}}>
     <ambientLight intensity={model.lighting.ambient}/>
     <directionalLight {...model.lighting.key}/>
     <directionalLight {...model.lighting.fill}/>
     <Assembly chapter={chapter} reduced={reduced} drag={drag} onSelect={select}/>
+    <OrbitControls enablePan={false} enableZoom={false} enableDamping={!reduced} />
   </Canvas></div>;
 }

@@ -37,3 +37,13 @@ body.experience-page { margin:0; background:var(--experience-background); color:
 
 .experience-canvas{touch-action:pan-y;cursor:grab}.experience-canvas:active{cursor:grabbing}.experience-canvas canvas{touch-action:pan-y!important}.experience-page .experience-visual{background:var(--bg)}.experience-page .experience-object:focus-within{outline:2px solid var(--link);outline-offset:-2px}
 @media(max-width:760px){.experience-page .experience-visual{height:clamp(180px,35svh,320px)}.experience-page .experience-chapter{min-height:calc(100svh - var(--header-height) - clamp(180px,35svh,320px));scroll-margin-top:calc(var(--header-height) + clamp(180px,35svh,320px))}}
+
+/* Keep the opening copy in normal flow and prevent sticky occlusion on touch layouts. */
+@media(max-width:760px){
+.experience-page .experience-story{display:flex;flex-direction:column;}
+.experience-page .experience-visual{position:relative;top:auto;z-index:0;height:clamp(220px,40svh,340px);width:100%;flex:none;}
+.experience-page .experience-chapters{position:relative;z-index:1;width:100%;}
+.experience-page .experience-chapter{min-height:0;padding:32px 0;scroll-margin-top:var(--header-height);}
+.experience-page .opening{padding-top:12px;padding-bottom:48px;}
+}
+.experience-object{contain:layout paint;}
