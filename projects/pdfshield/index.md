@@ -7,7 +7,15 @@ description: Native PDF engineering, document automation and electronic signatur
 
 ## From business data to signed documents
 
-pdfShield is a native PDF engine written in Zig and the foundation of an upcoming document automation and electronic signature product. The product is in final testing, designed as an alternative to DocuSign and PandaDoc for organizations that need document generation and agreement workflows integrated into their existing business systems.
+pdfShield is a native PDF engine written in Zig and the foundation of a document automation and electronic signature platform built to compete directly with DocuSign, PandaDoc and PDF Butler on quality and price. The SaaS platform and developer SDKs are in final testing, with public release expected within days.
+
+## Two ways to use pdfShield
+
+**SaaS:** Document generation, templates, electronic signatures and connected agreement workflows for business teams.
+
+**Developer SDKs:** Native document processing embedded directly into applications, without requiring the SaaS workflow.
+
+The competitive goal is high-quality document output, reliable workflows, deep integrations and competitive pricing. Comparative performance, feature parity and pricing advantages will be evaluated against published release capabilities and commercial terms.
 
 ## The engine
 
@@ -63,4 +71,4 @@ The inspected engine has a tested signing path but does not yet establish full s
 
 ## Product status
 
-Final testing. Public release, package distribution, marketplace listing and commercial terms will be communicated separately.
+The SaaS platform and developer SDKs are scheduled for public release within days, subject to final testing. Developers will be able to integrate the native engine into their own applications independently of the SaaS platform. Pricing, distribution links and marketplace availability will be announced at release.
