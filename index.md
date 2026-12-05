@@ -4,9 +4,9 @@ title: Indrit Zeqiri — Software Engineer and Architect
 description: Staff engineer and software architect with experience leading enterprise projects across Europe and the United States.
 ---
 <p class="meta">Software engineering · Architecture · Technical leadership</p>
-# Indrit Zeqiri
+# Engineering and independent work
 
-<p class="lead">I'm a software engineer and architect. I've been building software professionally since 2012, working with companies across Europe and the United States.</p>
+<p class="lead">I'm Indrit, a software engineer and architect. I've been building software professionally since 2012, working with companies across Europe and the United States.</p>
 
 Much of my work involves understanding how a business operates, finding what could work better and leading the development of software to address those problems. I still write code.
 
