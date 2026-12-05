@@ -7,32 +7,30 @@ topic: "Politics"
 archive_order: 43
 ---
 
-A software system with several independent approval steps is slower than one in which a single administrator can make every change. Sometimes that is a design defect. Sometimes it is the reason the system can be trusted.
+Political speed is often treated as evidence of competence. Yet a government that can act rapidly because nobody can challenge its decisions is different from one that acts rapidly because its institutions work well. The distinction is between removing administrative waste and removing constitutional restraint.
 
-Political institutions contain a similar tension, although the analogy has limits. A society is not a computer program, and disagreement among citizens cannot be reduced to an implementation error.
+## Different decisions require different friction
 
-## The value of delay
+A routine administrative transaction should not require the scrutiny appropriate to a restriction on fundamental rights. The first can often be standardized; the second requires justification, review and effective avenues of challenge.
 
-A legislature, a court and an executive have different responsibilities. Requiring a decision to pass through several institutions can prevent an individual or a temporary majority from exercising power without restraint.
+Institutional delay is defensible when it reduces the risk of irreversible harm or abuse of authority. It is harder to defend when several offices repeat the same assessment without adding information or accountability.
 
-Delay also has costs. A government that cannot maintain infrastructure, respond to an emergency or implement an agreed policy may lose public confidence. Institutional checks do not justify every form of administrative obstruction.
+A useful reform agenda would distinguish the time required for substantive deliberation from the time spent waiting for administrative processing. Faster processing need not mean weaker deliberation.
 
-The question is which decisions deserve friction. A routine administrative transaction should not require the same scrutiny as a restriction on fundamental rights.
+## The distribution of responsibility
 
-## Accountability requires intelligibility
+Complex institutions distribute expertise and power. They can also make responsibility difficult to locate. If an unpopular decision is attributed to a ministry, a regulator and a court in turn, citizens may struggle to determine which institution actually made the consequential choice.
 
-Citizens cannot meaningfully evaluate a decision if responsibility for it is impossible to locate. Complex institutions can distribute expertise, but they can also distribute blame.
+Publishing the legal basis, responsible authority and reasons for a decision helps establish accountability. The volume of published documentation is a poor substitute for intelligibility.
 
-Publishing a decision, its legal basis and the reasons for it helps distinguish disagreement with an outcome from disagreement with the process. Transparency is not sufficient by itself: a thousand pages of inaccessible documentation may reveal less than a clear explanation.
+## The losing side is a constitutional test
 
-## Disagreement as a permanent condition
+The quality of a political institution cannot be assessed solely through its treatment of the majority that currently governs. It must also be assessed through the rights retained by those who lose.
 
-Democratic politics is not a mechanism for eliminating disagreement. People have different interests, values and experiences. An institution must make decisions despite those differences while preserving the ability to contest them later.
+A democratic decision can settle a policy dispute without permanently settling who is entitled to participate in future decisions. This is the reason independent review, electoral competition and legal protections matter even when they frustrate a popular government.
 
-This is why the treatment of a losing minority matters. A political victory should not remove the possibility of future competition.
+Constitutional systems differ in how they balance parliamentary authority, judicial review and executive discretion. No single institutional arrangement eliminates the need for judgment.
 
-There are legitimate debates about the balance between judicial review, parliamentary authority and executive discretion. Different constitutional systems resolve them differently. The relevant question is whether power remains accountable and whether citizens retain effective means of changing their government.
-
-Speed is valuable when the destination is agreed. When the destination itself is disputed, some of the apparent inefficiency is the work of politics.
+The relevant distinction is not between fast and slow government. It is between delay that protects the possibility of correction and delay that merely prevents useful work.
 
 Further reading: [Council of Europe, Venice Commission, Rule of Law Checklist](https://www.venice.coe.int/webforms/documents/?pdf=CDL-AD(2016)007-e).

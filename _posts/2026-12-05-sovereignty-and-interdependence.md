@@ -7,38 +7,30 @@ topic: "Geopolitics"
 archive_order: 41
 ---
 
-Sovereignty is often discussed as though dependence were a binary condition: a country either produces something itself or relies on others. Industrial and technological systems make that distinction inadequate. The practical question is whether a society retains meaningful choices when a dependency becomes unavailable or politically contested.
+A country can own the infrastructure on which an essential service operates and still lack the ability to maintain that service independently. Ownership describes an asset; sovereignty concerns the choices available when its surrounding dependencies fail.
 
-## Time is a strategic variable
+## The time dimension of dependence
 
-Consider two imported components with identical annual purchase costs. The first can be replaced within a month using an alternative supplier. The second requires two years of qualification and redesign. Their import values are identical; their strategic significance is not.
+Two imported components may have identical annual purchase costs but radically different strategic importance. One can be replaced within a month. The other requires two years of qualification and redesign.
 
-A useful dependency assessment must include the time required to substitute a component, the inventory available during that interval, the concentration of suppliers and the consequences of interruption.
+If inventory covers three months and an alternative requires eighteen months, the uncovered interval is fifteen months. That interval provides a more useful starting point for policy than the nationality of the supplier.
 
-If an essential service holds three months of inventory but needs eighteen months to qualify an alternative, the uncovered interval is fifteen months. Domestic production is one possible response. Additional suppliers, shared reserves or accelerated qualification may address the same exposure at a different cost.
+A dependency assessment should therefore consider substitution time, reserves, upstream concentration and the consequences of interruption. Domestic production is one remedy, but shared reserves, alternative suppliers and accelerated qualification may address the same exposure.
 
-## The danger of domestic concentration
+## Diversification is not a count of suppliers
 
-Replacing several foreign suppliers with one domestic factory may reduce exposure to foreign political decisions while increasing exposure to a single industrial failure. Geography alone cannot establish resilience.
+Three suppliers relying on the same upstream factory do not provide three independent sources of resilience. Similarly, replacing foreign suppliers with a single domestic producer can exchange political exposure for industrial concentration.
 
-The relevant question is whether failures are independent. Two suppliers relying on the same upstream manufacturer may offer less diversification than their separate corporate names suggest.
+A useful analysis follows dependencies beyond the first contractual relationship. Which inputs, transport routes, energy sources and technical standards are shared? Which failures would disable several alternatives simultaneously?
 
-Strategic policy must therefore examine supply chains as networks rather than count domestic and foreign firms.
+This is especially relevant to software. An institution may own its servers while depending on a proprietary identity system, document format or update service. Replacing the visible application can require replacing an entire chain of supporting systems.
 
-## Software makes the problem less visible
+## The price of retaining a choice
 
-A public institution may own its servers while depending on a proprietary identity system, document format or update service. Replacing one component can require replacing several others because the surrounding contracts are inseparable from the supplier.
+Redundancy appears inefficient when measured only during normal operation. Its value depends on the interruption it can absorb. An investment in resilience should specify the failure it addresses, the duration of protection and the cost of alternative arrangements.
 
-Open standards can reduce substitution costs, but only when compatible implementations and skilled operators exist. A published specification without a viable alternative implementation offers limited practical independence.
+This does not make every industrial subsidy defensible. A subsidy that creates production without addressing a consequential dependency may simply transfer resources to a favored industry.
 
-A useful procurement exercise is to estimate the time required to restore essential operations if a supplier ceases providing service. The result reveals dependencies that a conventional asset inventory may miss.
-
-## Paying for options
-
-Redundancy and alternative suppliers cost money. In normal conditions, those costs can appear inefficient. Their value becomes visible when the primary arrangement fails.
-
-That does not justify every subsidy described as strategic. A resilience investment should identify the interruption it addresses, the duration of protection it provides and the alternatives available at comparable cost.
-
-Sovereignty in an interdependent economy is best understood as the capacity to preserve consequential choices under pressure. It does not require producing everything domestically. It requires knowing which dependencies can restrict those choices and maintaining credible alternatives.
+The useful objective of strategic autonomy is not self-sufficiency in every product. It is the ability to maintain essential functions and make consequential decisions without being constrained by a dependency for which no credible substitute exists.
 
 Further reading: [OECD, Global value chains](https://www.oecd.org/en/topics/global-value-chains.html).

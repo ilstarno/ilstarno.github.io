@@ -7,28 +7,26 @@ topic: "Science"
 archive_order: 45
 ---
 
-A data center is often described by its electrical capacity. A model is described by its computational requirements. Neither description is sufficient to explain the cost of running a workload.
+The energy efficiency of a computer cannot be inferred from its power rating. This matters when evaluating local artificial intelligence, cloud infrastructure and the economics of hardware acquisition.
 
-Power measures the rate at which energy is used. Energy measures the accumulated use over time. A device drawing 200 watts for five hours consumes one kilowatt-hour. A device drawing 1,000 watts for one hour consumes the same electrical energy, although its requirements for power delivery and cooling differ.
+## Measure completed work
 
-## The importance of completing the work
+A device drawing 200 watts for five hours consumes one kilowatt-hour. A device drawing 1,000 watts for one hour consumes the same energy, despite imposing different demands on power delivery and cooling.
 
-Suppose two computers perform the same calculation. One uses 100 watts for ten seconds; the other uses 200 watts for three seconds. The first consumes 1,000 joules and the second 600 joules, ignoring idle power and supporting equipment.
+Suppose two computers perform the same calculation. One draws 100 watts for ten seconds; the other draws 200 watts for three seconds. Their energy consumption is 1,000 and 600 joules respectively. The higher-power machine uses 40% less energy for the completed calculation.
 
-The more powerful computer is more energy efficient for this particular task. A comparison based only on instantaneous power would reach the opposite conclusion.
+The result changes if the machines perform different work or if the faster implementation produces an unacceptable answer. For AI inference, energy per token is useful within a controlled comparison, but tokens from different models are not necessarily equivalent units of useful work.
 
-For AI inference, the relevant unit might be energy per useful generated token or per completed task. That choice requires care because tokens of different models are not necessarily equivalent, and a fast incorrect answer may be worthless.
+## The cost of waiting
 
-## Infrastructure is a system
+A local machine may remain powered on between requests. A shared installation may distribute its idle consumption across many users. Conversely, remote execution introduces network and supporting infrastructure requirements.
 
-Computing equipment requires cooling, networking, storage and power conversion. A measurement taken at a processor does not describe the entire installation. At the other extreme, attributing all facility consumption to one workload may overstate its cost.
+A fair comparison must define whether idle energy is included and how shared infrastructure is allocated. The boundary should correspond to the decision: buying a device, operating an existing device or purchasing remote computation.
 
-The boundary of a measurement should match the decision being made. A chip designer may need a component-level measurement. A business deciding where to run an application needs a broader one.
+## A measurement protocol
 
-## Local and remote computing
+Run the same workload under a fixed quality requirement. Record wall-clock duration and energy at a defined measurement boundary. Separate model loading, computation and idle intervals. Repeat under different request frequencies.
 
-A local computer can avoid some network transfers and infrastructure costs, but a large shared installation may operate equipment more efficiently through higher utilization. The result depends on workload size, idle time, hardware and the electricity supply.
+The resulting comparison should include energy per completed task and the time required to complete it. Peak power remains relevant for infrastructure sizing, but it is not a substitute for either measure.
 
-There is no universal environmental answer to whether local or remote inference is better. There are measurable questions about specific workloads.
-
-A useful discussion begins with units, system boundaries and completed work. Those details are less dramatic than broad claims about the energy consumption of AI, but they make the claims possible to evaluate.
+The most useful environmental and economic question is not whether a particular technology consumes electricity. It is how much useful work it delivers for the energy and infrastructure it requires.
