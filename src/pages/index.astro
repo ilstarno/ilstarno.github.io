@@ -20,7 +20,7 @@ const recent=papers().slice(0,6);
     <div><p class="editorial-category">{project.category}</p><h3><a href={project.href}>{project.name} ↗</a></h3><p>{project.description}</p>
     {project.detail && <p class="editorial-detail">{project.detail}</p>}
     {project.integrations && <div class="editorial-integrations" set:html={brandMarkup(project.integrations.join(' · '))}/>}</div>
-    {project.steps && <div><p class="editorial-category">{home.exampleLabel}</p><ProjectFlow client:visible steps={project.steps} label={home.exampleLabel}/></div>}
+    {project.steps && <div><p class="editorial-category">{home.exampleLabel}</p><ProjectFlow client:load steps={project.steps} label={home.exampleLabel}/></div>}
    </article>)}
   </section>
   <section id="research" class="editorial-research"><h2 class="editorial-section-title">{home.researchLabel}</h2>
