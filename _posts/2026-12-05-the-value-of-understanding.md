@@ -19,9 +19,9 @@ This is why library evaluation should examine failure semantics, not just featur
 
 ## The evaluation bottleneck
 
-Imagine an illustrative team that can produce ten candidate implementations per day but can rigorously evaluate only two. Increasing generation to twenty does not double the number of evaluated implementations. It increases the inventory of candidates, unless selection and verification improve as well.
+Imagine a team that can produce ten candidate implementations per day but can rigorously evaluate only two. Increasing generation to twenty does not double the number of evaluated implementations. It increases the inventory of candidates, unless selection and verification improve as well.
 
-The numbers are hypothetical, but the constraint is real in principle: a process cannot deliver more verified work than its verification capacity permits. Tests, executable specifications, independent checkers and operational feedback can increase that capacity. They are not merely obstacles placed after implementation.
+a process cannot deliver more verified work than its verification capacity permits. Tests, executable specifications, independent checkers and operational feedback can increase that capacity. They are not merely obstacles placed after implementation.
 
 ## Education and delegation
 

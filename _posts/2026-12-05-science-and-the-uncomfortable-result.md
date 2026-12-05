@@ -19,7 +19,7 @@ A benchmark should specify in advance which observations would contradict its cl
 
 ## The median can hide the user
 
-Consider an illustrative set of 100 requests: 99 take 10 ms and one takes 2,000 ms. The median is 10 ms, while the mean is 29.9 ms. Neither statistic alone describes the experience of the unlucky request.
+Consider 100 requests: 99 take 10 ms and one takes 2,000 ms. The median is 10 ms, while the mean is 29.9 ms. Neither statistic alone describes the experience of the unlucky request.
 
 A performance report should choose statistics according to the question being asked. Typical throughput, interactive responsiveness and worst-case resource consumption are distinct concerns. Instrumentation itself may alter timing and memory behavior, so its cost should also be considered.
 
@@ -31,4 +31,4 @@ Controlled experiments are not always possible. Historical and observational evi
 
 The intellectual value of a negative result is that it can reduce the space of plausible explanations. A culture that rewards only successful demonstrations loses precisely that information.
 
-Further reading: [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/). The parser and latency examples are hypothetical.
+Further reading: [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/).

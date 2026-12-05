@@ -21,7 +21,7 @@ A possible design is to maintain a capacity row and atomically update it only wh
 
 Oracle uses undo to reconstruct versions consistent with a statement's snapshot. SCNs provide logical ordering; they are not ordinary wall-clock timestamps. Long queries may require undo generated much earlier than their current read position.
 
-For a hypothetical workload generating 8 MiB of undo per second, a thirty-minute query overlaps 14,400 MiB of undo generation. This is not a sizing formula: actual retention requirements depend on which blocks are changed, reuse, configuration and concurrent activity. It does demonstrate why a retention setting cannot be evaluated independently of workload.
+For a workload generating 8 MiB of undo per second, a thirty-minute query overlaps 14,400 MiB of undo generation. This is not a sizing formula: actual retention requirements depend on which blocks are changed, reuse, configuration and concurrent activity. It does demonstrate why a retention setting cannot be evaluated independently of workload.
 
 ORA-01555 is therefore worth investigating as a relationship between query duration and historical-version availability, rather than treating it as an isolated error code.
 
@@ -31,4 +31,4 @@ Run concurrent transactions against the actual business invariant. Record the is
 
 A database provides mechanisms for consistency. The application must specify what consistency means for its business operations.
 
-Source: [Oracle Database Concepts: Data Concurrency and Consistency](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/data-concurrency-and-consistency.html). The reservation and undo examples are analytical fixtures.
+Source: [Oracle Database Concepts: Data Concurrency and Consistency](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/data-concurrency-and-consistency.html).

@@ -31,4 +31,3 @@ A specialized planning capability that directly affects operating margins may ju
 
 A useful procurement model therefore compares the cost of operating, changing and leaving each alternative over the same time horizon. It should also show which assumptions would reverse the decision. A single total with no sensitivity analysis offers more certainty than the evidence supports.
 
-The figures above are hypothetical and do not represent any customer's commercial arrangements.

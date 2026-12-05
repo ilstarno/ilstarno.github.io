@@ -38,4 +38,4 @@ Compile a branch-heavy function with and without a transformation that hoists or
 
 The broader design principle is to choose representations that expose invariants without hiding costs. SSA makes value dependencies explicit; lowering and register allocation reveal constraints that SSA deliberately abstracts away. A compiler must respect both.
 
-Sources: [LLVM Language Reference](https://llvm.org/docs/LangRef.html#phi-instruction); Cytron et al., ACM TOPLAS 13(4), 1991, [DOI](https://doi.org/10.1145/115372.115320). The experiment is a proposed reproducible comparison, not a reported benchmark.
+Sources: [LLVM Language Reference](https://llvm.org/docs/LangRef.html#phi-instruction); Cytron et al., ACM TOPLAS 13(4), 1991, [DOI](https://doi.org/10.1145/115372.115320).

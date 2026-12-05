@@ -37,4 +37,4 @@ Kafka transactions can combine consumed offsets and produced Kafka records withi
 
 The architecture should therefore begin with the invariant that must survive a crash, not with a broker feature checklist. Test the failure boundaries above before discussing throughput. A system that processes a million messages quickly but cannot establish whether a payment happened once has optimized the wrong quantity.
 
-Sources: [Apache Kafka documentation](https://kafka.apache.org/documentation/), message delivery semantics and transactions. The payment scenario and failure matrix are illustrative engineering analysis, not measured production results.
+Sources: [Apache Kafka documentation](https://kafka.apache.org/documentation/), message delivery semantics and transactions.

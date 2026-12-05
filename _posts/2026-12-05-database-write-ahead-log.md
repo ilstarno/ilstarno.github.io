@@ -33,4 +33,4 @@ Process termination alone does not establish power-loss durability. A stronger t
 
 The architectural conclusion is that durability is an externally observable contract. Measure it alongside throughput rather than treating it as a configuration detail.
 
-Sources: [PostgreSQL WAL introduction](https://www.postgresql.org/docs/current/wal-intro.html); Mohan et al., ARIES, ACM TODS 17(1), 1992, [DOI](https://doi.org/10.1145/128765.128770). The throughput calculation is illustrative.
+Sources: [PostgreSQL WAL introduction](https://www.postgresql.org/docs/current/wal-intro.html); Mohan et al., ARIES, ACM TODS 17(1), 1992, [DOI](https://doi.org/10.1145/128765.128770).

@@ -13,9 +13,9 @@ A memory-mapped model can fit into a process's address space while being entirel
 
 Virtual address space determines what can be addressed. Backing determines how mappings can be supported. Residency determines which pages are currently available in physical memory. These are related but not interchangeable.
 
-With illustrative 4 KiB pages, a 1 GiB mapping spans 262,144 pages. Touching 1,024 distinct pages covers only 4 MiB of data, before overhead and sharing. This explains why a large mapping may initially appear inexpensive.
+With 4 KiB pages, a 1 GiB mapping spans 262,144 pages. Touching 1,024 distinct pages covers only 4 MiB of data, before overhead and sharing. This explains why a large mapping may initially appear inexpensive.
 
-But a dense inference pass that needs the entire mapping has a different access pattern. If a hypothetical 12 GB of weights must be fetched from storage delivering 3 GB/s, the transfer alone takes four seconds. That is a lower bound under those assumptions, not a measurement of a particular engine.
+But a dense inference pass that needs the entire mapping has a different access pattern. If 12 GB of weights must be fetched from storage delivering 3 GB/s, the transfer alone takes four seconds. That is the transfer-time lower bound under those assumptions.
 
 ## Why RSS is insufficient
 
