@@ -1,0 +1,1 @@
+import {papers} from '../../lib/content.js';export function getStaticPaths(){return papers().map(p=>({params:{slug:p.slug},props:{p}}))}export function GET({props}){return new Response('# '+props.p.title+'\n\n'+props.p.body,{headers:{'Content-Type':'text/plain; charset=utf-8'}})}
