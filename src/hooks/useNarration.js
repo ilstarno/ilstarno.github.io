@@ -1,3 +1,4 @@
+import {narrationChunks,words} from '../lib/narration-text.js';
 import { useEffect, useRef, useState } from 'react';
 
 export function useNarration() {
@@ -6,6 +7,7 @@ export function useNarration() {
   const [rate, setRate] = useState(1);
   const [pulse,setPulse]=useState(0);
   const generation = useRef(0);
+  const [completed,setCompleted]=useState(0);
 
   useEffect(() => {
     setSupported('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window);
@@ -19,6 +21,7 @@ export function useNarration() {
     generation.current++;
     window.speechSynthesis.cancel();
     setStatus('idle');
+    setCompleted(0);
   }
 
   function toggle() {
@@ -34,8 +37,9 @@ export function useNarration() {
       return;
     }
 
-    const nodes = document.querySelectorAll('.reading h1, .reading h2, .reading h3, .reading p, .reading li');
-    const sentences = Array.from(nodes).flatMap(node => node.textContent.match(/[^.!?]+[.!?]*/g) || []);
+    const sentences=narrationChunks();
+    setCompleted(0);
+    let done=0;
     const run = ++generation.current;
     let index = 0;
 
@@ -49,8 +53,8 @@ export function useNarration() {
       utterance.lang = 'en';
       utterance.rate = rate;
       utterance.onstart = () => { if(generation.current===run)setPulse(v=>v+1); };
-      utterance.onboundary = () => { if(generation.current===run)setPulse(v=>v+1); };
-      utterance.onend = speakNext;
+      utterance.onboundary = e => { if(generation.current===run){setPulse(v=>v+1);setCompleted(done+words(utterance.text.slice(0,e.charIndex)));} };
+      utterance.onend = () => {if(generation.current!==run)return;done+=words(utterance.text);setCompleted(done);speakNext();};
       utterance.onerror = () => {
         if (generation.current === run) setStatus('idle');
       };
@@ -61,5 +65,5 @@ export function useNarration() {
     speakNext();
   }
 
-  return { supported, status, rate, setRate, toggle, stop, pulse };
+  return { supported, status, rate, setRate, toggle, stop, pulse, completed };
 }
