@@ -1,4 +1,6 @@
 import React from 'react';
+import VoiceOrb from './VoiceOrb.jsx';
+import {Play,Pause,Square} from 'lucide-react';
 import { Button } from 'react-aria-components';
 import ReaderDialog from './ReaderDialog.jsx';
 import { useNarration } from '../hooks/useNarration.js';
@@ -11,6 +13,7 @@ export default function ListenDialog() {
     <ReaderDialog label="Listen" title="Listen to this article">
       {speech.supported ? (
         <>
+          <VoiceOrb status={speech.status} pulse={speech.pulse}/>
           <p>Read aloud using your browser's speech engine.</p>
           <label>
             Speed{' '}
@@ -21,11 +24,11 @@ export default function ListenDialog() {
               <option value={1.2}>1.2×</option>
             </select>
           </label>
-          <div className="dialog-actions">
-            <Button onPress={speech.toggle}>{label}</Button>
-            <Button onPress={speech.stop}>Stop</Button>
+          <div className="dialog-actions narration-controls">
+            <Button onPress={speech.toggle}>{speech.status==='playing'?<Pause size={18} aria-hidden="true"/>:<Play size={18} aria-hidden="true"/>}{label}</Button>
+            <Button onPress={speech.stop}><Square size={18} aria-hidden="true"/>Stop</Button>
           </div>
-          <p role="status">{speech.status === 'idle' ? 'Ready' : speech.status}</p>
+          <p className="narration-status" role="status">{speech.status === 'idle' ? 'Ready' : speech.status}</p>
         </>
       ) : <p>Speech synthesis is unavailable in this browser.</p>}
     </ReaderDialog>

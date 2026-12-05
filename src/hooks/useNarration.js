@@ -4,6 +4,7 @@ export function useNarration() {
   const [supported, setSupported] = useState(false);
   const [status, setStatus] = useState('idle');
   const [rate, setRate] = useState(1);
+  const [pulse,setPulse]=useState(0);
   const generation = useRef(0);
 
   useEffect(() => {
@@ -47,6 +48,8 @@ export function useNarration() {
       const utterance = new SpeechSynthesisUtterance(sentences[index++]);
       utterance.lang = 'en';
       utterance.rate = rate;
+      utterance.onstart = () => { if(generation.current===run)setPulse(v=>v+1); };
+      utterance.onboundary = () => { if(generation.current===run)setPulse(v=>v+1); };
       utterance.onend = speakNext;
       utterance.onerror = () => {
         if (generation.current === run) setStatus('idle');
@@ -58,5 +61,5 @@ export function useNarration() {
     speakNext();
   }
 
-  return { supported, status, rate, setRate, toggle, stop };
+  return { supported, status, rate, setRate, toggle, stop, pulse };
 }
