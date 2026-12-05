@@ -40,3 +40,5 @@ body .brand-mention,body .section-icon{display:inline-flex;align-items:center;ga
 body main img{max-inline-size:100%;block-size:auto;object-fit:contain}body .reading .article-cover{width:min(100%,640px);margin:24px auto}body .reading .article-cover img{width:100%;height:auto;max-height:none;aspect-ratio:1200 / 630;object-fit:contain}body .reading .technical-figure img{width:auto;max-width:100%;height:auto;margin-inline:auto;object-fit:contain}body .project-identity img{width:auto;max-width:100%;height:auto;object-fit:contain}body .reading .brand-mention svg{width:1em;height:1em;flex:0 0 1em}
 
 body .reading .historical-photo img{width:auto;max-width:100%;max-height:540px;height:auto;aspect-ratio:auto;object-fit:contain;margin-inline:auto}.historical-photo figcaption{display:block;line-height:1.5}.historical-photo figcaption span{display:block;font-size:12px;margin-top:5px}
+
+.historical-media{max-width:640px;margin:24px auto}.historical-media img{display:block;width:auto;max-width:100%;height:auto;margin:auto;object-fit:contain;border-radius:6px}.historical-media figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:8px}

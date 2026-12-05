@@ -1,0 +1,6 @@
+---
+import media from '../../content/article-media.json';
+const {slug}=Astro.props;
+const items=media[slug]||[];
+---
+{items.map(item=><figure class="historical-media"><a href={'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(item.file.replaceAll(' ','_'))}><img src={'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(item.file.replaceAll(' ','_'))+'?width=960'} alt={item.caption} loading="lazy" decoding="async" referrerpolicy="no-referrer"/></a><figcaption>{item.caption} Photograph: {item.author}. <a href={item.licenseUrl}>{item.license}</a> · <a href={'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(item.file.replaceAll(' ','_'))}>Wikimedia Commons</a>.</figcaption></figure>)}
