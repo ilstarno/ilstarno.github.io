@@ -31,37 +31,22 @@ test('brand icons are embedded locally',async({page})=>{await page.goto('/projec
 
 test('document workflow changes output',async({page})=>{await page.goto('/');const flow=page.locator('.editorial-project:has(a[href="/projects/pdfshield/"]) .project-flow');await expect(flow).toHaveAttribute('data-ready','true');await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(flow.getByRole('button',{name:'Data',exact:true})).toHaveAttribute('aria-pressed','true');await expect(flow.locator('pre')).toContainText('annualValue');});
 
-test('workflow examples render real line breaks and valid JSON',async({page})=>{
- await page.goto('/');
- for(const flow of await page.locator('.project-flow').all()){
-  await expect(flow).toHaveAttribute('data-ready','true');
-  for(const button of await flow.getByRole('button').all()){
-   await button.click();await expect(button).toHaveAttribute('aria-pressed','true');
-   const output=await flow.locator('pre').textContent();expect(output).not.toContain('\\n');
-  }
- }
- const pdf=page.locator('.editorial-project:has(a[href="/projects/pdfshield/"]) .project-flow');
- await pdf.getByRole('button',{name:'Data',exact:true}).click();
- await expect(pdf.locator('pre')).toContainText('annualValue');
- expect(JSON.parse(await pdf.locator('pre').textContent()).annualValue).toBe(12000);
-});
 
-test('workflow examples preserve real line breaks and valid JSON',async({page})=>{
- await page.goto('/');const flow=page.locator('.editorial-project:has(a[href="/projects/pdfshield/"]) .project-flow');await expect(flow).toHaveAttribute('data-ready','true');
- const output=flow.locator('pre');expect(await output.textContent()).toContain('\n');expect(await output.textContent()).not.toContain('\\n');
- await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(output).toContainText('annualValue');
- expect(JSON.parse(await output.textContent())).toMatchObject({annualValue:12000,currency:'EUR'});
-});
-
-test('workflow examples contain real line breaks and valid JSON',async({page})=>{
+import home from '../../content/editorial-home.json' with {type:'json'};
+test('all workflow tabs show icons and exact configured output',async({page})=>{
  await page.goto('/');
- for(const flow of await page.locator('.project-flow').all()){
+ for(const project of home.projects.filter(p=>p.steps)){
+  const flow=page.locator('.editorial-project').filter({has:page.locator('a[href="'+project.href+'"]')}).locator('.project-flow');
   await expect(flow).toHaveAttribute('data-ready','true');
-  for(const button of await flow.getByRole('button').all()){
+  for(const step of project.steps){
+   const button=flow.getByRole('button',{name:step.title,exact:true});
+   await expect(button.locator('svg')).toBeVisible();
    await button.click();
+   await expect(button).toHaveAttribute('aria-pressed','true');
+   const expected=step.example.replaceAll(String.fromCharCode(92)+'n',String.fromCharCode(10));
+   await expect.poll(()=>flow.locator('pre').textContent()).toBe(expected);
    const output=await flow.locator('pre').textContent();
    expect(output).not.toContain(String.fromCharCode(92)+'n');
-   expect(output).toContain(String.fromCharCode(10));
    if(output.trim().startsWith('{'))expect(()=>JSON.parse(output)).not.toThrow();
   }
  }
