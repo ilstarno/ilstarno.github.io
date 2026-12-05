@@ -2,89 +2,87 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { MathUtils } from 'three';
 import config from '../../../content/experience.json';
+import { buildScene, layerTarget } from './sceneModel.js';
 
-const { scene, material } = config;
-const { geometry, motion } = scene;
-const count = config.chapters.length + 1;
+const model = buildScene(config);
 
-function Assembly({ chapter, reduced }) {
-  const root = useRef(null);
-  const parts = useRef([]);
-  useFrame(({ clock }, delta) => {
-    const blend = reduced ? 1 : 1 - Math.exp(-delta * motion.damping);
-    const active = chapter.current;
-    const state = scene.states[active] ?? scene.states[0];
-    const time = reduced ? 0 : clock.elapsedTime;
-    if (!root.current) return;
-    root.current.rotation.y = MathUtils.lerp(root.current.rotation.y, motion.initialAngle + active * motion.chapterAngle + Math.sin(time * motion.oscillationSpeed) * motion.oscillationAmplitude, blend);
-    root.current.rotation.x = MathUtils.lerp(root.current.rotation.x, motion.initialTilt + active * motion.chapterTilt, blend);
-    for (let i = 0; i < count; i++) {
-      const part = parts.current[i];
-      if (!part) continue;
-      const selected = active > 0 && i === active - 1;
-      const separation = state.spacing;
-      part.position.y = MathUtils.lerp(part.position.y, (i - (count - 1) / 2) * (motion.layerHeight + separation), blend);
-      part.position.x = MathUtils.lerp(part.position.x, selected ? (state.offset ?? 0) : 0, blend);
-      part.rotation.y = MathUtils.lerp(part.rotation.y, i * (state.twist ?? 0), blend);
-      part.rotation.z = MathUtils.lerp(part.rotation.z, (i - (count - 1) / 2) * (state.fan ?? 0), blend);
-      part.children[0].material.color.set(selected ? config.material.accent : config.material.body);
-    }
-  });
+function Layer({ layer, register }) {
+  const g = model.geometry;
+  const target = layerTarget(model, 0, layer);
   return (
-    <group ref={root}>
-      {Array.from({length:count}, (_, i) => (
-        <group key={i} ref={node => { parts.current[i] = node; }} position={[0,(i-(count-1)/2)*(motion.layerHeight + scene.states[0].spacing),0]}>
-          <mesh>
-            <cylinderGeometry args={[geometry.radius,geometry.radius,geometry.height,geometry.sides]} />
-            <meshStandardMaterial color={config.material.body} metalness={.35} roughness={.48} />
-          </mesh>
-          <mesh position={[0,geometry.capOffset,0]}>
-            <cylinderGeometry args={[geometry.capRadius,geometry.capRadius,geometry.capHeight,geometry.sides]} />
-            <meshStandardMaterial color={config.material.edge} roughness={.65} />
-          </mesh>
-          {Array.from({length:geometry.sides},(_,j) => (
-            <mesh key={j} position={[geometry.markerRadius*Math.cos(j*2*Math.PI/geometry.sides),0,geometry.markerRadius*Math.sin(j*2*Math.PI/geometry.sides)]} rotation={[0,-j*2*Math.PI/geometry.sides,0]}>
-              <boxGeometry args={geometry.markerSize} />
-              <meshStandardMaterial color={config.material.edge} />
-            </mesh>
-          ))}
-        </group>
-      ))}
+    <group ref={register} position={[target.x,target.y,0]}>
+      <mesh>
+        <cylinderGeometry args={[g.radius,g.radius,g.height,g.sides]} />
+        <meshStandardMaterial color={target.color} {...{metalness:model.surface.metalness,roughness:model.surface.roughness}} />
+      </mesh>
+      <mesh position={[0,g.capOffset,0]}>
+        <cylinderGeometry args={[g.capRadius,g.capRadius,g.capHeight,g.sides]} />
+        <meshStandardMaterial color={model.material.edge} roughness={model.surface.capRoughness} />
+      </mesh>
+      {Array.from({length:g.sides},(_,index)=>{
+        const angle=index*Math.PI*2/g.sides;
+        return <mesh key={index} position={[g.markerRadius*Math.cos(angle),0,g.markerRadius*Math.sin(angle)]} rotation={[0,-angle,0]}>
+          <boxGeometry args={g.markerSize}/><meshStandardMaterial color={model.material.edge}/>
+        </mesh>;
+      })}
     </group>
   );
 }
 
-export default function Monolith() {
-  const chapter = useRef(0);
-  const [reduced,setReduced] = useState(false);
-  useEffect(() => {
-    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const change = () => setReduced(media.matches);
+function Assembly({ chapter, reduced }) {
+  const root = useRef(null);
+  const parts = useRef([]);
+  useFrame(({clock},delta)=>{
+    if(!root.current)return;
+    const state=model.states[chapter.current] ?? model.states[0];
+    const blend=reduced?1:1-Math.exp(-delta*model.motion.response);
+    const idle=reduced?0:Math.sin(clock.elapsedTime*model.motion.idleFrequency)*model.motion.idleAmplitude;
+    root.current.rotation.y=MathUtils.lerp(root.current.rotation.y,state.yaw+idle,blend);
+    root.current.rotation.x=MathUtils.lerp(root.current.rotation.x,state.pitch,blend);
+    for(const layer of model.layers){
+      const part=parts.current[layer.index];
+      if(!part)continue;
+      const target=layerTarget(model,chapter.current,layer);
+      part.position.x=MathUtils.lerp(part.position.x,target.x,blend);
+      part.position.y=MathUtils.lerp(part.position.y,target.y,blend);
+      part.rotation.y=MathUtils.lerp(part.rotation.y,target.yaw,blend);
+      part.rotation.z=MathUtils.lerp(part.rotation.z,target.roll,blend);
+      part.children[0].material.color.set(target.color);
+    }
+  });
+  return <group ref={root}>{model.layers.map(layer=><Layer key={layer.index} layer={layer} register={node=>{parts.current[layer.index]=node;}}/>)}</group>;
+}
+
+export default function Monolith(){
+  const chapter=useRef(0);
+  const [reduced,setReduced]=useState(true);
+  useEffect(()=>{
+    const media=window.matchMedia('(prefers-reduced-motion: reduce)');
+    const change=()=>setReduced(media.matches);
     change();
     media.addEventListener('change',change);
-    const update = () => {
-      const center = window.innerHeight * motion.viewportAnchor;
-      let nearest = Infinity;
-      document.querySelectorAll('[data-chapter]').forEach(element => {
-        const bounds = element.getBoundingClientRect();
-        const distance = Math.abs(bounds.top + bounds.height/2 - center);
-        if(distance < nearest){ nearest=distance; chapter.current=Number(element.dataset.chapter); }
+    const update=()=>{
+      const center=window.innerHeight*model.motion.viewportFocus;
+      let nearest=Infinity;
+      document.querySelectorAll('[data-chapter]').forEach(element=>{
+        const bounds=element.getBoundingClientRect();
+        const distance=Math.abs(bounds.top+bounds.height/2-center);
+        if(distance<nearest){nearest=distance;chapter.current=Number(element.dataset.chapter);}
       });
     };
     update();
     window.addEventListener('scroll',update,{passive:true});
     window.addEventListener('resize',update);
-    return () => {
+    return ()=>{
       media.removeEventListener('change',change);
       window.removeEventListener('scroll',update);
       window.removeEventListener('resize',update);
     };
   },[]);
-  return <Canvas camera={scene.camera} dpr={scene.pixelRatio} fallback={null}
-    gl={{alpha:true,antialias:true}} frameloop="always">
-    <ambientLight intensity={scene.lights.ambient}/>
-    <directionalLight {...scene.lights.key}/>
-    <directionalLight {...scene.lights.fill}/>
+  return <Canvas camera={model.camera} dpr={model.pixelRatio} fallback={null} gl={{alpha:true,antialias:true}}>
+    <ambientLight intensity={model.lighting.ambient}/>
+    <directionalLight {...model.lighting.key}/>
+    <directionalLight {...model.lighting.fill}/>
     <Assembly chapter={chapter} reduced={reduced}/>
   </Canvas>;
 }

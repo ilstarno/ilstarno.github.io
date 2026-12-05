@@ -8,35 +8,80 @@
       "headline": "Make better use of limited resources.",
       "description": "Constraint optimization for scheduling, allocation and operational planning.",
       "href": "/projects/orchestrata/",
-      "action": "Explore Orchestrata"
+      "action": "Explore Orchestrata",
+      "scene": {
+        "yaw": 1.03,
+        "pitch": -0.075,
+        "separation": 0.12,
+        "offset": 0.72,
+        "twist": 0.14,
+        "fan": 0,
+        "selectedTwist": 0.28
+      }
     },
     {
       "name": "Commodo AI",
       "headline": "Intelligence within the machine.",
       "description": "Local model execution, numerical computing and memory-aware inference.",
       "href": "/projects/commodo-ai/",
-      "action": "Explore Commodo AI"
+      "action": "Explore Commodo AI",
+      "scene": {
+        "yaw": 1.71,
+        "pitch": -0.03,
+        "separation": 0.48,
+        "offset": 0.72,
+        "twist": 0,
+        "fan": 0,
+        "selectedTwist": 0.28
+      }
     },
     {
       "name": "pdfShield",
       "headline": "Understand every document layer.",
       "description": "PDF structure, document processing and signature integrity.",
       "href": "/projects/pdfshield/",
-      "action": "Explore pdfShield"
+      "action": "Explore pdfShield",
+      "scene": {
+        "yaw": 2.39,
+        "pitch": 0.015000000000000013,
+        "separation": 0.33,
+        "offset": 0.72,
+        "twist": 0,
+        "fan": 0.08,
+        "selectedTwist": 0.28
+      }
     },
     {
       "name": "ZarkWAF",
       "headline": "Protect the application boundary.",
       "description": "HTTP processing and application security.",
       "href": "/projects/zarkwaf/",
-      "action": "Explore ZarkWAF"
+      "action": "Explore ZarkWAF",
+      "scene": {
+        "yaw": 3.0700000000000003,
+        "pitch": 0.06,
+        "separation": 0.18,
+        "offset": 0.72,
+        "twist": 0,
+        "fan": 0,
+        "selectedTwist": 0.28
+      }
     },
     {
       "name": "pgShield",
       "headline": "Protect the data boundary.",
       "description": "Database security and connection control.",
       "href": "/projects/pgshield/",
-      "action": "Explore pgShield"
+      "action": "Explore pgShield",
+      "scene": {
+        "yaw": 3.7500000000000004,
+        "pitch": 0.10499999999999998,
+        "separation": 0.24,
+        "offset": 0.72,
+        "twist": 0,
+        "fan": 0,
+        "selectedTwist": 0.28
+      }
     }
   ],
   "writing": "Research and notes",
@@ -59,7 +104,7 @@
       1,
       1.5
     ],
-    "lights": {
+    "lighting": {
       "ambient": 1.4,
       "key": {
         "position": [
@@ -90,46 +135,28 @@
         0.13,
         0.08,
         0.22
-      ]
+      ],
+      "layerPitch": 0.33
+    },
+    "surface": {
+      "metalness": 0.35,
+      "roughness": 0.48,
+      "capRoughness": 0.65
     },
     "motion": {
-      "damping": 4,
-      "initialAngle": 0.35,
-      "chapterAngle": 0.68,
-      "oscillationSpeed": 0.35,
-      "oscillationAmplitude": 0.08,
-      "initialTilt": -0.12,
-      "chapterTilt": 0.045,
-      "layerHeight": 0.33,
-      "viewportAnchor": 0.58
+      "response": 4,
+      "idleFrequency": 0.35,
+      "idleAmplitude": 0.08,
+      "viewportFocus": 0.58
     },
-    "states": [
-      {
-        "spacing": 0.12
-      },
-      {
-        "spacing": 0.12,
-        "twist": 0.14,
-        "offset": 0.72
-      },
-      {
-        "spacing": 0.48,
-        "offset": 0.72
-      },
-      {
-        "spacing": 0.33,
-        "offset": 0.72,
-        "fan": 0.08
-      },
-      {
-        "spacing": 0.12,
-        "offset": 0.72
-      },
-      {
-        "spacing": 0.12,
-        "offset": 0.72
-      }
-    ]
+    "opening": {
+      "yaw": 0.35,
+      "pitch": -0.12,
+      "separation": 0.12,
+      "offset": 0,
+      "twist": 0,
+      "fan": 0
+    }
   },
   "navigation": {
     "menu": "Menu"
