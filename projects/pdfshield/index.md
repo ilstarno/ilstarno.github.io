@@ -170,6 +170,17 @@ The engine includes a tested signing path. Cryptographic integrity, certificate 
 - [Document generation and signing inside CRM workflows](/blog/pdfshield-crm-document-workflows/)
 - [Revision-aware validation of PDF signatures](/blog/pdf-incremental-updates/)
 
+- [AcroForms: the document as an interactive data model](/blog/pdfshield-acroforms/)
+- [Bookmarks and the topology of a PDF](/blog/pdfshield-bookmarks/)
+- [Annotations are not page content](/blog/pdfshield-annotations/)
+- [Electronic seals and the identity of a business document](/blog/pdfshield-electronic-seals/)
+- [PDF/A and the economics of long-term readability](/blog/pdfshield-pdfa/)
+- [XRef tables, streams and the cost of finding an object](/blog/pdfshield-xref/)
+- [PDF metadata and the identity of a document](/blog/pdfshield-metadata/)
+- [Embedded OCR and the transition from pages to data](/blog/pdfshield-ocr/)
+- [PDF specification coverage as an engineering architecture](/blog/pdfshield-pdf-specification/)
+- [The economics of a native enterprise PDF engine](/blog/pdfshield-commercial-performance/)
+
 ## Release
 
 The enterprise core is already in production. Public SaaS and SDK distribution, pricing and marketplace listings are separate commercial release milestones.
