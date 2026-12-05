@@ -2,7 +2,7 @@
 import Tools from '../components/Tools.jsx';
 import site from '../../content/site.json';
 
-const { title, description, paper = false } = Astro.props;
+const { title, description, paper = false, experience = false } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site);
 import identities from '../../content/project-imagery.json';
 const slug = Astro.url.pathname.split('/').filter(Boolean).at(-1);
@@ -36,14 +36,11 @@ const image = identity ? new URL(identity.image, Astro.site) : null;
       } catch {}
     </script>
   </head>
-  <body>
+  <body class={experience ? 'experience-page' : undefined}>
     <a class="skip" href="#content">Skip to content</a>
     <header>
       <a class="brand" href="/">{site.brand}</a>
-      <nav aria-label="Main">
-        {site.navigation.map(([label, href]) => <a href={href}>{label}</a>)}
-      </nav>
-      <Tools client:load paper={paper} title={title} />
+      {experience ? <details class="experience-menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}>{label}</a>)}</nav></details> : <><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}>{label}</a>)}</nav><Tools client:load paper={paper} title={title}/></>}
     </header>
     <main id="content"><slot /></main>
     <footer class="site-footer">

@@ -1,74 +1,41 @@
 ---
-import { page, papers } from '../lib/content.js';
+import { papers, page } from '../lib/content.js';
 import Site from '../layouts/Site.astro';
-import home from '../../content/home.json';
-import '../components/home.css';
-
+import Scene from '../components/experience/Scene.jsx';
+import experience from '../../content/experience.json';
+import '../components/experience/experience.css';
 const p = page('index.md');
-const recent = papers().slice(0, 6);
+const recent = papers().slice(0,6);
 ---
-<Site title={p.title} description={p.description}>
-  <div class="home-experience immersive-home">
-    <section class="home-intro">
-      <div class="hero-copy">
-        <p class="home-kicker">{home.kicker}</p>
-        <h1>{home.heading}</h1>
-        <p>{home.intro}</p>
-        <div class="home-links">
-          {home.links.map(link => <a href={link.href}>{link.label} →</a>)}
+<Site title={p.title} description={p.description} experience={true}>
+  <div class="experience">
+    <div class="experience-story">
+      <div class="experience-visual" aria-hidden="true">
+        <div class="experience-object">
+          <svg class="experience-fallback" viewBox="0 0 320 320">
+            {Array.from({length:6},(_,i)=><g transform={'translate(0 '+(-i*27)+')'}><path d="M65 220 160 177 255 220 255 239 160 282 65 239Z" fill="#666762"/><path d="M65 220 160 177 255 220 160 263Z" fill="#b9b8ae" stroke="#343532"/></g>)}
+          </svg>
+          <Scene client:load/>
         </div>
       </div>
-      
-      <a class="scroll-cue" href="#independent-work">{home.scrollLabel} ↓</a>
-    </section>
-    <section class="home-section" id="independent-work" data-reveal>
-      <div class="section-intro">
-        <h2>{home.projectsHeading}</h2>
-        <p>{home.projectIntro}</p>
+      <div class="experience-chapters">
+        <section class="experience-chapter opening" data-chapter="0">
+          <h1>{experience.title}</h1>
+          <p>{experience.intro}</p>
+          <a href="#chapter-1" class="experience-link">{experience.scroll} ↓</a>
+        </section>
+        {experience.chapters.map((chapter,index)=><section class="experience-chapter" id={'chapter-'+(index+1)} data-chapter={index+1}>
+          <p class="experience-name">{chapter.name}</p>
+          <h2>{chapter.headline}</h2>
+          <p>{chapter.description}</p>
+          <a class="experience-link" href={chapter.href}>{chapter.action} ↗</a>
+        </section>)}
       </div>
-      <div class="immersive-projects">
-        {home.projects.map(([name, slug, description], index) => (
-          <a class="immersive-project" href={'/projects/' + slug + '/'}>
-            <span class="project-number">{String(index + 1).padStart(2, '0')}</span>
-            <strong>{name}</strong>
-            <p>{description}</p>
-            <span class="project-arrow" aria-hidden="true">↗</span>
-          </a>
-        ))}
-      </div>
-    </section>
-    <section class="home-section writing-section" data-reveal>
-      <div class="section-intro">
-        <h2>{home.writingHeading}</h2>
-        <p>{home.writingIntro}</p>
-      </div>
-      <div class="paper-index">
-        {recent.map(paper => (
-          <article class="entry">
-            <h3><a href={'/blog/' + paper.slug + '/'}>{paper.title}</a></h3>
-            <p>{paper.description}</p>
-          </article>
-        ))}
-      </div>
-      <a href="/blog/">{home.allPapers} →</a>
-    </section>
-    <section class="home-section practice-section" data-reveal>
-      <h2>{home.practiceHeading}</h2>
-      <p>{home.practice}</p>
-      <a href="/work/">{home.practiceLink} →</a>
+    </div>
+    <section class="experience-writing">
+      <h2>{experience.writing}</h2>
+      {recent.map(paper=><article><h3><a href={'/blog/'+paper.slug+'/'}>{paper.title}</a></h3><p>{paper.description}</p></article>)}
+      <a class="experience-link" href="/blog/">{experience.all} ↗</a>
     </section>
   </div>
 </Site>
-<script>
-  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('revealed');
-          observer.unobserve(entry.target);
-        }
-      }
-    }, { threshold: 0.12 });
-    document.querySelectorAll('[data-reveal]').forEach(element => observer.observe(element));
-  }
-</script>

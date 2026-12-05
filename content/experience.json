@@ -1,0 +1,49 @@
+{
+  "title": "Software, from the inside.",
+  "intro": "Independent engineering and research into optimization, inference, documents and infrastructure.",
+  "scroll": "Explore the work",
+  "chapters": [
+    {
+      "name": "Orchestrata",
+      "headline": "Make better use of limited resources.",
+      "description": "Constraint optimization for scheduling, allocation and operational planning.",
+      "href": "/projects/orchestrata/",
+      "action": "Explore Orchestrata"
+    },
+    {
+      "name": "Commodo AI",
+      "headline": "Intelligence within the machine.",
+      "description": "Local model execution, numerical computing and memory-aware inference.",
+      "href": "/projects/commodo-ai/",
+      "action": "Explore Commodo AI"
+    },
+    {
+      "name": "pdfShield",
+      "headline": "Understand every document layer.",
+      "description": "PDF structure, document processing and signature integrity.",
+      "href": "/projects/pdfshield/",
+      "action": "Explore pdfShield"
+    },
+    {
+      "name": "ZarkWAF",
+      "headline": "Protect the application boundary.",
+      "description": "HTTP processing and application security.",
+      "href": "/projects/zarkwaf/",
+      "action": "Explore ZarkWAF"
+    },
+    {
+      "name": "pgShield",
+      "headline": "Protect the data boundary.",
+      "description": "Database security and connection control.",
+      "href": "/projects/pgshield/",
+      "action": "Explore pgShield"
+    }
+  ],
+  "writing": "Research and notes",
+  "all": "Read all papers",
+  "material": {
+    "body": "#b9b8ae",
+    "edge": "#454642",
+    "accent": "#ad7853"
+  }
+}
