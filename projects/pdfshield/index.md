@@ -5,13 +5,13 @@ description: Document intelligence, agentic contract workflows, document generat
 ---
 # pdfShield
 
-## Documents are part of the business process, not the end of it.
+## Give AI agents native document capabilities.
 
 pdfShield connects documents, structured business data and agreement workflows. It is the document infrastructure behind our upcoming SaaS platform, built to compete directly with DocuSign, PandaDoc and PDF Butler on quality and price.
 
 The SaaS and developer SDKs are in final testing, with public release expected within days.
 
-## From documents to data. From data to documents.
+## PDF to data. Data to PDF.
 
 A PDF is often the boundary between two business systems. Information arrives in an agreement, invoice or report, but the receiving application needs structured data rather than a static file.
 
@@ -30,7 +30,9 @@ Our agentic contract architecture connects document ingestion, structured extrac
 
 ### ChatGPT, Claude and other agents
 
-AI assistants can already interpret many PDF documents. pdfShield is intended to complement that capability with programmatic document operations, structured inputs and outputs, and repeatable generation.
+Reading a document is different from operating on it. AI assistants can interpret PDF content, but complex document operations often require generated code, external libraries or separate services. pdfShield is designed to replace that ad hoc implementation work with dedicated document tools, structured inputs and outputs, and repeatable generation.
+
+An agent should be able to request a document operation directly, without writing Python to implement it. The document engine performs the operation; the agent concentrates on the business task.
 
 The integration direction is to expose typed document tools through APIs and agent-compatible interfaces, including MCP, so assistants can request document operations without implementing PDF processing themselves.
 
