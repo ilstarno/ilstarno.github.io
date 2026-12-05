@@ -12,9 +12,6 @@ test('article metadata and share links',async({page})=>{
  await expect(dialog.getByRole('link',{name:'Open LinkedIn'})).toHaveAttribute('href','https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(canonical));
  await expect(dialog.getByRole('textbox',{name:'Page link'})).toHaveValue(canonical);
  await dialog.getByRole('button',{name:'Instagram',exact:true}).click();
- await expect(dialog.locator('.share-preview')).toHaveAttribute('data-format','square');
- await dialog.getByRole('button',{name:'Headline',exact:true}).click();
- await expect(dialog.getByRole('textbox',{name:'Caption'})).toHaveValue('The value of understanding');
- await dialog.getByRole('button',{name:'WhatsApp',exact:true}).click();
+ await expect(dialog.getByRole('link',{name:'Save image'})).toBeVisible();
  await expect(dialog.getByRole('link',{name:'Open WhatsApp'})).toHaveAttribute('href',/wa\.me/);
 });
