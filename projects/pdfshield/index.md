@@ -1,74 +1,99 @@
 ---
 layout: default
 title: pdfShield
-description: Native PDF engineering, document automation and electronic signature workflows for connected business systems.
+description: Document intelligence, agentic contract workflows, document generation and electronic signatures for business applications and AI agents.
 ---
 # pdfShield
 
-## From business data to signed documents
+## Documents are part of the business process, not the end of it.
 
-pdfShield is a native PDF engine written in Zig and the foundation of a document automation and electronic signature platform built to compete directly with DocuSign, PandaDoc and PDF Butler on quality and price. The SaaS platform and developer SDKs are in final testing, with public release expected within days.
+pdfShield connects documents, structured business data and agreement workflows. It is the document infrastructure behind our upcoming SaaS platform, built to compete directly with DocuSign, PandaDoc and PDF Butler on quality and price.
 
-## Two ways to use pdfShield
+The SaaS and developer SDKs are in final testing, with public release expected within days.
 
-**SaaS:** Document generation, templates, electronic signatures and connected agreement workflows for business teams.
+## From documents to data. From data to documents.
 
-**Developer SDKs:** Native document processing embedded directly into applications, without requiring the SaaS workflow.
+A PDF is often the boundary between two business systems. Information arrives in an agreement, invoice or report, but the receiving application needs structured data rather than a static file.
 
-The competitive goal is high-quality document output, reliable workflows, deep integrations and competitive pricing. Comparative performance, feature parity and pricing advantages will be evaluated against published release capabilities and commercial terms.
+pdfShield provides a native document core for reading PDF structures and generating documents from structured JSON, HTML and Markdown. Our product direction extends this foundation into bidirectional document-to-data workflows, with explicit schemas and validation. The scope and fidelity of semantic extraction depend on the document and the supported extraction path.
 
-## The engine
+- **Understand:** Read document structures and expose information for downstream processing.
+- **Generate:** Transform structured inputs and templates into PDF documents.
+- **Modify:** Apply supported document operations and validate the resulting structure.
+- **Complete:** Connect document preparation with approval, recipient and signature workflows.
 
-- Read PDF documents and resolve their object structures.
-- Generate PDF from structured JSON, HTML and restricted Markdown.
-- Apply typed document edits through incremental updates.
-- Perform structural validation.
-- Integrate through a C ABI, Rust, Go, C#, Java and PHP SDKs, and WebAssembly.
+## Agentic contracts
 
-The engine accepts bytes and returns bytes. External resource retrieval is delegated to the host. A native HTML layout pipeline avoids requiring a browser process for document generation.
+An AI agent should be able to work with an agreement as a business object, not just a block of text.
 
-## The product
+Our agentic contract architecture connects document ingestion, structured extraction, template selection, document generation, validation, human approval, signature requests and lifecycle events. Agents can propose actions and prepare documents; authorized users retain control over consequential approvals and signatures.
 
-The product direction combines reusable document templates, visual document preparation, electronic signature requests, recipient workflows and integration with business records. The aim is to reduce manual document preparation, duplicate data entry and disconnected agreement tracking.
+### ChatGPT, Claude and other agents
+
+AI assistants can already interpret many PDF documents. pdfShield is intended to complement that capability with programmatic document operations, structured inputs and outputs, and repeatable generation.
+
+The integration direction is to expose typed document tools through APIs and agent-compatible interfaces, including MCP, so assistants can request document operations without implementing PDF processing themselves.
+
+An illustrative workflow:
+
+1. Receive an existing agreement and extract supported information into a defined schema.
+2. Reconcile the extracted information with CRM records.
+3. Prepare a new agreement from approved data and a versioned template.
+4. Validate the document and present it for human review.
+5. Initiate an authorized signature workflow and return status to the originating system.
+
+This describes the intended agent integration experience; live ChatGPT and Claude connector availability is not asserted.
+
+## Native business integrations
 
 ### Salesforce
 
-A native package experience is a priority: prepare agreements from accounts, contacts, opportunities and custom objects, populate templates from CRM data, initiate signature workflows and associate completed documents with their originating records.
+A native package experience is a priority. Generate documents from accounts, contacts, opportunities and custom objects, populate templates, prepare agreements and associate completed documents with their originating records.
 
 ### HubSpot
 
-An embedded app experience is intended to bring document preparation and agreement status into contact, company and deal workflows, with reusable mappings and automation.
+An embedded app experience is intended to connect contacts, companies and deals with document generation, recipient workflows and agreement status.
 
-### Connected systems
+### Other business systems
 
-The integration direction extends to ERP, storage, identity, email and workflow systems through explicit interfaces. These are product goals; individual connector availability and marketplace approval have not been established.
+The integration direction includes ERP, identity, storage, email and workflow systems. Explicit data contracts allow applications to exchange information without coupling their business logic to PDF internals.
 
-## Where it can help
+## Two ways to use pdfShield
 
-| Workflow | Intended benefit |
+**SaaS:** Document automation, agreement preparation and electronic signature workflows for business teams.
+
+**Developer SDKs:** Embed document processing and generation directly into applications independently of the SaaS platform.
+
+## Where it helps
+
+| Business process | Intended outcome |
 |---|---|
-| Sales proposals and quotes | Generate documents from existing record data |
-| Contracts and agreements | Connect preparation, recipient routing and signature requests |
-| Customer onboarding | Reduce repeated data entry and track document completion |
-| Operational reporting | Generate structured, repeatable PDF reports |
-| Embedded applications | Use the native engine through language bindings |
+| Sales proposals and quotes | Generate documents from CRM data |
+| Contract operations | Connect preparation, review, approvals and signing |
+| Incoming documents | Transform supported document information into structured data |
+| Customer onboarding | Reduce duplicate entry and track completion |
+| Operational reporting | Produce repeatable documents from application data |
+| AI workflows | Connect document understanding with validated document operations |
+| Software products | Embed document capabilities through SDKs |
 
-## Engineering evidence
+## Engineering foundation
 
-The repository research recorded 243 passing engine tests, five SDK conformance programs and native HTML rendering experiments. On four synthetic documents, optimized warm median render times ranged from 1.81 to 3.33 ms on an Apple M4 Pro. These are internal measurements, not independently reproduced benchmarks or visual fidelity results.
+The native core is written in Zig and exposed through a C ABI, Rust, Go, C#, Java and PHP SDKs, and WebAssembly. The implementation language is secondary to the document capabilities it enables.
 
-The inspected engine has a tested signing path but does not yet establish full signature verification, certificate trust, revocation or timestamp validation. Encrypted PDF processing and formal PDF conformance are not claimed. Product final testing is a separate status from engine feature coverage.
+The repository research recorded 243 passing engine tests and five SDK conformance programs. Four synthetic HTML rendering workloads produced optimized warm median times of 1.81 to 3.33 ms on an Apple M4 Pro. These internal measurements do not establish visual fidelity or comparative performance.
+
+The inspected engine includes a tested signing path. Complete certificate trust, revocation and timestamp verification are separate capabilities; formal conformance and regulatory certification are not claimed.
 
 ## Research collection
 
-- [Strict PDF parsing and the cost of repair](/blog/pdfshield-strict-parsing/) — A document reader must decide whether malformed input is recoverable or whether the entire operation fails.
-- [Byte preservation in incremental PDF updates](/blog/pdfshield-incremental-invariants/) — The relationship between object replacement, cross-reference history and immutable byte prefixes.
-- [Cryptographic integrity is not certificate trust](/blog/pdfshield-signature-trust/) — Separating byte coverage, CMS verification, modification policy and trust.
-- [Memory ownership across six PDF engine hosts](/blog/pdfshield-ffi-ownership/) — A shared native boundary for five language SDKs and WebAssembly.
-- [Rendering HTML to PDF without a browser](/blog/pdfshield-native-html-rendering/) — Native layout, painting and a controlled timing study.
-- [Document generation and signing inside CRM workflows](/blog/pdfshield-crm-document-workflows/) — A product architecture for connecting document lifecycle events to business records.
+- [Strict PDF parsing and the cost of repair](/blog/pdfshield-strict-parsing/)
+- [Byte preservation in incremental PDF updates](/blog/pdfshield-incremental-invariants/)
+- [Cryptographic integrity is not certificate trust](/blog/pdfshield-signature-trust/)
+- [Memory ownership across six PDF engine hosts](/blog/pdfshield-ffi-ownership/)
+- [Rendering HTML to PDF without a browser](/blog/pdfshield-native-html-rendering/)
+- [Document generation and signing inside CRM workflows](/blog/pdfshield-crm-document-workflows/)
 - [Revision-aware validation of PDF signatures](/blog/pdf-incremental-updates/)
 
-## Product status
+## Release
 
-The SaaS platform and developer SDKs are scheduled for public release within days, subject to final testing. Developers will be able to integrate the native engine into their own applications independently of the SaaS platform. Pricing, distribution links and marketplace availability will be announced at release.
+The SaaS and SDKs are in final testing. Public distribution, pricing, integration availability and marketplace listings will be communicated at release.
