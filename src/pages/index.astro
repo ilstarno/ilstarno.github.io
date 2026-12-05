@@ -10,6 +10,9 @@ const recent = papers().slice(0,6);
 <Site title={p.title} description={p.description} experience={true}>
   <div class="experience">
     <div class="experience-story">
+      <section class="experience-chapter opening" data-chapter="0">
+        <h1>{experience.title}</h1><p>{experience.intro}</p><a href="#chapter-1" class="experience-link">{experience.scroll} ↓</a>
+      </section>
       <div class="experience-visual">
         <div class="experience-object">
           
@@ -17,11 +20,6 @@ const recent = papers().slice(0,6);
         </div>
       </div>
       <div class="experience-chapters">
-        <section class="experience-chapter opening" data-chapter="0">
-          <h1>{experience.title}</h1>
-          <p>{experience.intro}</p>
-          <a href="#chapter-1" class="experience-link">{experience.scroll} ↓</a>
-        </section>
         {experience.chapters.map((chapter,index)=><section class="experience-chapter" id={'chapter-'+(index+1)} data-chapter={index+1}>
           <p class="experience-name">{chapter.name}</p>
           <h2>{chapter.headline}</h2>

@@ -1,23 +1,38 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
-import { MathUtils } from 'three';
+import { MathUtils, Shape, Path } from 'three';
 import config from '../../../content/experience.json';
 import { buildScene, layerTarget } from './sceneModel.js';
 
 const model = buildScene(config);
+function polygon(radius,sides,reverse=false){
+  const points=Array.from({length:sides},(_,i)=>{
+    const angle=(reverse?-i:i)*Math.PI*2/sides;
+    return [Math.cos(angle)*radius,Math.sin(angle)*radius];
+  });
+  const path=reverse?new Path():new Shape();
+  path.moveTo(...points[0]);
+  points.slice(1).forEach(point=>path.lineTo(...point));
+  path.closePath();
+  return path;
+}
+const frame=polygon(model.geometry.radius,model.geometry.sides);
+frame.holes.push(polygon(model.geometry.innerRadius,model.geometry.sides,true));
+const extrusion={depth:model.geometry.height,bevelEnabled:true,bevelSize:model.geometry.bevel,bevelThickness:model.geometry.bevel,bevelSegments:model.geometry.segments,steps:1};
+
 
 function Layer({ layer, register, onSelect }) {
   const g = model.geometry;
   const target = layerTarget(model, 0, layer);
   return (
     <group ref={register} position={[target.x,target.y,0]}>
-      <mesh onClick={event=>{event.stopPropagation();if(event.delta<5)onSelect(layer.index);}}>
-        <cylinderGeometry args={[g.radius,g.radius,g.height,g.sides]} />
+      <mesh rotation={[-Math.PI/2,0,0]} position={[0,-g.height/2,0]} onClick={event=>{event.stopPropagation();if(event.delta<5)onSelect(layer.index);}}>
+        <extrudeGeometry args={[frame,extrusion]} />
         <meshStandardMaterial color={target.color} {...{metalness:model.surface.metalness,roughness:model.surface.roughness}} />
       </mesh>
-      <mesh position={[0,g.capOffset,0]}>
-        <cylinderGeometry args={[g.capRadius,g.capRadius,g.capHeight,g.sides]} />
+      <mesh rotation={[-Math.PI/2,0,0]} position={[0,g.capOffset,0]}>
+        <ringGeometry args={[g.innerRadius,g.capRadius,g.sides]} />
         <meshStandardMaterial color={model.material.edge} roughness={model.surface.capRoughness} />
       </mesh>
       {Array.from({length:g.sides},(_,index)=>{
@@ -72,6 +87,6 @@ export default function Monolith({activeChapter=0,onNavigate}){
     <directionalLight {...model.lighting.key}/>
     <directionalLight {...model.lighting.fill}/>
     <Assembly chapter={chapter} reduced={reduced} drag={drag} onSelect={index=>onNavigate?.(index+1)}/>
-    <OrbitControls enablePan={false} enableZoom={false} enableDamping={!reduced} />
+    <OrbitControls enablePan={false} enableZoom={true} minDistance={4} maxDistance={12} enableDamping={!reduced} />
   </Canvas></div>;
 }
