@@ -14,6 +14,10 @@
       "/blog/"
     ],
     [
+      "Personal blog",
+      "/personal/"
+    ],
+    [
       "About",
       "/about/"
     ]
@@ -38,6 +42,10 @@
           [
             "Engineering work",
             "/work/"
+          ],
+          [
+            "Personal blog",
+            "/personal/"
           ]
         ]
       },

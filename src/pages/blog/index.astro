@@ -2,4 +2,4 @@
 import ProjectIdentity from '../../components/ProjectIdentity.astro';
 import {papers} from '../../lib/content.js';import Site from '../../layouts/Site.astro';
 ---
-<Site title="Writing" description="Technical papers and notes"><h1>Writing</h1>{papers().map(p=><article class="entry"><h2><a href={'/blog/'+p.slug+'/'}>{p.title}</a></h2><p>{p.description}</p><ProjectIdentity slug={p.slug} /></article>)}</Site>
+<Site title="Writing" description="Technical papers and notes"><h1>Research and technical writing</h1><p><a href="/personal/">Personal blog ↗</a></p>{papers().filter(p=>p.category!=='personal').map(p=><article class="entry"><h2><a href={'/blog/'+p.slug+'/'}>{p.title}</a></h2><p>{p.description}</p><ProjectIdentity slug={p.slug} /></article>)}</Site>

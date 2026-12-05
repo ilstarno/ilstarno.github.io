@@ -1,1 +1,2 @@
-import {papers} from '../lib/content.js';export function GET(){return new Response(papers().map(p=>'# '+p.title+'\n\nhttps://ilstarno.github.io/blog/'+p.slug+'/\n\n'+p.body).join('\n\n---\n\n'),{headers:{'Content-Type':'text/plain; charset=utf-8'}})}
+import {documents,markdown,plain} from '../lib/export-content.js';
+export function GET(){return new Response(documents().map(markdown).join('\n\n---\n\n'),{headers:plain});}

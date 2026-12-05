@@ -1,0 +1,6 @@
+---
+import {papers} from '../../lib/content.js';
+import Site from '../../layouts/Site.astro';
+const essays=papers().filter(p=>p.category==='personal');
+---
+<Site title="Personal blog" description="Essays on technology, work and life."><h1>Personal blog</h1><p>Notes on technology, work and life outside the screen.</p>{essays.map(p=><article class="entry"><h2><a href={'/blog/'+p.slug+'/'}>{p.title}</a></h2><p>{p.description}</p></article>)}</Site>
