@@ -50,7 +50,7 @@ const image = identity ? new URL(identity.image, Astro.site) : null;
         <section class="footer-contact">
           <h2>{site.footer.heading}</h2>
           <p>{site.footer.description}</p>
-          <a class="contact-link" href={site.footer.contactUrl}>{site.footer.contact} ↗</a>
+          <a class="contact-link" href={site.footer.contactUrl}><SectionIcon label={site.footer.contact}/> ↗</a>
         </section>
         <nav aria-label="Footer">
           {site.footer.groups.map(group => (

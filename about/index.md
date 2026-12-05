@@ -18,7 +18,7 @@ The emphasis is on understanding the operational problem before choosing the tec
 ## Independent products and research
 
 - [Commodo AI](/projects/commodo-ai/) — local AI execution and durable agent workloads, with a focus on consumer hardware and control over computing resources.
-- [pdfShield](/projects/pdfshield/) — document infrastructure, agentic contracts, electronic signatures and business integrations.
+- [pdfShield](/projects/pdfshield/) — a completed document engine for complex PDF generation, interactive forms, signatures, agentic contracts and business integrations.
 - [Orchestrata](/projects/orchestrata/) — constraint optimization for operational planning, scheduling and resource allocation.
 - [ZarkWAF](/projects/zarkwaf/) and [pgShield](/projects/pgshield/) — application and database security.
 

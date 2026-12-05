@@ -35,9 +35,9 @@
     {
       "name": "pdfShield",
       "category": "Document infrastructure",
-      "description": "Turn documents into data and data into documents. Automate agreements, electronic signatures and agentic contract workflows.",
+      "description": "Generate visually refined, complex PDFs with interactive forms and signatures. Turn documents into structured data and automate agreement workflows.",
       "href": "/projects/pdfshield/",
-      "detail": "SaaS and SDKs in final testing",
+      "detail": "Document engine complete · SaaS and SDKs in final release testing",
       "integrations": [
         "Salesforce",
         "HubSpot",

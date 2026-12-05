@@ -9,7 +9,13 @@ description: Document intelligence, agentic contract workflows, document generat
 
 pdfShield connects documents, structured business data and agreement workflows. It is the document infrastructure behind our upcoming SaaS platform, built to compete directly with DocuSign, PandaDoc and PDF Butler on quality and price.
 
-The SaaS and developer SDKs are in final testing, with public release expected within days.
+The document engine is complete. The SaaS and developer SDKs are in final release testing.
+
+## Document quality without compromise
+
+pdfShield generates visually refined, complex business documents: proposals, contracts, reports and multi-page forms, with precise typography, tables, structured layouts, interactive form fields and signature support. The aim is to preserve the quality of professionally designed documents while making generation repeatable from business data.
+
+Internal development comparisons report advantages in generation performance and output file size over DocuSign and PDF Butler for the workloads evaluated. Comparative timings, output sizes, equivalent input documents and test conditions are needed to quantify those results publicly. The engine is built to compete with commercial document platforms on document quality, capability and efficiency.
 
 ## PDF to data. Data to PDF.
 
@@ -82,7 +88,7 @@ The integration direction includes ERP, identity, storage, email and workflow sy
 
 The native core is written in Zig and exposed through a C ABI, Rust, Go, C#, Java and PHP SDKs, and WebAssembly. The implementation language is secondary to the document capabilities it enables.
 
-The repository research recorded 243 passing engine tests and five SDK conformance programs. Four synthetic HTML rendering workloads produced optimized warm median times of 1.81 to 3.33 ms on an Apple M4 Pro. These internal measurements do not establish visual fidelity or comparative performance.
+The repository research recorded 243 passing engine tests and five SDK conformance programs. Four synthetic HTML rendering workloads produced optimized warm median times of 1.81 to 3.33 ms on an Apple M4 Pro. These rendering measurements are separate from the reported commercial-product comparisons.
 
 The inspected engine includes a tested signing path. Complete certificate trust, revocation and timestamp verification are separate capabilities; formal conformance and regulatory certification are not claimed.
 

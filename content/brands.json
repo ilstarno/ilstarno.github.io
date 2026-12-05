@@ -134,5 +134,9 @@
   {
     "name": "Swift",
     "slug": "swift"
+  },
+  {
+    "name": "LinkedIn",
+    "slug": "linkedin"
   }
 ]
