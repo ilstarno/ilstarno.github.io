@@ -1,4 +1,4 @@
-@import './tokens.css';
+
 body.experience-page { margin:0; background:var(--experience-background); color:var(--experience-foreground); }
 .experience-page #content { max-width:none; width:100%; padding:0; margin:0; }
 .experience-page > header { position:sticky; top:0; z-index:20; display:flex; align-items:center; justify-content:space-between; flex-wrap:nowrap; width:100%; max-width:none; box-sizing:border-box; padding:14px clamp(20px,5vw,80px); background:var(--experience-background); color:var(--experience-foreground); border:0; }
@@ -10,13 +10,13 @@ body.experience-page { margin:0; background:var(--experience-background); color:
 .experience-page .experience-menu nav { position:absolute; right:0; top:100%; min-width:180px; display:grid; gap:16px; padding:20px; background:var(--experience-menu); border:1px solid var(--experience-border); }
 .experience { --muted:var(--experience-muted); color:var(--experience-foreground); background:var(--experience-background); }
 .experience-story { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); max-width:1500px; margin:auto; }
-.experience-visual { position:sticky; top:72px; height:calc(100svh - 72px); align-self:start; min-width:0; overflow:hidden; }
+.experience-visual { position:sticky; top:var(--header-height); height:calc(100svh - var(--header-height)); align-self:start; min-width:0; overflow:hidden; }
 .experience-object { position:relative; width:100%; height:100%; isolation:isolate; overflow:hidden; }
 .experience-canvas { position:absolute; inset:0; }
 .experience-canvas > div { width:100% !important; height:100% !important; }
 .experience-fallback { position:absolute; inset:12%; width:76%; height:76%; opacity:.12; }
 .experience-chapters { min-width:0; padding:0 clamp(24px,5vw,80px) 0 0; }
-.experience-chapter { min-height:calc(100svh - 72px); display:flex; flex-direction:column; justify-content:center; gap:20px; padding:32px 0; box-sizing:border-box; scroll-margin-top:72px; }
+.experience-chapter { min-height:calc(100svh - var(--header-height)); display:flex; flex-direction:column; justify-content:center; gap:20px; padding:32px 0; box-sizing:border-box; scroll-margin-top:var(--header-height); }
 .experience-chapter h1,.experience-chapter h2 { color:inherit; font-size:clamp(38px,5.2vw,82px); line-height:1.04; letter-spacing:-.05em; margin:0; overflow-wrap:normal; }
 .experience-chapter p { color:var(--muted); font-size:clamp(16px,1.6vw,22px); line-height:1.6; max-width:42ch; margin:0; }
 .experience-chapter .experience-name { font-size:13px; letter-spacing:.08em; }
@@ -27,10 +27,13 @@ body.experience-page { margin:0; background:var(--experience-background); color:
 .experience-writing p { color:var(--muted); }
 @media(max-width:760px){
  .experience-story { display:block; }
- .experience-visual { top:72px; height:clamp(230px,40svh,380px); z-index:2; background:var(--experience-background); }
+ .experience-visual { top:var(--header-height); height:clamp(230px,40svh,380px); z-index:2; background:var(--experience-background); }
  .experience-chapters { padding:0 22px; }
- .experience-chapter { min-height:calc(100svh - 72px - clamp(230px,40svh,380px)); padding:24px 0 36px; justify-content:flex-start; scroll-margin-top:calc(72px + clamp(230px,40svh,380px)); gap:16px; }
+ .experience-chapter { min-height:calc(100svh - var(--header-height) - clamp(230px,40svh,380px)); padding:24px 0 36px; justify-content:flex-start; scroll-margin-top:calc(var(--header-height) + clamp(230px,40svh,380px)); gap:16px; }
  .experience-chapter h1,.experience-chapter h2 { font-size:clamp(32px,8vw,52px); }
  .experience-chapter p { font-size:16px; }
 }
 @media(prefers-reduced-motion:reduce){ .experience-visual { position:relative; top:auto; } .experience-chapter { min-height:0; padding-block:48px; } }
+
+.experience-canvas{touch-action:pan-y;cursor:grab}.experience-canvas:active{cursor:grabbing}.experience-canvas canvas{touch-action:pan-y!important}.experience-page .experience-visual{background:var(--bg)}.experience-page .experience-object:focus-within{outline:2px solid var(--link);outline-offset:-2px}
+@media(max-width:760px){.experience-page .experience-visual{height:clamp(180px,35svh,320px)}.experience-page .experience-chapter{min-height:calc(100svh - var(--header-height) - clamp(180px,35svh,320px));scroll-margin-top:calc(var(--header-height) + clamp(180px,35svh,320px))}}

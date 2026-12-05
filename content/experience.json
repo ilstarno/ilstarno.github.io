@@ -147,7 +147,10 @@
       "response": 4,
       "idleFrequency": 0.35,
       "idleAmplitude": 0.08,
-      "viewportFocus": 0.58
+      "viewportFocus": 0.58,
+      "pointerSensitivity": 0.009,
+      "pitchLimit": 0.65,
+      "dragResponse": 6
     },
     "opening": {
       "yaw": 0.35,
@@ -160,5 +163,9 @@
   },
   "navigation": {
     "menu": "Menu"
+  },
+  "interaction": {
+    "label": "Explore the model",
+    "hint": "Drag horizontally to turn the model. Select a layer to explore its project."
   }
 }

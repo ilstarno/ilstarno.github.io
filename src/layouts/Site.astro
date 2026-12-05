@@ -28,6 +28,7 @@ const image = identity ? new URL(identity.image, Astro.site) : null;
     <meta name="twitter:card" content={image ? "summary_large_image" : "summary"} />
     <link rel="alternate" type="application/rss+xml" href="/feed.xml" />
     <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/theme.css" />
     <link rel="icon" href="/assets/icon.svg" />
     <script is:inline>
       try {
@@ -40,7 +41,7 @@ const image = identity ? new URL(identity.image, Astro.site) : null;
     <a class="skip" href="#content">Skip to content</a>
     <header>
       <a class="brand" href="/">{site.brand}</a>
-      {experience ? <details class="experience-menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}>{label}</a>)}</nav></details> : <><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}>{label}</a>)}</nav><Tools client:load paper={paper} title={title}/></>}
+      <details class="experience-menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}>{label}</a>)}<Tools client:load paper={paper} title={title}/></nav></details>
     </header>
     <main id="content"><slot /></main>
     <footer class="site-footer">
