@@ -35,9 +35,9 @@
     {
       "name": "pdfShield",
       "category": "Document infrastructure",
-      "description": "Complete PDF engine for high-performance document reading, sophisticated generation, forms, annotations, metadata, signatures and embedded OCR. Connect documents with business applications and AI agents.",
+      "description": "Production-grade PDF infrastructure for document reading, generation, AcroForms, bookmarks, annotations, signatures, electronic seals, archival documents and embedded OCR. Connect documents with business applications and AI agents.",
       "href": "/projects/pdfshield/",
-      "detail": "Document engine complete · SaaS and SDKs in final release testing",
+      "detail": "Complete enterprise PDF core · In production",
       "integrations": [
         "Salesforce",
         "HubSpot",

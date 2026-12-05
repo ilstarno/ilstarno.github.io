@@ -9,7 +9,7 @@ description: Document intelligence, agentic contract workflows, document generat
 
 pdfShield connects documents, structured business data and agreement workflows. It is the document infrastructure behind our upcoming SaaS platform, built to compete directly with DocuSign, PandaDoc and PDF Butler on quality and price.
 
-The document engine is complete. The SaaS and developer SDKs are in final release testing.
+The enterprise PDF engine is complete and operating in production. Commercial distribution of the SaaS and developer SDKs is a separate release milestone.
 
 ## Document quality without compromise
 
@@ -63,7 +63,7 @@ AcroForms, annotations and document navigation are essential to business documen
 
 Digital signatures and electronic seals use cryptographic evidence to protect document integrity and establish the identity associated with a signing operation. Their legal meaning differs: signatures relate to natural persons, while electronic seals can establish the origin and integrity of data associated with legal persons.
 
-The document architecture addresses signature fields, ByteRange coverage, CMS signature containers, incremental signing and visible signature appearances. Certificate chains, OCSP, CRLs, trusted timestamps and PAdES profiles belong to the wider signature trust architecture.
+The production engine supports signature fields, ByteRange coverage, CMS signature containers, incremental signing and visible signature appearances. Certificate chains, OCSP, CRLs, trusted timestamps and PAdES profiles belong to the wider signature trust architecture.
 
 ### PDF standards
 
@@ -77,7 +77,7 @@ The document architecture addresses signature fields, ByteRange coverage, CMS si
 | PDF/E | Engineering documents, ISO 24517 series |
 | PAdES | PDF advanced electronic signatures, ETSI EN 319 142 series |
 
-These standards define the technical scope of document interoperability. Individual profiles impose additional requirements on fonts, color management, metadata, accessibility, attachments, encryption or signature evidence.
+pdfShield implements the document capabilities across these standards families. Individual profiles impose additional requirements on fonts, color management, metadata, accessibility, attachments, encryption or signature evidence.
 
 ## Competitive engineering
 
@@ -104,7 +104,7 @@ Our agentic contract architecture connects document ingestion, structured extrac
 
 ### ChatGPT, Claude and other agents
 
-Reading a document is different from operating on it. AI assistants can interpret PDF content, but complex document operations often require generated code, external libraries or separate services. pdfShield is designed to replace that ad hoc implementation work with dedicated document tools, structured inputs and outputs, and repeatable generation.
+Reading a document is different from operating on it. AI assistants can interpret PDF content, but complex document operations often require generated code, external libraries or separate services. pdfShield replaces that ad hoc implementation work with dedicated document tools, structured inputs and outputs, and repeatable generation.
 
 An agent should be able to request a document operation directly, without writing Python to implement it. The document engine performs the operation; the agent concentrates on the business task.
 
@@ -172,4 +172,4 @@ The engine includes a tested signing path. Cryptographic integrity, certificate 
 
 ## Release
 
-The SaaS and SDKs are in final testing. Public distribution, pricing, integration availability and marketplace listings will be communicated at release.
+The enterprise core is already in production. Public SaaS and SDK distribution, pricing and marketplace listings are separate commercial release milestones.
