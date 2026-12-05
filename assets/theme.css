@@ -33,3 +33,5 @@ body .brand-mention,body .section-icon{display:inline-flex;align-items:center;ga
 .essay-listen{width:44px;justify-content:center;border:0;text-decoration:none;color:var(--link)}.essay-listen:hover{background:var(--panel);border-radius:50%}
 
 .article-breadcrumb{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px}.article-deck{font-size:1.15em;color:var(--muted);line-height:1.5}.related-writing{border-top:1px solid var(--line);margin-top:48px;padding-top:24px}.related-writing h3{font-size:1rem;margin-bottom:4px}.related-writing p{color:var(--muted);margin-top:0}
+
+.article-cover{margin:24px 0;position:relative}.article-cover img{width:100%;height:auto;display:block;border-radius:8px}.article-cover figcaption,.essay-heading{display:flex;align-items:center;gap:9px}.article-cover figcaption{margin-top:8px;color:var(--muted);font-size:13px}.article-topic-icon{display:inline-flex;flex:none;color:var(--link)}.reading figure img{max-width:100%;height:auto}.reading .brand-mention svg{width:1em;height:1em;flex:none}.reading .brand-mention{display:inline-flex;align-items:center;gap:.3em}

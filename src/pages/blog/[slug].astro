@@ -1,4 +1,5 @@
 ---
+import ArticleVisual from '../../components/ArticleVisual.astro';
 import ListenDialog from '../../components/ListenDialog.jsx';
 import '../../components/tools.css';
 import ProjectIdentity from '../../components/ProjectIdentity.astro';
@@ -19,7 +20,7 @@ const related=papers().filter(x=>x.slug!==p.slug&&x.category===p.category).sort(
     <nav class="article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href={p.category==='personal'?'/personal/':'/blog/'}>{p.category==='personal'?'Personal blog':'Research'}</a><span aria-hidden="true"> / </span><span>{topic}</span></nav>
     <h1>{p.title}</h1><p class="article-deck">{p.description}</p>
     <div id="listen" class="article-listen reader-tools"><ListenDialog client:load /></div>
-    <ProjectIdentity slug={p.slug} />
+    <ArticleVisual article={p}/><ProjectIdentity slug={p.slug} />
     <div set:html={p.html}></div>
     <p><a href={'/blog/' + p.slug + '.md'}>Markdown source</a></p>
   </article><aside class="related-writing"><h2>Related reading</h2>{related.map(r=><article><h3><a href={'/blog/'+r.slug+'/'}>{r.title}</a></h3><p>{r.description}</p></article>)}</aside>

@@ -146,5 +146,57 @@
   {
     "name": "Foxit",
     "slug": "foxit"
+  },
+  {
+    "name": "Apache Kafka",
+    "slug": "apachekafka"
+  },
+  {
+    "name": "Kafka",
+    "slug": "apachekafka"
+  },
+  {
+    "name": "Linux",
+    "slug": "linux"
+  },
+  {
+    "name": "Oracle",
+    "slug": "oracle"
+  },
+  {
+    "name": "LLVM",
+    "slug": "llvm"
+  },
+  {
+    "name": "PostgreSQL",
+    "slug": "postgresql"
+  },
+  {
+    "name": "Redis",
+    "slug": "redis"
+  },
+  {
+    "name": "Apache",
+    "slug": "apache"
+  },
+  {
+    "name": "Kubernetes",
+    "slug": "kubernetes"
+  },
+  {
+    "name": "Docker",
+    "slug": "docker"
+  },
+  {
+    "name": "GCC",
+    "slug": "gnu"
+  },
+  {
+    "name": "SQLite",
+    "slug": "sqlite"
+  },
+  {
+    "name": "OpenJDK",
+    "slug": "openjdk"
   }
 ]
