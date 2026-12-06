@@ -32,7 +32,7 @@ Internal working record; not website content. The static Astro build reads `_pos
 | `_posts/2026-12-05-commodo-storage-residency.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-commodo-vector-kernels.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-compiler-ssa.md` | Pending full editorial and evidence review |
-| `_posts/2026-12-05-constantine-and-the-eastern-empire.md` | Pending full editorial and evidence review |
+| `_posts/2026-12-05-constantine-and-the-eastern-empire.md` | Substantial rewrite; primary toleration texts, Eusebius III–IV, Zosimus II.30, museum object record, council canons and scholarly abstracts checked; Eusebius II and complete restricted scholarship, visual rights and new deployment require verification. Original chronology table included. |
 | `_posts/2026-12-05-constraint-solver-results.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-cpu-cache-locality.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-database-write-ahead-log.md` | Pending full editorial and evidence review |
@@ -82,7 +82,7 @@ Internal working record; not website content. The static Astro build reads `_pos
 | `_posts/2026-12-05-the-price-of-cheap-software.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-the-value-of-understanding.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-time-away-from-the-screen.md` | Pending full editorial and evidence review |
-| `_posts/2026-12-06-donation-of-constantine.md` | Substantial new essay; primary text, chronology, scholarly attributions and related links require verification. |
+| `_posts/2026-12-06-donation-of-constantine.md` | Substantial essay; Coleman edition and introduction, Eusebius IV.61–64, council canons, Fried bibliographic summary and Renaissance Quarterly article checked; linked primary texts and extended reception analysis. Remaining bibliography, eighth-century chronology, live related links and visual rights need review. |
 
 ## Pages and redirects (19)
 
@@ -125,6 +125,6 @@ Internal working record; not website content. The static Astro build reads `_pos
 
 ## Publication verification
 
-- Previous three static publication workflow runs succeeded, including the Donation of Constantine revision. Verify this batch after the new workflow completes.
+- Punic Wars batch workflow 47603274943 succeeded (head 9e6a295). The preceding Donation of Constantine and Roman citizenship workflows also succeeded. New Constantine batch requires CI and live-page verification.
 - Historical photographs are not copied until their reuse license and attribution have been checked. The Punic Wars essay links to the archaeological catalogue instead.
 - No new product claims or personal financial details added in this batch.

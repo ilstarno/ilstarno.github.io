@@ -129,9 +129,9 @@ An argument can serve a political interest and still be historically sound. Conv
 
 Valla was not the only critic of the Donation. Nicholas of Cusa had questioned its authenticity before Valla's treatise. The existence of several approaches to the document is important because it shows that criticism could emerge from within the learned and ecclesiastical institutions of the period, rather than only from opposition to them.
 
-The subsequent history of Valla's work, including its circulation in print, belongs to another political environment. A criticism written during an Italian dynastic dispute could acquire new significance in later religious controversies.
+The first printed edition of Valla's treatise appeared in 1517 under the auspices of Ulrich von Hutten (Coleman, introduction). Its subsequent reception belongs to a different political environment. A criticism written during an Italian dynastic dispute could acquire new significance in later religious controversies.
 
-The meaning of a historical argument changes as it moves between audiences, even when its central evidence remains the same.
+The continuing reception of the Donation illustrates this difference. The Renaissance canon lawyer Antonio Agustín accepted that the text had entered the Decretum as a later addition, yet did not make its rejection the centerpiece of his own criticism of ecclesiastical legal sources. The recent study *The Limits of Philology* places his approach within a different intellectual and institutional context from Valla's polemic. The contrast makes clear that exposing a false attribution and deciding how to reform an inherited legal tradition were separate undertakings.
 
 ## What a forgery cannot explain
 
@@ -159,11 +159,11 @@ The enduring question is not whether a false document can become true through ce
 
 ## Sources and further reading
 
-- Eusebius, *Life of Constantine*, Book IV, chapters 61–64.
-- Council of Constantinople (381), Canon 3; Council of Chalcedon (451), Canon 28.
+- Eusebius, [*Life of Constantine*, Book IV, chapters 61–64](https://www.newadvent.org/fathers/25024.htm).
+- Council of Constantinople (381), Canon 3; Council of Chalcedon (451), Canon 28. [Texts](https://pages.uoregon.edu/sshoemak/324/texts/Constantinople.htm).
 - Lorenzo Valla, *The Treatise on the Donation of Constantine*, Latin text and English translation by Christopher B. Coleman, Yale University Press, 1922. [Full text and historical introduction](https://www.gutenberg.org/files/70092/70092-h/70092-h.htm).
 - C. Matzukis, [The Donation of Constantine: History and Forgery](https://doi.org/10.1080/10226486.2007.11879085), *Acta Patristica et Byzantina*, 18 (2007), 120–127.
 - [The Limits of Philology: Antonio Agustín and Textual Criticism of Canon Law in Tridentine Europe](https://doi.org/10.1017/rqx.2023.545), *Renaissance Quarterly*, for the reception of Valla's criticism and the modern debate over the Donation's origins.
-- Johannes Fried, *Donation of Constantine and Constitutum Constantini: The Misinterpretation of a Fiction and Its Original Meaning*, 2007.
+- Johannes Fried, *Donation of Constantine and Constitutum Constantini: The Misinterpretation of a Fiction and Its Original Meaning*, 2007. [Bibliographic record and summary](https://search.worldcat.org/title/donation-of-constantine-and-constitutum-constantini-the-misinterpretation-of-a-fiction-and-its-original-meaning/oclc/149575337).
 
 Related reading: [Constantine and the eastern empire](/blog/constantine-and-the-eastern-empire/) and [Anna Komnene and imperial authority](/blog/anna-komnene-historian/).
