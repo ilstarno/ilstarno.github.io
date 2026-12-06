@@ -7,26 +7,164 @@ topic: History
 archive_order: 53
 ---
 
-The Punic Wars invite a distinction between winning engagements and sustaining political cooperation after defeat. Rome's alliance network was neither universally loyal nor based on equal rights. Its resilience therefore needs explanation through the particular obligations and interests of its communities, rather than an assumed collective Roman identity. The later Social War provides a useful counterpoint: a network capable of sustaining external expansion could still contain unresolved disputes about membership and political power.
+In the closing years of the First Punic War, the Roman treasury could no longer readily finance the construction of another fleet. The Republic had already discovered that possessing an army capable of fighting in Sicily was not equivalent to possessing the means of concluding a war there. As Polybius tells the story in Book I of his *Histories*, prosperous citizens agreed to furnish ships at their own expense, individually or in association, with repayment dependent on the success of the enterprise.
 
-The First Punic War began in 264 BCE over a conflict in Sicily. Rome and Carthage had previously maintained relations through treaties, but their competing interests brought them into a prolonged struggle. By 241 BCE, Rome had acquired its first overseas province in Sicily.
+The episode is more interesting than the familiar celebration of Roman determination. It raises a question about the material organization of political power. Why could a state whose public resources had been exhausted still mobilize private resources for a public undertaking? What gave the arrangement credibility, and how did the burden of the war move between the treasury, households and allied communities?
 
-The Second Punic War, from 218 to 201 BCE, tested Rome's capacity to sustain a major conflict despite severe reverses. Hannibal's victories did not produce the complete dissolution of Rome's Italian alliance network. Roman institutions continued to mobilize resources and appoint commanders.
+The three wars between Rome and Carthage are usually understood through the changing balance of military power in the western Mediterranean. A different history becomes visible when they are approached through the institutions that provided that power. What mattered was not merely the size of the resources possessed by each state, but the terms under which people, supplies and property could be committed to collective purposes, sometimes over an entire generation.
 
-## Why the alliances mattered
+That approach also changes the interpretation of the final war. The ability to recover from military defeat and the freedom to decide how to respond to a political crisis were separate qualities. Carthage recovered remarkably well from earlier defeats, but the peace imposed in 201 BCE progressively separated its economic existence from its independence in foreign affairs. By 149 BCE, that separation had become intolerable.
 
-Rome's strength cannot be explained by the population of the city alone. Its relationships with Italian communities gave it access to manpower and resources on a much larger scale. These relationships were unequal and varied considerably. Some communities enjoyed citizenship, others possessed different legal statuses, and many remained allies with obligations to Rome.
+## Before the wars: a negotiated Mediterranean
 
-Polybius connected Rome's endurance to its political and social institutions. That explanation is influential, but geography, resources and the decisions of individual allies also mattered.
+It is difficult to imagine the earlier relationship between Rome and Carthage without being influenced by the knowledge that Rome eventually destroyed its rival. Their treaties, however, reveal an order in which cooperation, commercial access and restrictions on competing activity could exist together.
 
-## The consequences of victory
+In *Histories* III.22–26, Polybius presents agreements whose provisions distinguish territories, ports and permissible activities. His account of the early treaty is valuable partly because he acknowledges the difficulty of interpreting its archaic Latin. The historian himself encountered the problem of reconstructing an institutional arrangement from a document whose language had become unfamiliar.
 
-The defeat of Carthage in the Second Punic War left Rome with a much stronger position in the western Mediterranean. The Third Punic War, 149–146 BCE, ended with the destruction of Carthage. In the same year, Roman forces destroyed Corinth.
+These agreements show that the sea was not an undifferentiated space between two hostile powers. Access to particular places and the conditions of exchange were subjects of political negotiation. Commercial transactions might require the presence of an official, while the conduct of sailors, the status of settlements and relations with other communities were regulated through reciprocal undertakings.
 
-The expansion of Roman power created new problems of administration, taxation and provincial government. Wealth acquired abroad did not benefit every citizen equally. The Republic's later conflicts cannot be reduced to the Punic Wars alone, but overseas expansion altered the conditions under which its institutions operated.
+In the agreement associated with the conflict against Pyrrhus, the two states could contemplate military cooperation. There was nothing contradictory in their doing so. They occupied different positions in the regional balance of power, and an external challenge could make their interests temporarily compatible.
 
-## Sources and limits
+The difficulty emerged when the political geography that had sustained their cooperation changed. Roman expansion across southern Italy brought the Republic into increasingly consequential contact with Sicily. A place that had once been approached principally through diplomatic restrictions and commercial arrangements could become a question of direct territorial security.
 
-Polybius was close to members of the Roman elite and wrote with a particular interest in explaining Rome's rise. Livy wrote later, under Augustus. Their narratives must be read alongside archaeology and the limited surviving evidence for Carthage itself.
+The opening dispute over Messana in 264 BCE illustrates the role of local actors in this transformation. The Mamertines' appeals for outside support exposed competing claims and opportunities. Neither Rome nor Carthage had to regard a local intervention as the beginning of a prolonged war, yet the commitments produced by intervention altered the political calculations of both.
 
-Sources: Polybius, Histories I, III and VI, available through the [Fordham Ancient History Sourcebook](https://sourcebooks.fordham.edu/ancient/asbook-law.asp); [Polybius, Book VI](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6%2A.html).
+Polybius explicitly disagrees with the earlier historian Philinus over whether Rome's intervention violated a treaty. He nonetheless distinguishes the legality of Rome's action from its moral defensibility. This distinction deserves preservation. A historian need not assume that an action was prudent or justified merely because an applicable legal prohibition cannot be established.
+
+## The resources of a republic
+
+Aristotle's account of the Carthaginian constitution, written before the Punic Wars, offers a useful corrective to the conventional contrast between a commercial Carthage and a military Rome. In *Politics* II.11, he describes a political order with magistrates, deliberative bodies and a role for popular decision-making, while criticizing the importance of wealth in access to high office.
+
+Carthage was not simply a corporation whose directors happened to command armed forces. It possessed political institutions through which decisions about war, diplomacy and collective obligations were made. Its merchant networks and landed interests cannot be understood apart from those institutions.
+
+The same applies in reverse to Rome. Rome's military capacity depended on agricultural production, property arrangements, commercial exchange and public contracting. A legion could not be maintained by military discipline alone. Its existence presupposed an economy capable of provisioning people who were absent from their ordinary productive activities.
+
+The difference between the states therefore concerns the organization of resources rather than the presence of commerce on one side and military commitment on the other.
+
+A useful distinction is between wealth as a stock and resources available for public action as a flow. A household might possess productive land without possessing the liquid resources required to meet an immediate obligation. A state might have considerable prospective tax revenue but be unable to obtain supplies before that revenue arrived. Conversely, a state with modest current revenue might possess institutions that allowed it to bring future resources into use through credit or compulsory obligations.
+
+The ability to cross that temporal gap was a significant part of ancient state capacity. It did not require modern banking institutions or a permanent public debt market. It required arrangements through which someone could bear a present cost in expectation of a later benefit, or under an obligation that the state could enforce.
+
+The Roman fleet financed near the end of the First Punic War belongs to this category. Polybius I.59 describes an undertaking contingent on success, not a modern bond issue with a documented interest rate or a transferable security. Its distinctive character lies in the allocation of risk: some of the expense of the public undertaking was temporarily carried outside the public treasury.
+
+The episode also exposes a limitation in the language of patriotism. The willingness of prosperous citizens to participate may reflect commitment to the Republic, but the institutions of property, public honor and political influence made their relationship to its future different from that of people whose resources were requisitioned without a comparable choice. A political community does not distribute the costs of its survival equally merely because it is successful.
+
+## What the seabed adds to the literary record
+
+A bronze object recovered near the Egadi Islands, off western Sicily, makes the institutional argument unusually tangible. The I.Sicily epigraphic catalogue records Egadi 6 as ISic004367, a Latin construction inscription on a ship's ram. The catalogue interprets its abbreviated official formula as involving quaestors and approval. The object belongs to the archaeological material associated with the conclusion of the First Punic War in 241 BCE.
+
+Jonathan Prag's study of the Egadi inscriptions, published in the *Journal of Roman Archaeology* in 2014, places such texts within a wider body of evidence. Their significance extends beyond the identification of the language used by a fleet. They offer evidence of named officials and formal acts connected to naval production.
+
+A literary narrative can explain why a fleet was financed. An inscription can identify a kind of administrative responsibility that the narrative does not describe in comparable detail.
+
+The two forms of evidence cannot simply be joined to produce an entirely reconstructed procurement system. The presence of an official's name does not disclose the full contractual chain behind an object: it does not establish who paid its manufacturer, who supplied the material or whether that particular object belonged to the fleet funded through the arrangement Polybius describes.
+
+Nevertheless, it changes the questions that can reasonably be asked. Public authority was not confined to the decisions of magistrates and assemblies in Rome. It reached the material objects through which policy was carried out. The surviving inscription makes visible an administrative process at a scale generally absent from accounts of diplomacy and war.
+
+The archaeological survey published by Sebastiano Tusa and Jeffrey Royal in 2012 also illustrates the difference between a historical narrative and a physical record. The former organizes events in time; the latter preserves material traces whose relationships have to be reconstructed. Their convergence strengthens some identifications, but neither can replace the other.
+
+The original [I.Sicily catalogue entry](https://sicily.classics.ox.ac.uk/inscription/ISic004367) allows the construction inscription to be examined as an object in its own right. Its value is precisely that it was not composed to celebrate the subsequent Roman conquest.
+
+## A treaty ends a war without ending its costs
+
+Peace in 241 BCE did not restore the two states to their previous material circumstances. The treaty required Carthaginian evacuation of Sicily and imposed an indemnity; its revised terms increased the burden of the settlement. Rome acquired an overseas sphere of government whose management would itself create new obligations.
+
+For Carthage, the immediate problem was not only the obligation to Rome. It was also the settlement of obligations accumulated during the war. Soldiers returned from Sicily with outstanding claims. The ensuing conflict usually called the Mercenary War, or the Libyan War, became a far wider confrontation involving communities in North Africa.
+
+Polybius connects the revolt to the demands placed upon the Libyan population during the earlier struggle. His discussion in I.71–72 makes the fiscal background integral to the explanation of the conflict. Payment difficulties in one part of the political order became entangled with grievances elsewhere.
+
+The distinction is worth dwelling on. A state can end an external war and discover that the internal distribution of its costs has become a threat to its existence. What appears in a treaty as a single obligation imposed upon a government may be experienced within that government's territory as pressure upon many different communities.
+
+The difficulty was particularly acute because the contested populations were themselves important sources of the resources with which Carthage could respond. Once their relationship to the city changed, the fiscal and political consequences reinforced one another. A reduction in the capacity to collect resources could coincide with an increase in the need to mobilize them.
+
+Rome's subsequent acquisition of Sardinia during this period of Carthaginian weakness is a revealing test of Polybius's historical judgment. In III.28 he regards the Roman justification for the additional demands as inadequate. His criticism matters because it complicates any reading of the *Histories* as a simple account of the moral superiority of the eventual winner.
+
+The sequence also exposes a difference between a settlement that concludes a particular war and a settlement that creates a durable political relationship. The loss of territory and imposition of new obligations while Carthage was recovering from internal conflict altered the conditions under which the next generation of its leaders understood Roman power.
+
+## The second war and the limits of population arithmetic
+
+Polybius II.24 presents a detailed enumeration of forces and military-age men associated with Rome in the context of the Gallic threat of 225 BCE. He uses it retrospectively to convey the magnitude of the political community against which Hannibal later fought.
+
+The enumeration is valuable, but the categories must not be flattened. Men identified as available for military service are not identical to men actually serving. A regional register is not a complete account of the force a government can maintain continuously. Nor can the political reliability of every community be inferred from its appearance in a list.
+
+The economic problem of mobilization is that removing people from ordinary activity can reduce the productive capacity needed to sustain those who have been mobilized. The larger theoretical military resource is not always the larger sustainable force. The relevant questions include the distribution of obligations, the ability to replace losses and the availability of provisions.
+
+Rome's Italian network gave it a substantial base of obligations extending beyond the city. Those obligations had developed through conquest, negotiated settlements and relationships with communities of different legal status. They were not expressions of equal political membership.
+
+Carthage had access to substantial forces through a different network of dependencies and political relationships. It drew upon communities across North Africa and the western Mediterranean. The development of Carthaginian authority in Iberia after the First Punic War added another dimension to that arrangement.
+
+The temptation is to classify Roman soldiers as citizens and Carthaginian soldiers as mercenaries, then infer loyalty from the classification. That is insufficient. Roman armies incorporated allied populations that lacked Roman citizenship. Carthaginian forces included people whose relationship to the state cannot be reduced to a wage contract. The military consequences of a relationship depended on the interests of the community, the continuity of its obligations and the political alternatives available to it.
+
+A defeat could change those alternatives. Italian communities did not respond uniformly to Hannibal's presence. Some retained their connection to Rome; others withdrew or chose different arrangements. The resilience of the network was therefore relative rather than absolute.
+
+Rome's success in maintaining enough of that network was not the demonstration of a unified Italian national identity. It was an achievement of a particular and unequal political order. The distinction becomes essential when that same order is examined during the Social War more than a century later.
+
+## Recovery is an institutional achievement
+
+A polity's capacity to recover is often hidden by the statistics of its victories. A comparison of military strength at a single moment may reveal little about the replacement of resources over a prolonged conflict.
+
+Three separate relationships matter. Existing resources must be converted into available resources. Available resources must be maintained through continuing production or acquisition. Finally, the political arrangements that make both processes possible must survive the pressures they create.
+
+These relationships are not necessarily strongest in the same state. A government with considerable material wealth may have difficulty redirecting it during a crisis. Another with access to numerous recruits may be unable to sustain them without disrupting the agricultural economy. A third may initially maintain both processes but lose the cooperation of essential communities.
+
+The Rome of the Second Punic War is interesting because its institutions continued to function under pressures that made the maintenance of ordinary political life extraordinarily difficult. The Republic retained sufficient authority to renew its commitments and maintain cooperation among enough of its partners. This should not be mistaken for an assertion that those institutions remained unchanged or that their burdens were fairly distributed.
+
+There is also a chronological dimension. The availability of people and supplies in one region might depend upon political developments elsewhere. An account of the war restricted to Italy would miss the consequences of developments in Iberia and North Africa for the capacity of Carthage to maintain its commitments.
+
+The outcome depended in part on which political relationships survived changing circumstances. That explains more than a comparison between the personalities of two outstanding commanders, without requiring their achievements to be diminished.
+
+## The peace of 201 BCE and the problem of constrained sovereignty
+
+The settlement after the Second Punic War imposed a different kind of limitation on Carthage. Polybius XV.18 describes conditions that preserved important elements of the city's internal existence while restricting its freedom to undertake war. The relationship with Masinissa, the Numidian ruler allied with Rome, became particularly significant.
+
+The settlement did not abolish Carthaginian institutions. It did not make every economic activity dependent on Roman administration. It did, however, place a consequential category of external decisions under Roman control.
+
+This makes the period between the second and third wars intellectually important in its own right. A city can retain property, inhabitants, laws and commercial activity while losing the ability to make the decisions necessary to protect its political independence.
+
+The apparent stability of such an arrangement depends on the treatment of disputes by the stronger party. Where the interests of a protected ally and a subordinate state conflict, a requirement to seek permission before responding can become an instrument of structural inequality.
+
+Appian's narrative of the disputes between Carthage and Masinissa, especially *Punic Wars* 67–74, belongs to the much later literary tradition of the Roman imperial period. It cannot be treated as a contemporary record of every diplomatic conversation. It nevertheless preserves a sequence in which the inability of Carthage to resolve its relationship with its neighbor became entangled with Roman grounds for intervention.
+
+The issue was not simply whether a treaty clause had been violated. It was whether the political arrangement offered a credible means of settling the disputes to which that clause applied.
+
+By 149 BCE, Carthage faced demands that threatened the continued existence of the city itself. Its destruction in 146 BCE was not a necessary consequence of the first war a century earlier. It was the outcome of subsequent choices made within a profoundly unequal political relationship.
+
+## Three settlements, three different political consequences
+
+The following chronology distinguishes the consequences of the wars from the battles through which they were decided.
+
+| Period | Principal political consequence | Question left by the settlement |
+| --- | --- | --- |
+| 264–241 BCE | Carthage withdrew from Sicily; Rome acquired an overseas territorial responsibility. | How would the costs of the war and the government of new territories be managed? |
+| 241–238 BCE, approximately | Internal revolt in Carthage; Rome subsequently acquired Sardinia. | Could the prior political relationship be restored after additional Roman demands? |
+| 218–201 BCE | Roman predominance expanded; Carthage's freedom of external military action was sharply restricted. | How could disputes with neighboring powers be resolved under unequal conditions? |
+| 149–146 BCE | Carthage was destroyed and Rome established its province of Africa. | How would the Republic govern a Mediterranean order increasingly subject to its authority? |
+
+This is not a chronology of the inevitable rise of Rome. It shows a succession of arrangements, each of which changed the problems inherited by the next generation.
+
+The Republic's capacity to continue fighting and its capacity to govern the territories acquired through victory were not the same. Provincial administration brought opportunities for enrichment, conflicts about public responsibility and a widening gap between the territory affected by Roman decisions and the community entitled to participate in those decisions.
+
+The Italian allies who had contributed to the wars remained part of an arrangement whose political inequalities had not been resolved by overseas expansion. Their later demands for citizenship should not be presented as the predetermined consequence of the victory over Carthage. They belonged, however, to the longer history of the relationship between military obligations and political membership.
+
+The [Roman citizenship essay](/blog/roman-republic-citizenship/) examines that constitutional problem from the perspective of the Social War.
+
+## Reading the victor's archive
+
+The interpretation of Rome and Carthage remains constrained by an asymmetry in the literary record. The surviving narratives give much greater access to the intellectual world of the Roman Mediterranean than to the internal discussions of Carthaginian institutions.
+
+Polybius is indispensable precisely because his inquiry into Rome's rise is sophisticated. But that inquiry also gives direction to his selection and arrangement of evidence. His numerical comparisons, judgments about constitutions and explanations of political conduct were organized around a historical outcome that he sought to make intelligible.
+
+Archaeology and epigraphy provide a means of asking questions beyond the literary framework. They cannot reconstruct every missing political discussion. They can make an overly simple contrast between two civilizations harder to sustain.
+
+The Egadi inscription returns the argument to a particularly small scale. A named office and an act of approval survive where the full record of the enterprise has disappeared. The object points toward the administrative relationships that made material power possible. The wars become more intelligible when those relationships receive the same attention as the decisions of prominent individuals.
+
+The Republic prevailed through institutions capable of mobilizing and renewing resources across a wide political community. Its success produced a further challenge: the exercise of authority over people and territories whose incorporation had taken forms very different from the citizenship of Rome. The history of its victory and the history of the constitutional difficulties that followed are therefore connected, without being reducible to a single causal explanation.
+
+## Sources and further reading
+
+- Polybius, *Histories*, [Book I](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html), especially 59–63 and 65–88; [Book II](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html), 23–24; [Book III](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html), 22–28; [Book XV](https://www.gutenberg.org/files/44126/44126-h/44126-h.htm), 18–19.
+- Aristotle, [*Politics*, Book II](https://classics.mit.edu/Aristotle/politics.2.two.html), chapter 11, 1272b–1273b.
+- Appian, [*Punic Wars*](https://www.livius.org/sources/content/appian/appian-the-punic-wars), sections 67–93.
+- I.Sicily, [ISic004367, Egadi 6: Latin inscription on a Roman bronze ship's ram](https://sicily.classics.ox.ac.uk/inscription/ISic004367).
+- Jonathan R. W. Prag, [“Bronze rostra from the Egadi Islands off NW Sicily: the Latin inscriptions”](https://doi.org/10.1017/S1047759414001159), *Journal of Roman Archaeology* 27 (2014), 33–59.
+- Sebastiano Tusa and Jeffrey Royal, [“The landscape of the naval battle at the Egadi Islands (241 B.C.)”](https://doi.org/10.1017/S1047759400001124), *Journal of Roman Archaeology* 25 (2012), 7–48.

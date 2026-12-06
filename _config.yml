@@ -14,4 +14,4 @@ social:
   links:
     - https://github.com/ilstarno
     - https://www.linkedin.com/in/indrit-z-3b6b8ba6/
-exclude: [README.md]
+exclude: [README.md, _editorial]

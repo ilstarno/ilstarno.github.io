@@ -144,7 +144,7 @@ That connection is the enduring intellectual interest of Roman citizenship. The 
 ## Sources and further reading
 
 - Polybius, *Histories*, Book VI, especially sections 11–18 and the discussion of military organization. [Text](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6%2A.html).
-- Cicero, *Pro Archia*, sections 7–11.
+- Cicero, *Pro Archia*, sections 7–11; [section 7, Latin text](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0474.phi016.perseus-lat2%3A7/) and [English translation](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0474.phi016.perseus-eng2%3A7/).
 - Appian, *Civil Wars*, Book I, sections 49 and 53.
 - Velleius Paterculus, *Roman History*, 2.20.2.
 - Federico Santangelo (ed. and trans.), *Late Republican Rome, 88–31 BC*, Cambridge University Press, section A10. [Source collection excerpt](https://assets.cambridge.org/97810093/83356/excerpt/9781009383356_excerpt.pdf).

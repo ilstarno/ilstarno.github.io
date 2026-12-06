@@ -105,6 +105,6 @@ Anna's historical achievement is not that she escaped the political world to whi
 ## Bibliography
 
 - Anna Komnene, *The Alexiad*, Preface, Books III and XV. [Elizabeth A. S. Dawes translation, 1928](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad.asp).
-- Anna Komnene, [Book III: The Accession of Alexius and Interfamily Power Struggles](https://sourcebooks.web.fordham.edu/basis/AnnaComnena-Alexiad03.asp).
+- Anna Komnene, [Book III: The Accession of Alexius and Interfamily Power Struggles](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad03.asp).
 - Leonora Neville, *Heroes and Romans in Twelfth-Century Byzantium*, Cambridge University Press, 2012, [Twelfth-century politics and the House of Komnenos](https://doi.org/10.1017/CBO9780511933967.006).
-- Leonora Neville, *Anna Komnene: The Life and Work of a Medieval Historian*, Oxford University Press, 2016.
+- Leonora Neville, *Anna Komnene: The Life and Work of a Medieval Historian*, Oxford University Press, 2016. [Publisher and bibliographic record](https://doi.org/10.1093/acprof:oso/9780190498177.001.0001).
