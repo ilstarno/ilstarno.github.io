@@ -27,6 +27,10 @@ But the arrangement contained a tension. The decisions of Roman magistrates and 
 
 Polybius provides an important perspective on this order. In Book VI of his *Histories*, he examines the distribution of power among magistrates, Senate and people. His analysis explains how the parts of the Roman constitution interacted. His account of military organization in the same book also makes clear the importance of allied forces.
 
+In [*Histories* 6.26.5–9](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6%2A.html#26), Polybius describes allied infantry normally matching Roman infantry in number, with the allied cavalry considerably exceeding the Roman contingent. The ratios describe his account of the ordinary army, not a census of Italy or a fixed rule governing every campaign. Even so, they clarify the relationship between the constitutional and military sections of his work. The allies were not peripheral reinforcements to a self-sufficient citizen army. They were integral to the Republic's capacity to act outside the city.
+
+There is also a methodological problem in using Polybius. His account of Roman institutions seeks to explain the extraordinary success of Roman expansion. The allocation of powers is therefore more visible than the experiences of those subject to them. His detailed interest in the organization of a camp does not extend to a comparable account of how allied communities debated their military obligations. The same historian can provide indispensable evidence about the machinery of Roman power without supplying an adequate explanation of its legitimacy among the allies.
+
 Reading these parts together raises a question that the familiar discussion of the mixed constitution tends to neglect. The military community sustaining Roman power was not identical to the political community whose institutions Polybius describes.
 
 That difference need not have been intolerable from the beginning. An allied community might value its own laws and institutions more than admission to the Roman assemblies. The benefits and burdens of an alliance also varied according to local circumstances. The historical problem is to explain why arrangements that had supported expansion became the subject of increasingly bitter disputes.
@@ -38,6 +42,8 @@ The Gracchan controversies exposed the difficulty of distributing the material b
 The land legislation associated with Tiberius Gracchus in 133 BCE concerned the use and redistribution of public land. It was not simply a dispute between wealthy and poor Roman citizens. Italian interests were also implicated where allied communities or individuals occupied land affected by Roman decisions.
 
 The constitutional difficulty becomes apparent when one asks who could contest those decisions through Roman political institutions. An allied landholder affected by a Roman measure did not necessarily possess the political standing of a Roman citizen affected by the same measure.
+
+A useful test of that interpretation comes from the consul Marcus Fulvius Flaccus in 125 BCE. In [*Civil Wars* 1.21](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html#21), Appian connects a proposal for enfranchisement with opposition to the redistribution of land. For some of those affected, citizenship could be envisaged as a different kind of settlement: a change in the legal relationship with the authority that controlled the contested land, rather than a particular allocation of the land itself. Appian's explanation, written long afterwards, cannot establish that all Italians valued such a settlement equally. It does reveal how closely political and material interests could be intertwined.
 
 The proposals associated with Gaius Gracchus and later Marcus Livius Drusus belong to this broader history of attempts to alter the relationship between Rome and its allies. Their failure cannot be explained by a single division between generous reformers and selfish opponents. Citizenship affected electoral influence, access to legal protections and the distribution of public resources. Different groups could support one reform while opposing another.
 
@@ -53,11 +59,21 @@ There is a genuine historiographical difficulty here. Was the objective admissio
 
 The two objectives are not necessarily mutually exclusive across the course of a conflict. Communities could seek admission under acceptable conditions and pursue independence when those conditions appeared unavailable. Different participants could also favor different outcomes.
 
-Seth Kendall's interpretation of the conflict emphasizes this possibility, treating separation as a means of exerting pressure as well as a possible political end. It is a useful corrective to accounts that require every Italian community to have pursued an identical objective throughout the war.
+Henrik Mouritsen's *Italian Unification* (1998), especially its discussion of Theodor Mommsen's historiography and its postscript, questions the assumption that a common Roman identity had naturally developed before the war and made political unification desirable. Reading the conflict as a failed assertion of Italian independence changes the meaning of its outcome: incorporation may represent the disappearance of independent political alternatives, not simply the fulfillment of a longstanding collective aspiration. The distinction is important because the language of national unification carries assumptions formed much later than the Roman Republic itself.
+
+Seth Kendall's *The Struggle for Roman Citizenship* (2013) offers a different reconstruction. As Andrea Raggi explains in his [2014 review](https://bmcr.brynmawr.edu/2014/2014.09.13/), Kendall gives primary weight to the pursuit of citizenship while recognizing that allied objectives changed. Raggi is more doubtful about Kendall's specific comparison of the allies' actions to the earlier plebeian secession. Such an analogy might illuminate a bargaining strategy, but it cannot substitute for evidence that participants understood their actions in those terms. Neither the eventual legislation nor the existence of an insurgent capital alone resolves the argument.
+
+The objects produced during the conflict are especially valuable because they do not simply repeat the explanations of later literary historians. The British Museum's [catalogued Social War denarii](https://artsandculture.google.com/asset/silver-denarii-of-the-roman-social-war/aQF2m6ERYb-KzQ?hl=en) include an image of a collective oath and another in which a bull overcomes a wolf. The latter carries an Oscan inscription. These images and the use of a local language express an authority distinct from Rome's. But a coin is a public statement issued by an authority, not an individual declaration of political preference by everyone who used it. The objects establish the existence of a rival political vocabulary without revealing how widely each possible war aim was shared.
+
+The survival of Roman-centered accounts and the absence of a comparable allied narrative mean that the political outcome is much easier to reconstruct than the intentions of every participant. The most productive approach is to separate motives for entering the conflict from the institutions constructed during it and the settlement subsequently accepted. Each is evidence of a different historical question.
 
 The distinction matters because a retrospective narrative can make the eventual extension of citizenship appear to have been the inevitable objective of all participants. The establishment of alternative institutions suggests that the political future of Italy was more open than that.
 
 Rome's response combined military resistance with legislative concessions. The *lex Iulia* of 90 BCE and the *lex Plautia Papiria* of 89 BCE were central to the extension of citizenship, although the precise contribution of individual measures to the incorporation of different communities remains a subject of scholarly discussion.
+
+A surviving inscription reveals that the citizenship legislation also operated beyond a simple division between Italian allies and existing Roman citizens. The decree of Gnaeus Pompeius Strabo, preserved on bronze (CIL I² 709), records the enfranchisement of Iberian cavalrymen in 89 BCE. The text explicitly invokes the *lex Iulia* and identifies the Salluitan squadron. The [Latin text and English translation](https://droitromain.univ-grenoble-alpes.fr/Anglica/pompei_johnson.html) are available in the Roman law collection of the Université Grenoble Alpes. In this instance a military commander's decision, grounded in a legislative authorization, connected named individuals serving Rome to a new legal status.
+
+The inscription does not establish that everyone enfranchised through the Social War underwent an identical procedure. Its value lies precisely in showing a distinct mechanism. The extension of Roman citizenship involved more than one institutional path: the status of communities and the admission of individuals could be decided in different ways.
 
 The political effect of the concessions was to change the alternatives available to Italian communities. The choice was no longer simply between remaining within the previous alliance system and continuing resistance. Incorporation into the Roman citizen body became possible on a much wider scale.
 
@@ -73,6 +89,12 @@ The importance of the speech is not that every statement by a defense advocate s
 
 Citizenship required a relationship between a general legal rule and the circumstances of a particular person. A community's records, a declaration before a magistrate and testimony could become decisive when that relationship was disputed.
 
+Cicero's account becomes particularly revealing when the documents disagree or cannot be produced. In section 8 he says that Heraclea's archives had been destroyed during the war. He therefore appeals to the city's representatives and to Lucullus, whose standing and participation in the original grant make him a persuasive witness. In section 9 the praetorian registration record serves a different purpose. Cicero contrasts the care with which Metellus kept his record with the alleged deficiencies of other magistrates' lists and draws attention to the absence of an alteration in Archias's entry. Section 11 addresses his absence from census records, treating the census as evidence of conduct consistent with citizenship rather than the act that created his citizenship.
+
+These distinctions are more interesting than the simple fact that ancient Rome kept records. An archive can be lost without extinguishing a status that already exists. A document can survive without its contents being credible. A separate record can fail to list a person for reasons unrelated to eligibility. The argument thus distinguishes legal entitlement from the evidence by which it is established.
+
+The strength of Cicero's defense also reveals a social asymmetry. Archias could summon a powerful Roman patron and an official delegation. Someone with the same legal claim but without those relationships would have faced a different practical problem. This is an inference about access to evidence, not a claim that the surviving trial supplies a statistical picture of citizenship litigation.
+
 The political enlargement of Rome therefore created an administrative problem of considerable scale. New citizens had to be recognized as individuals, not merely celebrated as members of an enlarged Italy.
 
 It is useful to distinguish three stages of incorporation:
@@ -85,6 +107,16 @@ These stages could proceed at different speeds. A change in the law did not inst
 
 This distinction helps explain why the end of the Social War did not end controversy over the status of the new citizens.
 
+## Protection and the reach of Roman law
+
+Eight years before defending Archias, Cicero had prosecuted the former Sicilian governor Verres. In the published second action of the *Verrines*, [2.5.160–170](https://www.attalus.org/cicero/verres25_3.html), he describes the case of Publius Gavius, whose asserted Roman citizenship had, according to the prosecution, failed to protect him against punishment at the governor's hands. Cicero's outrage depends on the contrast between the status claimed by Gavius and the coercive authority of a Roman magistrate operating outside Italy.
+
+The argument is not simply that citizens enjoyed privileges unavailable to others. Cicero asks how a citizen could safely travel if an official could disregard the claim of citizenship rather than investigate it. As in the later defense of Archias, the issue of identity appears alongside the issue of rights. Cicero points to potential witnesses whom the governor could have consulted. Whether the facts occurred exactly as the prosecutor describes is a separate question from what the appeal reveals about expectations of official conduct. The second action is a published prosecution text, not a surviving judicial finding about each allegation.
+
+Together, the two speeches illuminate different stages of a legal problem. Archias had an opportunity to establish his status in court. In the account of Gavius, the essential question was whether protection could be effective before an irreversible exercise of power. A safeguard that works only after the disputed coercive act may still have value for accountability, but it has failed in its immediate protective purpose.
+
+There is a corresponding limit to treating citizenship as a universal standard of justice. Cicero's appeal derives much of its force from the distinction between citizens and other inhabitants of Roman territory. Extending citizenship enlarged the class protected by a particular legal status; it did not by itself abolish the distinction between those who received that protection and those who did not. Political incorporation and equal treatment of all persons are different historical achievements.
+
 ## The arithmetic of the assemblies
 
 Roman voting was organized through groups. In the tribal assembly, the decisive units were tribes rather than the total number of individual votes cast throughout Italy. The centuriate assembly followed a different organization involving centuries and distinctions of wealth and status.
@@ -93,7 +125,17 @@ The implications of tribal voting can be expressed without attempting to reconst
 
 This is the institutional significance of the controversy over the enrollment of the new citizens.
 
-Appian, in *Civil Wars* 1.49 and 1.53, describes arrangements intended to limit their collective voting influence. Velleius Paterculus, 2.20.2, preserves a different numerical account. The exact reconstruction of the arrangements is contested; Federico Santangelo's collection of late Republican sources draws attention to the textual and interpretive difficulties.
+Appian, in [*Civil Wars* 1.49 and 1.53](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html), describes arrangements intended to limit the collective influence of new citizens. The received translation of 1.49 refers to ten additional tribes; [Velleius Paterculus 2.20.2](https://penelope.uchicago.edu/thayer/e/roman/texts/velleius_paterculus/2a%2A.html#20) refers instead to eight tribes. In his source collection, Federico Santangelo explicitly identifies the textual reconstruction of Appian 1.49 as conjectural and juxtaposes the conflicting evidence. A fragment of the contemporary historian Sisenna mentions two new tribes but is too incomplete to settle the question. It would therefore be misleading to combine the ancient numbers into a single confident reconstruction.
+
+The following example illustrates the consequences of group voting without assuming either ancient account is an exact description of the settlement.
+
+| Hypothetical distribution in 35 existing tribes | Tribes won by a bloc with a majority in each of its occupied tribes | Outcome if all other tribes oppose it |
+| --- | ---: | --- |
+| Concentrated in 8 tribes | 8 | Loses |
+| Concentrated in 17 tribes | 17 | Loses |
+| Distributed across 18 tribes | 18 | Wins |
+
+This is an arithmetic illustration, not an estimate of an actual Roman election. The number of individuals in the bloc is deliberately left unspecified. It is the conversion of individual votes into group votes that matters. The example also assumes that all thirty-five tribal votes are counted and that the bloc acts unanimously; actual voters had different interests and results could be decided before every group had voted.
 
 What matters for the constitutional argument is the distinction between the number of citizens and the distribution of those citizens among the units through which political decisions were made.
 
@@ -110,6 +152,10 @@ A citizen living near the city could participate under circumstances very differ
 These differences should not be confused with formal disenfranchisement. A citizen unable to attend an assembly did not thereby cease to possess citizenship. But the distinction between possession and exercise of a right becomes important when the citizen community extends over a large territory.
 
 Roman institutions did not develop a nationwide representative legislature in which Italian communities elected delegates to exercise their political rights in Rome. The enlargement of the citizen body consequently changed the scale of the community without producing a corresponding transformation of the geographical organization of its central assemblies.
+
+Modern accounts of Republican political life differ over the weight that should be attached to these obstacles. Fergus Millar's 1986 article on politics before the Social War places public persuasion and legislative voting at the center of his reconstruction. Henrik Mouritsen's *Plebs and Politics in the Late Roman Republic* (2001) emphasizes how limited attendance was relative to the citizen population. These accounts need not be reduced to a choice between a democracy and an aristocracy. An assembly can be consequential for the people present and for the magistrates who must obtain its agreement, even while most citizens rarely attend.
+
+The distinction is especially important when considering the new Italian citizens. Formal rights could alter the distribution of power indirectly, for instance by changing which groups politicians wished to cultivate. A citizen who seldom attended an assembly did not thereby have no interest in its decisions. Conversely, the existence of energetic public debate cannot tell us how representative the audience was of Italy. The relevant evidence for a meeting's political importance is not identical to the evidence for broad participation in it.
 
 Municipal institutions provided another sphere of political life. Local government could continue to deal with matters that did not require participation in the assemblies of Rome. The incorporation of Italy was therefore not equivalent to the disappearance of local political communities.
 
@@ -144,9 +190,15 @@ That connection is the enduring intellectual interest of Roman citizenship. The 
 ## Sources and further reading
 
 - Polybius, *Histories*, Book VI, especially sections 11–18 and the discussion of military organization. [Text](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6%2A.html).
-- Cicero, *Pro Archia*, sections 7–11; [section 7, Latin text](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0474.phi016.perseus-lat2%3A7/) and [English translation](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0474.phi016.perseus-eng2%3A7/).
-- Appian, *Civil Wars*, Book I, sections 49 and 53.
-- Velleius Paterculus, *Roman History*, 2.20.2.
+- Cicero, *Pro Archia*, sections 6–11; [section 7, Latin text](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0474.phi016.perseus-lat2%3A7/) and [N. H. Watts's English translation](https://www.attalus.org/cicero/archias.html).
+- Cicero, *In Verrem*, second action, 2.5.160–170. [English text](https://www.attalus.org/cicero/verres25_3.html).
+- Decree of Pompeius Strabo, CIL I² 709 (89 BCE). [Latin text and translation](https://droitromain.univ-grenoble-alpes.fr/Anglica/pompei_johnson.html).
+- British Museum, [Silver denarii of the Roman Social War](https://artsandculture.google.com/asset/silver-denarii-of-the-roman-social-war/aQF2m6ERYb-KzQ?hl=en), collection display.
+- Appian, *Civil Wars*, Book I, sections 21, 23, 34–36, 49, 53 and 55. [Text](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html).
+- Velleius Paterculus, *Roman History*, 2.20.2. [Text](https://penelope.uchicago.edu/thayer/e/roman/texts/velleius_paterculus/2a%2A.html).
 - Federico Santangelo (ed. and trans.), *Late Republican Rome, 88–31 BC*, Cambridge University Press, section A10. [Source collection excerpt](https://assets.cambridge.org/97810093/83356/excerpt/9781009383356_excerpt.pdf).
-- Seth Kendall, *The Struggle for Roman Citizenship: Romans, Allies, and the Wars of 91–77 BCE*, 2013. [Scholarly review](https://mcl.as.uky.edu/sites/default/files/The%20Struggle%20for%20Roman%20Citizenship.pdf).
-- Henrik Mouritsen, *Italian Unification: A Study in Ancient and Modern Historiography*, 1998.
+- Seth Kendall, *The Struggle for Roman Citizenship: Romans, Allies, and the Wars of 91–77 BCE*, 2013. [Review by Andrea Raggi, *Bryn Mawr Classical Review* (2014)](https://bmcr.brynmawr.edu/2014/2014.09.13/).
+- Henrik Mouritsen, *Italian Unification: A Study in Ancient and Modern Historiography*, 1998, particularly pp. 23–37 and 173–175. [Publication and full text record](https://kclpure.kcl.ac.uk/portal/en/publications/italian-unification-a-study-in-ancient-and-modern-historiography/).
+- Fergus Millar, “Politics, Persuasion and the People before the Social War (150–90 B.C.),” *Journal of Roman Studies* 76 (1986), pp. 1–11. [Extract](https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/politics-persuasion-and-the-people-before-the-social-war-15090-bc/D99A711E26A27EC7AA06B2CE140542DE).
+- Henrik Mouritsen, *Plebs and Politics in the Late Roman Republic* (2001), pp. 90–148. [Chapter on elections](https://doi.org/10.1017/CBO9780511482885.005) and [conclusion](https://doi.org/10.1017/CBO9780511482885.006).
+- Jeremy Paterson, “Elections and voting, Roman,” *Oxford Classical Dictionary*. [Reference entry](https://doi.org/10.1093/acrefore/9780199381135.013.7196).
