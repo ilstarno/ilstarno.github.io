@@ -35,7 +35,7 @@ Internal working record; not website content. The static Astro build reads `_pos
 | `_posts/2026-12-05-constantine-and-the-eastern-empire.md` | Substantial rewrite; primary toleration texts, Eusebius III–IV, Zosimus II.30, museum object record, council canons and scholarly abstracts checked; Eusebius II and complete restricted scholarship, visual rights and new deployment require verification. Original chronology table included. |
 | `_posts/2026-12-05-constraint-solver-results.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-cpu-cache-locality.md` | Pending full editorial and evidence review |
-| `_posts/2026-12-05-database-write-ahead-log.md` | Pending full editorial and evidence review |
+| `_posts/2026-12-05-database-write-ahead-log.md` | Substantial rewrite; ARIES pp. 96–97, 111–112, PostgreSQL 17 WAL reliability/configuration, SQLite WAL and file formats checked. Actual SQLite 3.46.1 process-exit, truncated-prefix and reader/checkpoint experiments executed; script and observed results in `_editorial/wal-experiment.py` and `_editorial/wal-experiment.md`. Original tables; no third-party imagery. Full ARIES paper and physical power-loss testing not completed; deployment and remaining verification outstanding. |
 | `_posts/2026-12-05-democracy-and-the-slow-machine.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-eagle-language-localization.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-electric-cars-and-industrial-power.md` | Pending full editorial and evidence review |
@@ -187,3 +187,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 - Justinian image audit: originating Smarthistory page credits Steven Zucker under CC BY-NC-SA 2.0 whereas Commons listed CC BY 2.0 and conflicting embedded metadata. Replaced that image in the cover registry with Carole Raddato's independently Flickr-reviewed CC BY-SA 2.0 photograph (Commons: The mosaic of Emperor Justinian and his retinue.jpg); removed the duplicate body image. New batch build and live check pending.
 
 - Justinian batch workflow 47612875405 completed successfully. SSA batch includes original code and no third-party images; new CI/live validation pending.
+
+- SSA publication workflow 47617663595 completed successfully; public URL inaccessible to external verifier. WAL batch includes executable experiment and captured output; new workflow and live publication pending.
