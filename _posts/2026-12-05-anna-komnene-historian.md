@@ -54,6 +54,46 @@ For Anna, the history of Alexios also offered a means of establishing her own pl
 
 Her relationship to classical literature must be understood in that context. An educated Byzantine author could use ancient literary models without claiming that contemporary political institutions were identical to those of classical Greece. The classical vocabulary was a means of interpreting a Roman imperial society whose historical experience was very different from that of the ancient city-states.
 
+## The historian explains her evidence
+
+The most revealing account of Anna's research appears not in the preface but in Book XIV, within her description of the return of Manuel Kamytzes to Constantinople. The soldier's report of the emperor's campaign becomes an occasion for the author to discuss the circumstances in which she herself obtained information. She recalls earlier family conversations, describes consulting plain written narratives and refers to former soldiers who had withdrawn into monasteries. She also presents the intervening decades as a period in which many of her father's associates had died or become inaccessible.
+
+This passage (Book XIV, section VII) complicates the apparently simple relationship between an eyewitness and a historian. A report heard during childhood, recalled decades later and compared with a written account is not equivalent to a statement recorded immediately after an event. Yet the lapse of time does not make the comparison worthless. A detail remembered from a conversation can draw attention to an ambiguity in a document; a written chronology can expose the conflation of two otherwise similar memories.
+
+What matters is the independence of the accounts. If a veteran and an anonymous memoir both derive their information from the same official report, their agreement establishes much less than two independent observations would. A historian who consults three versions of the same underlying story may encounter a broad consensus without acquiring three separate grounds for believing it.
+
+There is also an important difference between simplicity of expression and accuracy. Anna regards the lack of literary ornament in some of her materials as a reason to trust them. That judgment is understandable in a literary culture where elaborate rhetoric could be used to flatter powerful patrons. A terse report, however, can conceal an unfavorable outcome as effectively as an eloquent speech. The absence of stylistic ornament tells us little about the incentives of the person who originally recorded the event.
+
+Kyle Sinclair's study of the military sources in the *Alexiad* (2014) argues that Anna's description of her own inquiries should be read against the conventions of Greek historiography. Sinclair gives greater weight to documentary material and military memoirs than to interviews conducted late in her life. That interpretation does not require dismissing the author's remembered conversations. It changes the question from whether Anna knew soldiers to which particular channels best explain the information preserved in a given passage.
+
+The distinction has implications for modern biographies of Alexios. A detailed account of a campaign in the *Alexiad* need not be an eyewitness account by Anna, even where the narrative is vivid enough to create that impression. Conversely, a passage in which she explicitly acknowledges reliance on other people is not necessarily less valuable. In some instances, the acknowledgment allows the reader to understand the evidentiary chain more clearly than an unqualified narrative would.
+
+## When a document enters a literary history
+
+Book XIII contains an unusually useful test of this approach. Anna reproduces the terms of the settlement imposed on Bohemond at Devol in 1108. Among its provisions is an arrangement under which his followers would be obliged to respond to a breach of his undertakings. They would first attempt to restore his allegiance; if unsuccessful within forty days, they were to transfer their loyalty and the territories they held to the imperial side.
+
+The significance of the provision lies in its treatment of political dependence. Alexios was not content, at least in the text transmitted by Anna, with a promise from Bohemond alone. The agreement sought to extend obligations to men whose ability to govern territory depended on Bohemond's authority. It attempted to provide a means of enforcing the arrangement even against the person who had entered into it.
+
+There was a fundamental difficulty with this design: the document could specify a change of allegiance, but it could not itself make that change happen. Men who held land in a distant territory had interests of their own. Their acceptance of imperial authority depended on conditions that could not be settled simply by drafting a more elaborate undertaking.
+
+For the historian, this produces two distinct inquiries. One concerns the legal and diplomatic imagination of the imperial administration, which the transmitted clauses illuminate. The other concerns the extent to which those clauses governed subsequent events. Establishing the former does not establish the latter. The survival of an impressive agreement is not evidence that every provision was implemented.
+
+There is a corresponding distinction between the document's original function and its place in Anna's narrative. A diplomatic settlement might have been composed to secure obligations among contemporaries. When incorporated into a history, it also demonstrates the emperor's ability to impose an order on his adversaries. The two functions can coexist without being identical. Even where the wording is faithfully transmitted, the decision to reproduce a document in full rather than summarize it belongs to the historical author.
+
+The treaty and the descriptions of the accession therefore illuminate each other. In both, recognition of imperial authority is represented through relationships extending beyond a single individual. The contrast is that the coronation passage describes political negotiation through a retrospective narrative, while the treaty passage supplies a transmitted normative text. Their evidentiary properties differ even though they support a common inquiry into the organization of power.
+
+## The cost of an authoritative voice
+
+Anna explicitly recognizes in the second section of her preface that a daughter writing about her father might be accused of partiality, while criticism of him could be condemned as a failure of filial obligation. Her account of a historian's duties attempts to make room for judgment under these opposing pressures.
+
+There is a further problem of intellectual authority. In her 2016 study, Leonora Neville interprets Anna's self-presentation in light of Byzantine expectations surrounding gender and literary authorship. On this reading, the combination of erudition and expressions of grief serves a purpose more complex than inconsistency: the author is negotiating the reception of a learned woman writing political history.
+
+The distinction between emotion and evidence becomes particularly concrete in the final pages of Book XV. Anna describes monitoring her father's pulse and breathing, and acknowledges that she misinterpreted one of the signs of his impending death. The narrative's intensely personal character does not eliminate the evidentiary value of these observations; neither does the specificity of the observations establish the accuracy of a modern medical diagnosis.
+
+It would be equally misleading to read the scene as a clinical report with an unfortunate excess of lamentation or to read it solely as literary mourning with incidental medical details. The author presents herself as a person whose education and family obligations made her a participant in the events, not simply a spectator. She also acknowledges the moment when her own judgment failed. That admission is especially interesting in a work so often understood exclusively through the language of imperial praise.
+
+The preface and conclusion frame the history in this respect. At the beginning Anna explains why family loyalty need not prevent historical inquiry. At the end the reader confronts the actual cost of that proximity. Historical judgment does not require eliminating the relationship between the witness and the subject; it requires making the relationship intelligible enough to evaluate its consequences.
+
 ## The Roman name and the modern map
 
 The political community described by Anna was Roman. The term Byzantine is useful to modern historians for distinguishing the medieval eastern empire from earlier phases of Roman history, but it was not the ordinary name by which the imperial community identified itself.
@@ -84,7 +124,7 @@ Historical explanation becomes more persuasive when it preserves the uncertainty
 
 The events surrounding the death of Alexios in 1118 offer a further example of the difficulty of treating historical narratives as interchangeable.
 
-Anna's account in Book XV places considerable emphasis on the emperor's final illness and the conduct of his family. Other Byzantine historians present the succession through different political and moral concerns. Neville's analysis of the accounts of Zonaras and Choniates shows why combining their details into a single narrative can conceal the differences between their testimony.
+Anna's account in Book XV describes the successor leaving for the palace while Alexios lay dying, but does not narrate an attempt by Anna to overthrow him. John Zonaras and Niketas Choniates treat the succession differently. In her 2012 study of Bryennios, Neville compares the testimony of these authors with the funeral oration for Anna by George Tornikes. The sources differ not only in detail but in the kinds of narrative they construct. Their differences are evidence in their own right.
 
 The familiar picture of Anna as an unsuccessful claimant to imperial power has often been used to explain the character of her historical writing. But the explanation becomes circular if the book is then treated as evidence of the ambition invoked to explain it.
 
@@ -104,7 +144,8 @@ Anna's historical achievement is not that she escaped the political world to whi
 
 ## Bibliography
 
-- Anna Komnene, *The Alexiad*, Preface, Books III and XV. [Elizabeth A. S. Dawes translation, 1928](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad.asp).
+- Anna Komnene, *The Alexiad*, [Preface, I–III](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad-intro.asp), [Book XIII: Treaty of Devol](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad13.asp), [Book XIV, VII: historical sources](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad14.asp) and [Book XV: the final illness](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad15.asp). Elizabeth A. S. Dawes translation, 1928.
 - Anna Komnene, [Book III: The Accession of Alexius and Interfamily Power Struggles](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad03.asp).
 - Leonora Neville, *Heroes and Romans in Twelfth-Century Byzantium*, Cambridge University Press, 2012, [Twelfth-century politics and the House of Komnenos](https://doi.org/10.1017/CBO9780511933967.006).
-- Leonora Neville, *Anna Komnene: The Life and Work of a Medieval Historian*, Oxford University Press, 2016. [Publisher and bibliographic record](https://doi.org/10.1093/acprof:oso/9780190498177.001.0001).
+- Leonora Neville, *Anna Komnene: The Life and Work of a Medieval Historian*, Oxford University Press, 2016. [Publisher and bibliographic record](https://academic.oup.com/book/6700).
+- Kyle Sinclair, [Anna Komnene and her Sources for Military Affairs in the Alexiad](https://doi.org/10.1344/EBizantinos2014.2.6), *Estudios Bizantinos* 2 (2014), pp. 143–185.
