@@ -31,7 +31,7 @@ Internal working record; not website content. The static Astro build reads `_pos
 | `_posts/2026-12-05-commodo-speculation.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-commodo-storage-residency.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-commodo-vector-kernels.md` | Pending full editorial and evidence review |
-| `_posts/2026-12-05-compiler-ssa.md` | Pending full editorial and evidence review |
+| `_posts/2026-12-05-compiler-ssa.md` | Substantial rewrite; LLVM LangRef phi/select, UB manual, MemorySSA, Brown technical report record and Alive2 publication abstract checked; original graph and examples; three-function Clang 17 O2 experiment and LLVM 20 verifier check executed; reproducibility record in `_editorial/ssa-experiment.md`. Full Cytron/Alive2 papers, additional illustrative IR checks and publication verification outstanding. |
 | `_posts/2026-12-05-constantine-and-the-eastern-empire.md` | Substantial rewrite; primary toleration texts, Eusebius III–IV, Zosimus II.30, museum object record, council canons and scholarly abstracts checked; Eusebius II and complete restricted scholarship, visual rights and new deployment require verification. Original chronology table included. |
 | `_posts/2026-12-05-constraint-solver-results.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-cpu-cache-locality.md` | Pending full editorial and evidence review |
@@ -185,3 +185,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 
 - Constantine/Donation batch workflow 47608522679 completed successfully. Public URLs could not be opened by the external verification tool; live HTML not confirmed.
 - Justinian image audit: originating Smarthistory page credits Steven Zucker under CC BY-NC-SA 2.0 whereas Commons listed CC BY 2.0 and conflicting embedded metadata. Replaced that image in the cover registry with Carole Raddato's independently Flickr-reviewed CC BY-SA 2.0 photograph (Commons: The mosaic of Emperor Justinian and his retinue.jpg); removed the duplicate body image. New batch build and live check pending.
+
+- Justinian batch workflow 47612875405 completed successfully. SSA batch includes original code and no third-party images; new CI/live validation pending.
