@@ -1,6 +1,6 @@
 # Editorial redevelopment checklist
 
-Internal working record; not website content. The static Astro build reads `_posts` and selected pages/content assets; this record is outside `public` and the published `dist` tree. Do not count a revision as fully complete until source claims, links, visual rights, prose, build and publication have been checked. Preserve URL and front matter. Update each row after substantive work; do not reset completed research. The original collection has 76 articles plus the requested Donation of Constantine essay. Existing redirects are included to preserve access. Public UI copy in components and other source files still needs discovery.
+Internal working record; not website content. The static Astro build reads `_posts` and selected pages/content assets; this record is outside `public` and the published `dist` tree. Do not count a revision as fully complete until source claims, links, visual rights, prose, build and publication have been checked. Preserve URL and front matter. Update each row after substantive work; do not reset completed research. The original collection has 76 articles plus the requested Donation of Constantine essay. Existing redirects are included to preserve access. Astro source candidates inventoried below; each needs review for visitor-facing text, metadata or generated public content.
 
 ## Articles (77)
 
@@ -47,7 +47,7 @@ Internal working record; not website content. The static Astro build reads `_pos
 | `_posts/2026-12-05-europe-electricity-transition.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-fasty-http-boundaries.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-illyria-and-rome.md` | Pending full editorial and evidence review |
-| `_posts/2026-12-05-justinian-law-and-empire.md` | Pending full editorial and evidence review |
+| `_posts/2026-12-05-justinian-law-and-empire.md` | Substantial rewrite; Tanta, Omnem, Institutes I, Novel 8, Procopius Buildings I.1, plague debate and Robbins manuscript catalogue checked; chronology table and license-reviewed mosaic. Mainstone extract only; Wars detailed passages and live publication still require checks. |
 | `_posts/2026-12-05-linux-virtual-memory.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-local-inference-memory.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-migration-numbers-and-definitions.md` | Pending full editorial and evidence review |
@@ -112,8 +112,8 @@ Internal working record; not website content. The static Astro build reads `_pos
 
 | File | Review status |
 | --- | --- |
-| `content/article-images.json` | Pending accuracy, rights and public-copy review |
-| `content/article-media.json` | Pending accuracy, rights and public-copy review |
+| `content/article-images.json` | Partial rights review: replaced Justinian photograph after Commons attribution conflicted with originating publisher license; Carole Raddato replacement has Flickr-reviewed CC BY-SA 2.0. Durrës image and actual rendering remain to check. |
+| `content/article-media.json` | Removed duplicate Justinian mosaic with conflicting licensing metadata; empty registry now; ArticleVisual supplies the single credited cover. Live rendering pending. |
 | `content/brands.json` | Pending accuracy, rights and public-copy review |
 | `content/cube.json` | Pending accuracy, rights and public-copy review |
 | `content/editorial-home.json` | Pending accuracy, rights and public-copy review |
@@ -123,8 +123,65 @@ Internal working record; not website content. The static Astro build reads `_pos
 | `content/sculpture.json` | Pending accuracy, rights and public-copy review |
 | `content/site.json` | Pending accuracy, rights and public-copy review |
 
+## Astro public-copy candidates (47)
+
+These files are candidates, not all independent pages; classify visitor-facing copy, accessibility labels, generated metadata and exports, or record no public copy after inspection.
+
+| File | Review status |
+| --- | --- |
+| `src/components/AgentDialog.jsx` | Pending copy classification and review |
+| `src/components/ArticleMedia.astro` | Pending copy classification and review |
+| `src/components/ArticleVisual.astro` | Pending copy classification and review |
+| `src/components/ConstraintSketch.jsx` | Pending copy classification and review |
+| `src/components/EngineeringAtlas.jsx` | Pending copy classification and review |
+| `src/components/ListenDialog.jsx` | Pending copy classification and review |
+| `src/components/ProjectFlow.jsx` | Pending copy classification and review |
+| `src/components/ProjectIdentity.astro` | Pending copy classification and review |
+| `src/components/ReaderDialog.jsx` | Pending copy classification and review |
+| `src/components/SectionIcon.astro` | Pending copy classification and review |
+| `src/components/Share.jsx` | Pending copy classification and review |
+| `src/components/ThemeSelect.jsx` | Pending copy classification and review |
+| `src/components/Tools.jsx` | Pending copy classification and review |
+| `src/components/VoiceOrb.jsx` | Pending copy classification and review |
+| `src/components/cube/CubeScene.jsx` | Pending copy classification and review |
+| `src/components/cube/EngineeringCube.jsx` | Pending copy classification and review |
+| `src/components/cube/faceTexture.js` | Pending copy classification and review |
+| `src/components/experience/LandscapeExperience.jsx` | Pending copy classification and review |
+| `src/components/experience/Monolith.jsx` | Pending copy classification and review |
+| `src/components/experience/Scene.jsx` | Pending copy classification and review |
+| `src/components/experience/Terrain.jsx` | Pending copy classification and review |
+| `src/components/experience/sceneModel.js` | Pending copy classification and review |
+| `src/components/experience/useChapter.js` | Pending copy classification and review |
+| `src/components/sculpture/EngineeringSculpture.jsx` | Pending copy classification and review |
+| `src/components/sculpture/MechanismScene.jsx` | Pending copy classification and review |
+| `src/hooks/useLocalNarration.js` | Pending copy classification and review |
+| `src/hooks/useNarration.js` | Pending copy classification and review |
+| `src/layouts/Site.astro` | Pending copy classification and review |
+| `src/lib/brands.js` | Pending copy classification and review |
+| `src/lib/content.js` | Pending copy classification and review |
+| `src/lib/export-content.js` | Pending copy classification and review |
+| `src/lib/narration-text.js` | Pending copy classification and review |
+| `src/lib/seo.js` | Pending copy classification and review |
+| `src/lib/social.js` | Pending copy classification and review |
+| `src/pages/404.astro` | Pending copy classification and review |
+| `src/pages/[...export].md.js` | Pending copy classification and review |
+| `src/pages/[...path].astro` | Pending copy classification and review |
+| `src/pages/agent-catalog.json.js` | Pending copy classification and review |
+| `src/pages/agent-profile.json.js` | Pending copy classification and review |
+| `src/pages/blog/[slug].astro` | Pending copy classification and review |
+| `src/pages/blog/[slug].md.js` | Pending copy classification and review |
+| `src/pages/blog/index.astro` | Pending copy classification and review |
+| `src/pages/feed.xml.js` | Pending copy classification and review |
+| `src/pages/index.astro` | Pending copy classification and review |
+| `src/pages/llms-full.txt.js` | Pending copy classification and review |
+| `src/pages/llms.txt.js` | Pending copy classification and review |
+| `src/pages/personal/index.astro` | Pending copy classification and review |
+
 ## Publication verification
 
 - Punic Wars batch workflow 47603274943 succeeded (head 9e6a295). The preceding Donation of Constantine and Roman citizenship workflows also succeeded. New Constantine batch requires CI and live-page verification.
 - Historical photographs are not copied until their reuse license and attribution have been checked. The Punic Wars essay links to the archaeological catalogue instead.
 - No new product claims or personal financial details added in this batch.
+
+- Constantine/Donation batch workflow 47608522679 completed successfully. Public URLs could not be opened by the external verification tool; live HTML not confirmed.
+- Justinian image audit: originating Smarthistory page credits Steven Zucker under CC BY-NC-SA 2.0 whereas Commons listed CC BY 2.0 and conflicting embedded metadata. Replaced that image in the cover registry with Carole Raddato's independently Flickr-reviewed CC BY-SA 2.0 photograph (Commons: The mosaic of Emperor Justinian and his retinue.jpg); removed the duplicate body image. New batch build and live check pending.
