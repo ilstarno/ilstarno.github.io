@@ -71,7 +71,7 @@ Internal working record; not website content. The static Astro build reads `_pos
 | `_posts/2026-12-05-pdfshield-signature-trust.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-pdfshield-strict-parsing.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-pdfshield-xref.md` | Pending full editorial and evidence review |
-| `_posts/2026-12-05-retrying-distributed-work.md` | Pending full editorial and evidence review |
+| `_posts/2026-12-05-retrying-distributed-work.md` | Substantial rewrite; RFC 9110 §9.2.2, Saltzer et al. duplicate suppression (page image checked), Chubby sequencers, Featonby idempotent API contract and SQLite transaction docs checked; Sagas abstract consulted, full text unavailable. Four actual SQLite 3.46.1 child-process exit scenarios, stale generation and payload conflict assertions passed. Existing schematic SVGs inspected and retained; provenance and live rendering pending. Experiment in `_editorial/recovery-experiment.py` and `_editorial/recovery-experiment.md`. No real network or printer tested; CI/live verification outstanding. |
 | `_posts/2026-12-05-roman-republic-citizenship.md` | Substantial rewrite; Cicero section 7 Latin and English checked and linked; remaining ancient testimony and modern scholarship need full review. |
 | `_posts/2026-12-05-rome-and-the-punic-wars.md` | Substantial rewrite published to main; primary text sections checked, archaeological catalogue and journal metadata checked; full journal texts and image reuse permissions outstanding. Original chronology table included. |
 | `_posts/2026-12-05-routesolver-local-search.md` | Pending full editorial and evidence review |
@@ -189,3 +189,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 - Justinian batch workflow 47612875405 completed successfully. SSA batch includes original code and no third-party images; new CI/live validation pending.
 
 - SSA publication workflow 47617663595 completed successfully; public URL inaccessible to external verifier. WAL batch includes executable experiment and captured output; new workflow and live publication pending.
+
+- WAL publication workflow 47622905765 completed successfully. Distributed recovery batch retains two existing repository diagrams and adds a reproducible experiment. New workflow and live publication require verification.

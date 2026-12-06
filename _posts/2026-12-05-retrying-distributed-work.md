@@ -5,127 +5,224 @@ description: "A durable execution protocol for retries, external effects and wor
 archive_order: 8
 ---
 
-## Abstract
+A document-processing worker sends a print instruction to a gateway. The gateway accepts it, but the worker stops before recording the response. The queue eventually delivers the instruction again. A replacement worker now faces a question that neither the queue nor its local database can answer independently: has the document already been printed, or is the instruction still waiting to be executed?
 
-At-least-once delivery does not imply exactly-once business effects. This note describes a recovery protocol based on durable operation identity, explicit uncertainty and conditional state transitions. It does not assume that arbitrary external services support idempotency.
+The apparent simplicity of the example conceals a significant architectural distinction. The recovery of the worker's computation and the recovery of the external operation are two separate problems. Reconstructing the former does not necessarily establish the outcome of the latter.
 
-## 1. Failure model
+A particularly useful way of designing durable execution is to begin with this gap in knowledge. A job is not complete merely because a worker reached the end of a function. It is complete when the system has durable evidence that the business condition represented by the job has been satisfied. Recovering that evidence is often more consequential than recovering the code's position in its execution sequence.
 
-A worker receives a job, calls an external service and crashes before recording the response. On redelivery, the system cannot determine from the queue alone whether the external effect occurred.
+## The two histories that recovery cannot distinguish
 
-Assume processes can stop between any two instructions, messages can be duplicated or delayed, and network requests can succeed remotely while their responses are lost. Durable storage is assumed to provide the documented transaction and durability guarantees.
+Let an operation be represented by a durable local record, P42, which contains an instruction to submit a particular document. Assume that the record is committed before any external invocation and that the worker is allowed to stop at any point.
 
-## 2. State model
+Consider two histories:
 
-```text
-pending -> running -> completed
-              |
-              +----> uncertain -> reconciled -> completed
-              |                  |
-              |                  +-----------> failed
-              +----> retryable -> pending
-```
-
-A job record includes job_id, operation_id, payload fingerprint, attempt, lease expiry, fencing token, state and durable result. The operation identifier is stable across retries. An attempt identifier is not.
-
-The uncertain state represents an external effect whose outcome is not known. Treating it as an ordinary failure can cause duplicate effects.
-
-<figure class="technical-figure">
-  <img src="/assets/diagrams/retrying-distributed-work.svg" alt="Durable execution and recovery" width="720" height="205" loading="lazy">
-  <figcaption>Figure 1. A lost response leads to reconciliation, not an unconditional retry.</figcaption>
-</figure>
-
-## 3. Execution protocol
-
-Claim a job using a conditional update that increments its fencing token. Persist the operation identity before invoking an external service. Where the service supports idempotency, send the same operation key and equivalent payload on every retry.
-
-```text
-claim job with conditional update
-persist operation intent
-invoke external service using stable operation key
-if definitive success:
-    conditionally persist result and completed state
-else if definitive non-execution:
-    record retryable or failed state
-else:
-    record uncertain state
-acknowledge delivery after durable state transition
-```
-
-A crash before recording uncertainty still leaves a durable intent that recovery must inspect. A replacement worker should query the external service or repeat the request only under a documented idempotency contract.
-
-## 4. Failure matrix
-
-| Failure point | Recovery |
-|---|---|
-| Before durable intent | Claim again; no external call should have occurred |
-| After intent, before call | Reconcile or invoke under stable key |
-| After remote success, before response | Outcome uncertain; query or idempotent retry |
-| After durable completion, before queue acknowledgement | Redelivery reads completed state |
-| After lease expiry, old worker resumes | Reject stale local writes using fencing token |
-
-Fencing protects only resources that enforce it. An external service that ignores the token can still accept a stale worker's request. Stable operation identity or external coordination is necessary there.
-
-## 5. Transactional outbox
-
-When a local business update must emit an event, write both the update and an outbox row in the same transaction. A publisher sends the row and marks it delivered. A crash between send and mark can produce duplicate delivery.
-
-Consumers can use an inbox table keyed by event identity, committing the deduplication record and local business update together. This does not make arbitrary external side effects transactional.
-
-## 6. Example
-
-A print job is submitted with operation identifier P42. The printer gateway accepts it, but the worker loses the response. Sending a new job identifier may print the document twice. Reusing P42 is safe only if the gateway guarantees deduplication for that key and retains the record long enough.
-
-If the gateway has neither deduplication nor a status query, the system cannot guarantee both automatic completion and absence of duplicates after an ambiguous failure. Escalation or a domain-specific reconciliation procedure is required.
-
-## 7. Operational considerations
-
-Use bounded exponential backoff with jitter for transient failures. Respect service rate limits. Keep retry budgets separate from reconciliation deadlines. Persist the last error and expose uncertain operations to operators.
-
-Idempotency records need retention policies that cover the maximum redelivery and recovery window. Reject reuse of an operation key with a different payload. Avoid logging sensitive request bodies merely to diagnose duplicates.
-
-## 8. Verification
-
-Inject process termination before and after every durable write, remote invocation and acknowledgement. Simulate lost responses, duplicated messages, expired leases and stale workers. Verify that the intended local state is preserved and that external effects obey the service's documented contract.
-
-Measure recovery latency and duplicate attempts separately from duplicate business effects. A test that merely observes eventual job completion is insufficient.
-
-## 9. Scope and references
-
-This protocol applies to transactional printing, payments, communications and long-running computation. It cannot manufacture exactly-once semantics across an external system that offers no suitable coordination mechanism.
-
-- [RFC 9110, section 9.2.2 — Idempotent Methods](https://www.rfc-editor.org/rfc/rfc9110#section-9.2.2).
-- [RFC 9562 — UUIDs](https://www.rfc-editor.org/rfc/rfc9562), for one possible operation identifier format.
-
-## Related work and limits of the protocol
-
-Lamport's 1978 paper establishes a causal partial order over distributed events. A logical clock can extend that order, but cannot establish whether an unobserved external side effect occurred. This is why the protocol requires evidence from the external system rather than inferring success from a timestamp or lease expiry.
-
-RFC 9110 (2022), section 9.2.2, distinguishes idempotent HTTP methods by their intended effects. It does not guarantee identical responses or prohibit incidental effects such as logging. The operation-key contract proposed here is an application-level requirement, not a property automatically supplied by HTTP.
-
-References: [Lamport, Time, Clocks, and the Ordering of Events in a Distributed System (1978)](https://lamport.azurewebsites.net/pubs/time-clocks.pdf); [Fielding et al., RFC 9110 (2022), section 9.2.2](https://www.rfc-editor.org/rfc/rfc9110#section-9.2.2).
-
-
-## Sequence trace: lost response
-
-<figure class="technical-figure"><img src="/assets/diagrams/distributed-recovery-sequence.svg" alt="Lost response and reconciliation sequence" width="720" height="365" loading="lazy"><figcaption>Figure 2. The replacement worker reads the durable intent and queries the remote operation before recording completion.</figcaption></figure>
-
-| Step | Durable state | External state |
+| Event | History A | History B |
 |---|---|---|
-| 1 | Intent P42 | Not observed |
-| 2 | Intent P42 | Accepted |
-| 3 | Intent P42; worker stopped | Accepted, response lost |
-| 4 | Replacement worker claims | Query returns accepted |
-| 5 | Completed | Accepted |
+| Local intent committed | P42 | P42 |
+| Remote operation | Never invoked | Committed |
+| Worker stops | Before invocation | Before recording result |
+| Local durable state at recovery | Intent P42 | Intent P42 |
 
-The trace assumes a remote status query with a definitive result. Without that contract, step 4 may remain uncertain. This is an illustrative execution trace.
+The recovering process sees exactly the same local state. It cannot determine which history occurred using that state alone.
 
-## The indistinguishability problem
+If the recovery procedure always issues a new independent external instruction, it risks duplicating the effect in history B. If it never issues another instruction, it risks abandoning the operation in history A. Randomizing the choice does not establish a guarantee: it merely distributes the probability of an incorrect outcome between the two histories.
 
-Consider two executions with identical local durable state. In the first, a request never reaches the remote service. In the second, the service commits the operation and its response is lost. A recovery worker sees the same intent record in both executions. Without additional evidence it cannot distinguish them. Retrying may duplicate the second operation; declining to retry may leave the first unfinished.
+This is a small indistinguishability argument, not a general impossibility theorem for distributed computing. Its conclusion depends on the specified observations and the absence of a suitable remote coordination mechanism. Add a trustworthy remote record, an atomic deduplication contract or a shared transaction, and the information available to the recovering process changes.
 
-This is not solved by a longer timeout or a stronger local transaction. The remote system must participate through a status query, a durable idempotency contract or another coordination mechanism. If none exists, the application must choose an explicit business policy for uncertainty.
+The argument also clarifies why a local database transaction cannot solve the entire problem. It can make the intent record durable and prevent two local records from representing the same instruction. It cannot, without cooperation from the other system, establish what happened on the remote side of the boundary.
 
-## Retention and identity
+Saltzer, Reed and Clark's 1984 paper on end-to-end design offers a useful intellectual precedent. In its discussion of duplicate suppression, the authors distinguish retransmissions created within a communication subsystem from duplicate instructions generated by the application itself. The lower layer cannot independently recognize the latter as equivalent business operations. The distinction remains relevant when the communication subsystem is a sophisticated message broker rather than an unreliable network.
 
-Suppose a remote service retains idempotency keys for 24 hours, but an abandoned job may be recovered after 72 hours. Reusing the key is no longer sufficient evidence that the operation will be deduplicated. The recovery deadline must be compatible with the remote retention window. Beyond that window, reconciliation is required before resubmission. This illustrates why the operation contract includes time as well as identity.
+## Four identities, not one
+
+An operation normally accumulates several identifiers throughout its life. Treating all of them as interchangeable creates a surprising number of recovery defects.
+
+The business operation identifies an intended effect: submit this document under this authorization. A job identifies a durable unit of orchestration. An attempt identifies one execution of that job. A delivery identifies one encounter with a transport mechanism.
+
+These need not have a one-to-one relationship. A job may contain several operations, each of which may have several attempts. An attempt may consume a redelivered message or be initiated by a database recovery scanner without a message at all.
+
+Consider a document workflow that prepares a PDF, dispatches it to a printer and emits a notification. Reusing the job identifier unqualified for all three actions can make the identity of an action ambiguous. Conversely, generating a new operation identifier each time the printer invocation is retried destroys the information required to recognize an earlier dispatch.
+
+An operation key should therefore be derived from, or assigned to, a clearly defined business command and preserved across recovery. It must be scoped to the relevant caller or authorization boundary. It must also be bound to the meaning of the request.
+
+Payload comparison is part of that contract. A retry of P42 containing a different document is not a retry merely because it contains the same identifier. It is a conflict. A service can store a canonical representation or a suitably computed digest of the command, but the representation must include the fields that determine its business meaning. Including an attempt timestamp in that comparison can cause genuine retries to be rejected; omitting the intended destination can make materially different commands appear identical.
+
+A content hash alone is not a sufficient business identifier. A person may intentionally order two identical prints. Those are two distinct operations with the same document content. The system must distinguish the identity of the user's intention from equality of its parameters.
+
+## What the external service must promise
+
+The word idempotent is often used too casually. In mathematical terms, applying an idempotent transformation again does not further change the result of applying it once. An application API commonly offers a related but narrower promise: repeating a specified command under a stable key will not produce another intended effect within a documented scope.
+
+RFC 9110, section 9.2.2, distinguishes HTTP methods that permit this kind of reasoning about intended server effects. Method semantics alone do not establish a business-specific deduplication contract for an arbitrary POST request. Nor do they imply that response bodies or incidental server activities must be identical across calls.
+
+A service that supports keyed idempotency must define where the key is recorded and when the effect is considered committed. Imagine a service with two independent writes:
+
+1. Insert the operation identifier into a table of processed requests.
+2. Create the requested business object.
+
+If the first write commits and the service stops before the second, the retry may be suppressed even though nothing was created. If the business object commits first and the service stops before recording the identifier, a retry may create a second object.
+
+The identifier and the corresponding transactional business mutation must either commit together or be connected through another recoverable protocol. Merely adding a unique index to an auxiliary table is insufficient.
+
+Malcolm Featonby's engineering account of idempotent APIs in the Amazon Builders' Library describes the practical importance of such atomicity, caller-provided identifiers, equivalent responses and retention. Those requirements belong to the service that performs the effect, not to the client library that repeats a request.
+
+The promise should be stated in terms of the actual boundary. A printer gateway might be able to guarantee that an instruction is enqueued once, while being unable to guarantee that the physical printer produces exactly one complete document. A power failure after the last page leaves the printer but before the completion counter is persisted is a different failure boundary. The correct design does not extend the gateway's guarantee to the physical output without further evidence.
+
+## Reconciliation is an operation with its own semantics
+
+A status query is a useful alternative to retransmission, but its result has to be interpreted carefully. A response indicating that an operation is not currently visible may mean several things.
+
+The request may never have arrived. It may be executing. A replica serving the query may be behind the authority that receives writes. A historical record may have been deleted. A request sent by an earlier worker may still arrive after the query finishes.
+
+Consequently, a negative status query does not automatically authorize a new independent operation. It is decisive only if the remote contract rules out those alternatives, or if the subsequent invocation is itself protected against concurrent and delayed execution.
+
+A useful status protocol distinguishes at least these situations:
+
+| Remote evidence | Appropriate local interpretation |
+|---|---|
+| Authoritative receipt of committed effect | Record success at the promised boundary |
+| Authoritative rejection before execution | Retry or fail according to policy |
+| Accepted, still processing | Wait or query again |
+| No record, but original request may still arrive | Outcome unresolved |
+| Identifier expired or status unavailable | Escalate or use independent domain evidence |
+| Same identifier, different command | Conflict requiring investigation |
+
+The table describes a proposed contract rather than an assertion about a particular vendor. Each integration needs to map the remote service's actual vocabulary and consistency guarantees into these categories.
+
+<figure class="technical-figure"><img src="/assets/diagrams/distributed-recovery-sequence.svg" alt="Two workers, a durable store and a remote service: a lost response is followed by a query and a conditional completion" width="720" height="365" loading="lazy"><figcaption>Figure 1. Recovery using an authoritative remote receipt. If the query is inconclusive, the replacement worker must not follow the final completion arrow.</figcaption></figure>
+
+The practical implication is that uncertainty should be part of the persisted state model. A job may be uncertain even when no worker explicitly recorded that state: an unfinished intent belonging to a failed attempt is itself a reason to investigate. An in-memory exception category is not a substitute for this durable interpretation.
+
+## Leases allocate responsibility; fencing protects state
+
+A durable job executor needs a way of assigning responsibility for pending work without permanently blocking a job when its owner disappears. A lease is one such mechanism. It gives a worker temporary authority to proceed and lets another worker acquire the job after that authority expires.
+
+Lease expiration is not a mechanism for stopping a process. A worker can be paused, lose connectivity or spend longer than expected in an external call. When it resumes, a replacement may already be executing the same job.
+
+One solution for the local state machine is to increment an ownership generation whenever the job is claimed. Every subsequent state transition must check the generation. For a worker with generation 17, the completion statement might be expressed as:
+
+```sql
+UPDATE jobs
+SET state = 'completed', receipt = :receipt
+WHERE job_id = :job_id
+  AND generation = 17
+  AND state = 'executing';
+```
+
+A zero-row result is not a success. It means the worker did not perform the expected transition; it must reread the authoritative state or relinquish its responsibility. The check and the mutation must happen atomically at the resource being protected.
+
+This example omits the actual lease-acquisition transaction and its clock policy. In an implementation, the eligibility check, new generation and new lease expiration belong to a single conditional acquisition. Generations should never be reset in a way that allows an old worker to match a new claim.
+
+Mike Burrows's 2006 account of Google's Chubby lock service makes the enforcement boundary particularly clear in its discussion of lock sequencers. Recipients of protected requests can check the lock generation. A lock service cannot make an unrelated storage server reject old requests simply by declaring that the old owner has expired.
+
+For the print example, checking the generation when updating the job database protects the job's local completion record. It does not stop an already transmitted printer instruction. To protect the remote side, the gateway must participate through fencing, stable operation identity or another appropriate mechanism.
+
+These protections are complementary rather than interchangeable. A stable operation key prevents two attempts from intentionally repeating the same effect within its contract. A fencing generation distinguishes old and current authority. Two distinct operations on the same resource may require the second even if each has a unique key.
+
+## A small recovery experiment
+
+The distinction between the two identities can be tested without requiring a production broker or a physical printer.
+
+The experiment uses two independent SQLite databases, one representing the job store and one representing the authority that creates the external effect. The latter contains a table keyed by operation identity. An explicit write transaction checks for an existing key, compares the payload and inserts a new effect only when the key is absent. The effect is defined as the durable row in that database; it is not a printed page.
+
+The local database initially contains P42 in the intent state at generation 1. A child process exits deliberately with code 73, either before creating the remote row or immediately after the remote transaction commits. It never records completion locally.
+
+A recovery process opens the databases, replaces generation 1 with generation 2 and invokes the effect again. The experiment varies one parameter: whether the replacement uses the original key or a new one.
+
+The following are the observed results with SQLite 3.46.1:
+
+| Worker stops | Retry identity | Remote effects before retry | Remote response | Remote effects after retry |
+|---|---|---:|---|---:|
+| Before effect | P42 | 0 | Created | 1 |
+| Before effect | P42-retry | 0 | Created | 1 |
+| After effect commit | P42 | 1 | Existing | 1 |
+| After effect commit | P42-retry | 1 | Created | 2 |
+
+In every run the initial local state was intent at generation 1. An attempted completion using generation 1 affected zero rows; a completion using generation 2 affected one. Reusing the retry key with a different payload was rejected in all four cases, and the effect count remained unchanged by that conflicting request.
+
+The observations establish three separate properties of this controlled implementation. First, the local states of the two crash histories are identical. Second, stable operation identity changes the result of retransmission after the remote commit. Third, the local generation check rejects an obsolete completion but cannot repair the duplicate effect already created by a new key.
+
+That last case is instructive because both attempts can leave a perfectly consistent local job record. A dashboard displaying only completed jobs would report success while the external database contains two effects.
+
+The experiment uses process termination, not a simulated physical power failure. Both stores run on the same machine. There is no actual network, queue, concurrent invocation or lease clock. It tests the selected transactional boundaries, not the behavior of a particular distributed deployment. The reproducible Python script and output are retained in the repository's editorial evidence directory.
+
+## Moving information across a transaction boundary
+
+Sometimes the external operation is the publication of an event representing a local change. Suppose a database transaction changes the state of a document from prepared to approved, and another system must be informed.
+
+Publishing before committing the local transaction risks emitting an event for a state that never becomes durable. Publishing after committing risks losing the event if the process stops between the two operations.
+
+An outbox changes the local atomic unit. The document update and a record describing the event are committed together in the same transactional database. A separate relay subsequently publishes the outbox record.
+
+This arrangement changes the failure problem rather than eliminating it. A relay can publish an event and stop before marking the record as sent. It will then publish the event again. The event identifier must survive this repeat, and the consumer needs a way to recognize it.
+
+If the consumer's entire effect is a local database mutation, an inbox record and the mutation can be committed within one transaction. If the consumer also invokes a remote printer, the original problem reappears at that new boundary.
+
+This is why a transactional outbox is best understood as a method for reliably preserving publication intent, not as a promise of universal exactly-once execution.
+
+There is an important operational condition as well. If a worker acknowledges a queue delivery after recording an uncertain state, a durable recovery mechanism must exist to revisit that state. Otherwise, the system has converted an ambiguous remote outcome into a permanently abandoned job. The same requirement applies to pending outbox records. Durability without scheduling is merely storage of unfinished obligations.
+
+<figure class="technical-figure"><img src="/assets/diagrams/retrying-distributed-work.svg" alt="Claim and intent, external call, durable result, acknowledgement; an unresolved outcome branches to reconciliation" width="720" height="205" loading="lazy"><figcaption>Figure 2. The normal acknowledgement path and the reconciliation branch. Completion follows only from sufficient evidence.</figcaption></figure>
+
+## Long-running work and compensating actions
+
+Not every operation belongs inside a single database transaction. A workflow may take hours, depend on several autonomous systems or include human approval.
+
+Garcia-Molina and Salem's 1987 work on sagas begins from the problem of long-lived transactions occupying database resources. Decomposing such work into smaller transactions allows other work to proceed; compensating transactions can address a partially executed sequence. That idea offers an alternative to insisting that a lock or an open transaction survive the entire business process.
+
+Compensation should not be confused with restoring the physical world to its previous state. A refund and a charge can both remain visible even if their accounting effects cancel. A cancellation after a document has been mailed cannot retrieve the document from its recipient. In some domains, compensation is a new obligation rather than a reversal.
+
+Compensating operations are themselves subject to ambiguous outcomes. If the coordinator stops after invoking a cancellation, the recovery procedure needs evidence of that cancellation. It cannot rely on the assumption that a failed forward step means the compensating step has succeeded.
+
+A durable workflow can therefore preserve independent identities for the forward operation and its compensation. Each has its own intent, confirmation evidence and recovery policy. The orchestration state describes their relationship without pretending that the entire workflow is a single instantaneous atomic action.
+
+For computation that has no external effect until publication, the alternatives can be simpler. A solver may rerun a computation, provided inputs and relevant versions remain available and the cost is acceptable. Publishing its result still requires a controlled transition. A generated artifact should not replace a newer artifact merely because an older worker took longer to finish.
+
+## Time is part of the operation contract
+
+An idempotency table is a historical record. It has a storage cost, and external services usually cannot retain every command identifier forever.
+
+Consider a service that retains an identifier for 24 hours. A worker that recovers three days later may issue the same key, yet the service may regard it as a new operation. The local executor has preserved identity but lost the remote memory necessary to enforce it.
+
+Let H be the maximum interval during which the service promises deduplication, measured from the anchor defined in its contract. Let D be an upper bound on the interval until the last possible retry reaches the service, including local outages, queue delays and network delays. To rely on that deduplication alone, D must lie strictly within H, with an allowance for timing uncertainty. The bound must cover request arrival, not just the time when the client starts sending.
+
+If D cannot be bounded, finite retention alone cannot establish indefinite retry safety. The architecture must either prevent late execution, retain stronger evidence, query an authoritative history or stop automatic retransmission when the contract can no longer be relied upon.
+
+Backoff addresses a different dimension of the problem. A capped retry delay can be expressed as a random value between zero and the smaller of a maximum delay and an exponentially growing base delay. Such jitter distributes renewed load over time. It does not make the retried action safe. A perfectly randomized duplicate print instruction is still a duplicate print instruction.
+
+For that reason, retry eligibility should be determined before retry timing. Recovery policy answers whether an invocation is permitted; scheduling policy answers when to make a permitted invocation.
+
+The operational deadlines may also differ. A transient failure can exhaust its automated retry budget while the underlying business operation remains unresolved. Marking it terminally failed simply because the budget expired can misrepresent the external state. A separate unresolved queue, with a clear reconciliation deadline and ownership, preserves the distinction.
+
+## Verification should observe effects rather than attempts
+
+The most valuable recovery tests cross a boundary at which durable knowledge changes. Injecting a failure in the middle of a pure computation can test restart behavior, but it does not establish the safety of an external effect.
+
+A systematic test matrix should include termination immediately before and after intent commit, immediately before and after the remote effect, after receipt but before local completion, and after local completion but before delivery acknowledgement. It should include a delayed original request arriving after a replacement, duplicate concurrent invocations, payload conflicts and expiry of the remote key.
+
+The assertions should name the business invariant. For a transactional gateway it may be one accepted instruction per authorized operation; for a local ledger it may be a conservation property or a unique entry. The number of worker invocations is an operational measurement, not necessarily an invariant.
+
+A useful monitoring model records attempts, distinct operation identifiers, committed effects and unresolved outcomes separately. A ratio of attempts to completed jobs can indicate retry pressure. It cannot reveal whether the remote authority executed an effect twice if that authority is not observed.
+
+There is also a privacy consideration. Operation evidence need not include the entire document, confidential request body or credentials. A carefully scoped identifier, a versioned fingerprint and an authorized receipt may suffice. The ability to investigate a recovery problem should not require indiscriminate duplication of sensitive business material.
+
+## Recovery as the preservation of knowledge
+
+The ordinary distinction between success and failure is insufficient at a boundary where an action can succeed without its result becoming known to the actor. A durable executor needs to represent the gap between an intended effect, an observed effect and the evidence that justifies a transition between them.
+
+Once that gap is made explicit, the roles of the familiar mechanisms become clearer. A queue distributes work. A transaction preserves a local invariant. A lease assigns temporary authority. A fencing check prevents obsolete authority from mutating a cooperating resource. A stable operation identity allows a cooperating service to recognize a repeated intention. None of these, in isolation, can attest to an arbitrary external event.
+
+The architecture is therefore determined by the effect that matters and by the evidence that can establish it. The most valuable property of a recovery protocol is not that a worker can resume after interruption. It is that the system can continue without inventing knowledge about what happened during the interruption.
+
+## Sources and reproducibility
+
+- J. H. Saltzer, D. P. Reed and D. D. Clark, [End-to-End Arguments in System Design](https://cyber.harvard.edu/openlaw/msdoj/endtoend.pdf), ACM Transactions on Computer Systems 2(4), 1984, 277–288; particularly the discussion of duplicate message suppression.
+- R. Fielding, M. Nottingham and J. Reschke, [RFC 9110: HTTP Semantics, §9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2), 2022.
+- Malcolm Featonby, [Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/), Amazon Builders' Library.
+- Mike Burrows, [The Chubby Lock Service for Loosely-Coupled Distributed Systems](https://www.usenix.org/legacy/events/osdi06/tech/full_papers/burrows/burrows_html/), OSDI 2006; section on locks and sequencers.
+- Hector Garcia-Molina and Kenneth Salem, [Sagas](https://www.cs.princeton.edu/techreports/1987/070.pdf), 1987, original technical report.
+- SQLite, [Transaction control](https://www.sqlite.org/lang_transaction.html).
+- [Executable recovery experiment](https://github.com/ilstarno/ilstarno.github.io/blob/main/_editorial/recovery-experiment.py) and [captured results](https://github.com/ilstarno/ilstarno.github.io/blob/main/_editorial/recovery-experiment.md).
+
+Related reading: [Why databases write the log before the data](/blog/database-write-ahead-log/).
