@@ -48,7 +48,7 @@ Internal working record; not website content. The static Astro build reads `_pos
 | `_posts/2026-12-05-fasty-http-boundaries.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-illyria-and-rome.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-justinian-law-and-empire.md` | Substantial rewrite; Tanta, Omnem, Institutes I, Novel 8, Procopius Buildings I.1, plague debate and Robbins manuscript catalogue checked; chronology table and license-reviewed mosaic. Mainstone extract only; Wars detailed passages and live publication still require checks. |
-| `_posts/2026-12-05-linux-virtual-memory.md` | Pending full editorial and evidence review |
+| `_posts/2026-12-05-linux-virtual-memory.md` | Substantial rewrite; Linux proc, memory concepts, page tables, overcommit, cgroup v2, PSI and mmap/mincore/madvise/getrusage documentation checked; Denning 1968 ACM record and MIT report abstract consulted. Actual Linux 6.18.64 anonymous residency, warm file translation and same-process copy-on-write experiment; all assertions passed. Original mathematical models and tables; script and output in `_editorial/vm-experiment.py` and `_editorial/vm-experiment.md`. Full Denning paper, independent reruns, cold storage and pressure tests, and CI/live verification remain outstanding. |
 | `_posts/2026-12-05-local-inference-memory.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-migration-numbers-and-definitions.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-oracle-mvcc.md` | Pending full editorial and evidence review |
@@ -193,3 +193,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 - WAL publication workflow 47622905765 completed successfully. Distributed recovery batch retains two existing repository diagrams and adds a reproducible experiment. New workflow and live publication require verification.
 
 - Distributed recovery publication workflow 47628025813 completed successfully. External live URL retrieval failed again. CPU locality batch includes original tables, schematic, executable C benchmark and captured output; CI and live deployment pending.
+
+- CPU locality publication workflow 47633158451 completed successfully. External live page retrieval failed. Linux virtual memory batch adds original tables, mathematical analysis and reproducible experiment; new CI/live verification pending.
