@@ -10,7 +10,7 @@ Internal working record; not website content. The static Astro build reads `_pos
 | `_posts/2026-12-05-anna-komnene-first-crusade.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-anna-komnene-historian.md` | Substantial rewrite; Book III opening episode and Neville publisher record checked; bibliography and remaining claims require review. |
 | `_posts/2026-12-05-anna-komnene-succession.md` | Pending full editorial and evidence review |
-| `_posts/2026-12-05-apache-kafka-ordering.md` | Pending full editorial and evidence review |
+| `_posts/2026-12-05-apache-kafka-ordering.md` | Substantial rewrite; versioned Kafka 4.1 design, producer/consumer configuration, Java client API and topic modification documentation plus KIP-98 checked. Original tables and executable finite model: 24 interruption cases, 8 unsafe maximum-offset commits versus 0 unsafe prefix commits; 16 of 24 modulo residues remapped. Model assertions passed; no Kafka cluster or integration test conducted. Broker/client failure injection, independent reproduction, CI and live rendering outstanding. |
 | `_posts/2026-12-05-automix-configuration-io.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-borders-and-the-mobility-of-work.md` | Pending full editorial and evidence review |
 | `_posts/2026-12-05-cctalk-protocol-boundaries.md` | Pending full editorial and evidence review |
@@ -195,3 +195,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 - Distributed recovery publication workflow 47628025813 completed successfully. External live URL retrieval failed again. CPU locality batch includes original tables, schematic, executable C benchmark and captured output; CI and live deployment pending.
 
 - CPU locality publication workflow 47633158451 completed successfully. External live page retrieval failed. Linux virtual memory batch adds original tables, mathematical analysis and reproducible experiment; new CI/live verification pending.
+
+- Linux virtual memory workflow 47638659388 completed successfully; external live page retrieval failed. Kafka ordering batch includes original analysis and finite model; no third-party imagery, broker testing or throughput claims. New CI/live verification pending.
