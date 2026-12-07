@@ -25,7 +25,7 @@ Eurostat's March 2026 release measures electricity generated within the EU, a di
 
 These figures should not be combined into a single continuous series. Consumption and domestic generation describe different quantities, while changes within the renewable mix can be substantial even when the aggregate share moves little.
 
-The July 2026 extraction of Eurostat's renewable energy statistics subsequently put the 2025 consumption share at 49.9%. This is the appropriate continuation of the consumption series above. The March generation release should remain identified as a separate statistical snapshot, rather than being substituted for the consumption figure. [Eurostat's renewable energy statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Renewable_energy_statistics) also put the renewable share of energy consumption across all uses at 26.2% in 2025. The difference is important: electricity is a carrier of energy, not the entirety of the energy economy.
+Eurostat's 13 July 2026 extraction of its renewable energy statistics subsequently put the provisional 2025 consumption share at 49.9%. This is the appropriate continuation of the consumption series above. The March generation release should remain identified as a separate statistical snapshot, rather than being substituted for the consumption figure. [Eurostat's renewable energy statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Renewable_energy_statistics) also put the renewable share of energy consumption across all uses at 26.2% in 2025. The difference is important: electricity is a carrier of energy, not the entirety of the energy economy.
 
 | Consumption series | Renewable share |
 | --- | ---: |
