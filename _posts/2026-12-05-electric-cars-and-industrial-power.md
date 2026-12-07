@@ -7,34 +7,114 @@ topic: "Geopolitics"
 archive_order: 50
 ---
 
-The electric car has changed the industrial question from who can manufacture a competitive vehicle to who controls the capabilities that make that vehicle competitive. Assembly remains important, but batteries, power electronics, software and manufacturing equipment increasingly determine where value is created and where dependence arises.
+The significance of the electric car is not exhausted by the replacement of an internal combustion engine with an electric motor. A change in propulsion reorganizes the relationships between materials, manufacturing equipment, engineering knowledge and the institutions that finance industrial development. A country may retain the ability to assemble vehicles while losing influence over the components that determine their cost and performance. Conversely, a country may acquire considerable industrial influence without becoming a major exporter of finished cars.
 
-## The scale of the market
+This distinction matters particularly in Europe, where the automobile industry developed around decades of investment in mechanical engineering, specialized suppliers and regional production networks. Electrification does not make those capabilities worthless. It changes the conditions under which they can be combined into competitive products.
 
-The IEA's Global EV Outlook 2025 records more than 17 million electric passenger car sales worldwide in 2024, exceeding one fifth of new car sales. China accounted for more than 11 million. The figures include battery-electric and plug-in hybrid cars and describe new sales rather than the installed vehicle fleet.
+## A changing market
 
-The IEA also reports stagnation in European electric car sales growth during 2024, alongside changes in incentives in several markets. The contrast establishes a difference in market development; explaining it requires examining costs, product availability, consumer demand and policy together.
+The [IEA's Global EV Outlook 2025](https://www.iea.org/reports/global-ev-outlook-2025) recorded more than 17 million electric car sales in 2024. Its [2026 edition](https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars) reports that sales exceeded 20 million in 2025, representing approximately one quarter of new car sales. Electric cars in this series include battery-electric and plug-in hybrid cars. They should not be confused with the entire installed vehicle fleet.
 
-## Scale creates opportunities, not guarantees
+The geographical picture also changed. European sales increased by about 30% in 2025 following stagnation in 2024. The IEA associates this recovery with several factors, including emissions regulation, changes in purchase incentives and the availability of more affordable products. No single factor can be isolated from the aggregate statistics alone.
 
-A factory with annual fixed costs of 100 million units spreads those costs over 1,000 units per vehicle at production of 100,000 vehicles, or 200 at production of 500,000. This arithmetic explains one advantage of volume. It does not establish profitability: variable costs, selling prices and capacity utilization remain decisive.
+The distinction between annual sales and the stock of vehicles is central to environmental and industrial interpretation. A quarter of new purchases does not mean a quarter of vehicles on the road. Even a rapid change in purchasing behaviour passes into the installed fleet gradually as existing vehicles are retired.
 
-A large domestic market can also accelerate feedback between customers, engineering teams and suppliers. That learning process matters because industrial capability is accumulated through repeated production, not acquired merely by purchasing a factory.
+Consider a hypothetical fleet of 100 vehicles, five of which are electric. If ten vehicles are retired in a year, the effect of replacing them with purchases that include three electric vehicles depends on which vehicles leave the fleet. If none of the retired vehicles was electric, the new fleet contains eight electric vehicles. If one was electric, it contains seven. The sales share is identical in both cases. The difference arises from the composition of retirements.
 
-## Which capability is being protected?
+This arithmetic explains why manufacturers, electricity suppliers and transport policymakers need different indicators. Sales describe the immediate market for manufacturing. Fleet composition helps determine fuel displacement and charging requirements. Neither alone establishes the geographical location of industrial value creation.
 
-A tariff on finished vehicles may support domestic assembly while leaving dependence on imported cells or power electronics unchanged. A battery subsidy may increase cell production without establishing access to the necessary materials or equipment.
+## The geography of production
 
-Industrial policy should therefore identify the capability it seeks to preserve: design expertise, component manufacturing, process engineering, supply security or employment. These objectives overlap but are not identical.
+The IEA's [2026 manufacturing analysis](https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade) estimates that China accounted for roughly 70% of electric car manufacturing in 2025. Its position was stronger in battery cells and in the preparation of active materials used in electrodes.
 
-A policy that measures success solely through the number of vehicles assembled domestically may overlook the distribution of technical knowledge and value across the supply chain.
+| Production stage | Approximate Chinese share, 2025 |
+| --- | ---: |
+| Electric cars | 70% |
+| Battery cells | More than 80% |
+| Cathode active material | 85% |
+| Anode active material | More than 90% |
 
-## The consumer is part of the industrial system
+These are estimates of production shares, not measures of ownership, profitability or exclusive control of technology. The distinction is essential when interpreting a factory built by a foreign investor. Its physical output belongs to the production statistics of the host country, while intellectual property, capital allocation and decisions about future investment may reside elsewhere.
 
-Trade protection can provide adjustment time for domestic firms, but higher consumer prices can slow adoption and reduce the market over which those firms learn. Open competition can improve affordability while imposing painful restructuring on established producers.
+The strongest industrial position is not necessarily held at the stage where a finished product is most visible. A cell producer depends on suitable active materials, equipment, process knowledge and quality control. An assembler depends on the availability of cells and other components meeting its requirements. A disruption at a relatively inexpensive but difficult-to-replace input can constrain the production of a much more valuable finished vehicle.
 
-The appropriate balance depends on the cost and duration of protection, the credibility of industrial investment and the availability of alternatives. Temporary support should have a measurable capability objective rather than become a permanent substitute for competitiveness.
+A simple physical example illustrates the point. Suppose an assembly facility can produce 120,000 cars annually. Its qualified battery supply can support 90,000 packs, and each car requires one pack. Without an alternative supply or a redesign, its effective annual output cannot exceed 90,000 cars. Expanding the assembly line does not resolve the binding constraint. The economic significance of an input cannot therefore be inferred solely from its share of the purchase price.
 
-Europe's challenge is not simply to preserve the automobile industry as it existed before electrification. It is to determine which capabilities will define the next generation of vehicles and whether its institutions can support their development at competitive scale.
+## Scale and the accumulation of capability
 
-Sources: [IEA, Global EV Outlook 2025](https://www.iea.org/reports/global-ev-outlook-2025); [Global electric car sales, 2014–2024](https://www.iea.org/data-and-statistics/charts/global-electric-car-sales-2014-2024).
+The original essay emphasized the relationship between fixed expenditure and production volume. That relationship is useful, but it does not fully describe industrial learning.
+
+A manufacturing line with a capacity of 100,000 units and an annual output of 60,000 operates at 60% utilization. Raising output to 90,000 brings utilization to 90%. If the annual fixed resource requirement remains constant, the fixed requirement allocated to each unit falls by one third. Yet the physical equipment has not become intrinsically more productive. The improvement results from using more of the capacity already installed.
+
+Process learning is different. A manufacturer that reduces the proportion of defective components from 8% to 2% increases acceptable output from 92 to 98 units per hundred attempted, assuming that the definition of an acceptable unit remains unchanged. That improvement can be valuable even when the equipment is already fully utilized. It requires understanding where defects arise and changing the process accordingly.
+
+| Mechanism | What changes |
+| --- | --- |
+| Higher utilization | More output from existing capacity |
+| Higher yield | More acceptable units from the same attempted production |
+| Process innovation | Resources required by the production process |
+| Product redesign | Components or performance required for the final product |
+
+These hypothetical examples are deliberately expressed in physical quantities rather than company-specific financial data. They distinguish mechanisms that are often compressed into a single claim about the advantages of scale.
+
+Scale can create the conditions for learning because repeated production generates evidence. It does not guarantee that the evidence is understood or that improvements are implemented. A large facility operating with persistent defects, weak maintenance or insufficient demand can remain uncompetitive. Smaller producers may retain an advantage in specialized products where flexibility or precision matters more than standardized throughput.
+
+For an industrial policy, the implication is that construction targets are insufficient. Installed capacity, qualified output, utilization, yield and the ability to maintain equipment answer different questions. An increase in one should not automatically be reported as an improvement in all the others.
+
+## Battery chemistry and competing industrial strategies
+
+The [IEA's battery analysis for 2026](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries) documents substantial differences between battery chemistries and regional supply chains. Lithium iron phosphate batteries offer a different balance of material requirements, energy density and cost from nickel-rich chemistries. The appropriate choice depends on the vehicle and the operating environment.
+
+The absence of nickel and cobalt from the active cathode material of an LFP cell does not eliminate dependency on other materials or manufacturing equipment. Lithium, graphite, suitable processing capacity and qualified suppliers remain important. A transition between chemistries can therefore change the pattern of dependency rather than remove it.
+
+A smaller battery may be appropriate for a vehicle intended primarily for urban transport. A vehicle designed around long-distance travel or demanding commercial operation may justify a different compromise. Neither range nor battery capacity is an adequate standalone measure of industrial achievement.
+
+Suppose two hypothetical vehicles require 15 and 20 kWh of battery energy per 100 kilometres respectively. Over 300 kilometres, the corresponding energy requirements are 45 and 60 kWh, excluding reserves and charging losses. The difference in required energy can be addressed through vehicle design, driving conditions and battery capacity. Installing a larger battery is only one possible response.
+
+This suggests a broader industrial question. Should manufacturers compete by maximizing a highly visible specification, or by delivering an appropriate combination of efficiency, durability, affordability and serviceability? The answer varies by use case, but a policy that rewards installed battery capacity without examining the vehicles it serves may inadvertently reward material consumption rather than useful mobility.
+
+## Trade policy and the location of learning
+
+In October 2024, the European Commission adopted definitive countervailing duties on certain battery-electric vehicles originating in China. The Commission's [official explanation](https://trade.ec.europa.eu/access-to-markets/en/news/eu-commission-imposes-countervailing-duties-imports-battery-electric-vehicles-bevs-china) attributes the measure to its investigation of subsidies and threatened injury to European producers under Implementing Regulation (EU) 2024/2754.
+
+The scope is narrower than the electric-car sales statistics cited above. Those statistics include plug-in hybrids, while the trade measure concerns specified battery-electric vehicles. Treating them as interchangeable would obscure the actual reach of the policy.
+
+There are competing economic considerations. Advocates of protection argue that producers need time to adjust when international competition is affected by unequal public support. They also point to the potential loss of supplier networks and specialized knowledge if production disappears before alternatives develop. Critics emphasize the cost to consumers, the risk that protected producers delay adaptation and the possibility of retaliation against exporters.
+
+Both arguments identify genuine mechanisms. Neither establishes the net effect of a particular measure without evidence about prices, investment decisions, substitution and the duration of support. A tariff may also encourage production to move across a border while leaving upstream dependencies largely unchanged.
+
+The most revealing question is what a temporary intervention allows an industry to accomplish that it would otherwise be unable to accomplish. If the objective is battery manufacturing competence, evidence should include the ability to produce qualified cells consistently. If the objective is resilient supply, the relevant question is whether independent alternatives exist and can be used. If the objective is employment, the distribution and durability of work matter. A count of vehicles assembled domestically cannot substitute for all these measures.
+
+## Electricity and the vehicle as a system
+
+The industrial transformation also creates a new relationship between transport and electricity infrastructure. A battery-electric vehicle stores electrical energy and therefore moves part of its energy demand from fuel distribution to generation and networks. This does not mean every charging requirement imposes the same infrastructure burden.
+
+Consider a hypothetical depot containing 100 cars, each requiring 30 kWh of replenishment overnight. Their combined requirement is 3 MWh before charging losses. If they can charge over ten hours, the average delivered power requirement is 300 kW. If the same replenishment must occur in two hours, the average rises to 1.5 MW. The total useful energy is unchanged, but the required charging and connection capacity differs by a factor of five.
+
+This is why scheduling can be an industrial capability in its own right. The availability of vehicles, connection capacity, charging equipment and departure deadlines must be considered together. A fleet that can distribute charging across a longer interval may use infrastructure more effectively than one whose entire demand is concentrated into a short window.
+
+The same logic applies at the level of an electricity system, although the larger system introduces additional constraints and uncertainties. Annual electricity consumption is not an adequate description of local network demand. Peak coincidence, geographic concentration and the flexibility of charging determine where investment is required.
+
+Environmental comparisons need equally careful boundaries. Electricity used in operation, the production of batteries and vehicles, the lifetime over which those vehicles deliver transport and the treatment of equipment at retirement all affect an assessment. A larger vehicle that is used infrequently cannot be assumed to deliver the same environmental service as a smaller vehicle used intensively merely because both have an electric drivetrain.
+
+## What Europe should measure
+
+Industrial strategy should begin with the capabilities it intends to sustain rather than the technologies it intends to celebrate. Europe has an interest in retaining engineering knowledge, competitive production, access to reliable components and the ability to modify products when circumstances change. These objectives are connected, but they do not always point to the same intervention.
+
+Domestic production can reduce some logistical and political exposures. It may still depend on imported materials, foreign-owned equipment or external technical support. Diversified trade can provide resilience where domestic production would be prohibitively difficult, provided alternative suppliers do not all share the same vulnerable upstream dependency.
+
+An industrial strategy that recognizes these distinctions would examine the number of genuinely qualified alternatives, the time required to change supplier, the availability of repair and maintenance knowledge, and the ability to change product designs without abandoning an entire production system.
+
+There is also a tension between maintaining current employment and developing future capabilities. Skills accumulated in conventional vehicle engineering need not disappear; precision manufacturing, quality management, industrial automation and systems integration remain valuable. But their transfer into new product architectures requires deliberate investment in knowledge and equipment, not simply the preservation of existing output.
+
+The consumer remains part of the industrial system. A vehicle that is technically impressive but inaccessible to its intended market cannot generate the same production experience as a product purchased and used at scale. At the same time, relying on imports alone may weaken the domestic capacity to develop the next generation of products. Industrial policy needs to distinguish the benefits of affordable adoption from the benefits of retaining production knowledge, and make the trade-offs explicit.
+
+The electric car is thus an example of a more general economic problem: the ownership of a finished product is not the same as control over the system that makes it possible. Industrial power lies in the ability to reproduce, improve and adapt that system. The relevant question for Europe is not whether it can preserve the automobile industry in its previous form, but whether it can build durable capabilities suited to the form that industry is taking.
+
+## Sources
+
+- [IEA, Global EV Outlook 2025](https://www.iea.org/reports/global-ev-outlook-2025).
+- [IEA, Global EV Outlook 2026: trends in electric cars](https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars).
+- [IEA, Global EV Outlook 2026: manufacturing and trade](https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade).
+- [IEA, Global EV Outlook 2026: electric vehicle batteries](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries).
+- [European Commission, definitive countervailing duties on battery-electric vehicles from China, December 2024](https://trade.ec.europa.eu/access-to-markets/en/news/eu-commission-imposes-countervailing-duties-imports-battery-electric-vehicles-bevs-china).
