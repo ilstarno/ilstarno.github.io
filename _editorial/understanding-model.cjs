@@ -1,0 +1,16 @@
+const assert = require('node:assert/strict');
+const inputs=[[]];
+for(let n=1;n<=4;n++) for(const a of inputs.filter(a=>a.length===n-1)) for(const x of [0,1,2]) inputs.push([...a,x]);
+const ordered=a=>a.every((x,i)=>i===0||a[i-1]<=x);
+const count=(a,x)=>a.filter(y=>y===x).length;
+const preserves=(a,b)=>a.length===b.length&&[0,1,2].every(x=>count(a,x)===count(b,x));
+const cases=[a=>[...a].sort((x,y)=>x-y),a=>[],a=>[...new Set(a)].sort((x,y)=>x-y)];
+const totals=cases.map(fn=>[inputs.filter(a=>ordered(fn(a))).length,inputs.filter(a=>ordered(fn(a))&&preserves(a,fn(a))).length]);
+assert.equal(inputs.length,121);
+assert.deepEqual(totals,[[121,121],[121,1],[121,16]]);
+const histories=[0,1];
+assert.deepEqual(histories.map(n=>[n,n+1]),[[0,1],[1,2]]);
+assert.deepEqual(histories.map(n=>n===1?n:n+1),[1,1]);
+const queue=(g,r)=>[5*Math.min(g,r),5*Math.max(0,g-r)];
+assert.deepEqual([queue(10,2),queue(20,2),queue(10,5)],[[10,40],[10,90],[25,25]]);
+console.log({inputs:inputs.length,totals,assertions:5});
