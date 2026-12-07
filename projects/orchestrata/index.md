@@ -3,12 +3,25 @@ layout: default
 title: Orchestrata
 description: Independent constraint optimization project for operational planning.
 ---
+
 # Orchestrata
 
-Orchestrata is a general-purpose constraint optimization project. The idea is to model decisions, constraints and competing objectives independently of any particular industry.
+Orchestrata is an independent constraint optimization project. It provides a Rust engine for expressing decisions as finite-domain assignments, distinguishing mandatory rules from preferences, and verifying returned solutions.
 
-Applications include workforce scheduling, field service, contact center operations, hospital resource planning, airport operations, warehouse allocation, logistics, sales assignment and infrastructure workload distribution. 
+The same modelling approach can be applied to workforce scheduling, field service, resource allocation and logistics. Each application remains responsible for supplying accurate data, operational policies and domain-specific constraints.
 
-The open-source engine separates exact search from bounded heuristic search and includes solution verification. Applications need to distinguish a feasible result from a proven optimum.
+## What the engine provides
+
+| Component | Result |
+| --- | --- |
+| Reference enumeration | Exhaustive optimum or proof of infeasibility for accepted finite models within the evaluation allowance |
+| Bounded local search | Verified feasible incumbent, when found, with a stop reason |
+| Solution verification | Checks assignment domains, hard conditions and the reported score |
+| Plan comparison | Records changes between verified assignments, distinguishing removed domain values from changes whose causes are not established |
+| Specialized methods | Capacity matching and bounded pickup-and-delivery route construction |
+
+The routing constructor uses caller-supplied travel times. It is not a mapping or traffic service. The engine's [README](https://github.com/ilstarno/orchestrata-engine/blob/cdb2a8d2f321e912d3a88697630d84f15b488a42/README.md) documents its interfaces and current input limits, along with its native C ABI and language bindings.
+
+For a small example of the difference between a feasible plan and an optimum, see [A result contract for constraint optimization](/blog/constraint-solver-results/). The design rationale is discussed in [Planning is more than finding a route](/blog/orchestrata-retrospective/).
 
 [Project website](https://ilstarno.github.io/Orchestrata/) · [Engine source](https://github.com/ilstarno/orchestrata-engine)
