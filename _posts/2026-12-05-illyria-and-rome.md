@@ -7,26 +7,166 @@ topic: History
 archive_order: 54
 ---
 
-The most useful question about Illyrian continuity is not whether a modern identity can be assigned to an ancient kingdom, but which forms of continuity the evidence can actually establish. A settlement sequence may demonstrate occupation across centuries without identifying the language spoken by its inhabitants. A linguistic reconstruction may suggest descent without establishing political continuity. Keeping these claims separate makes the investigation of Albanian origins more rigorous, not less meaningful.
+The most revealing moment in the history of Roman relations with Illyria is not a battle. It is the announcement made at Scodra after the defeat of King Gentius in 168 BCE. According to Livy, the Roman commander Lucius Anicius declared that the Illyrians were to be free. Yet his settlement differentiated communities according to their conduct during the war, imposed tribute on some of them and divided the defeated kingdom into three parts. The language of liberation accompanied the removal of a political order that had previously been capable of negotiating with Rome on its own account.
 
-The eastern Adriatic was not occupied by a single uniform political community in antiquity. Greek and Roman writers used the name Illyrian for various peoples, and its geographical meaning changed over time. Coastal settlements, inland communities and kingdoms maintained different relationships with their neighbors.
+What did freedom mean when its terms were prescribed by the victorious foreign power? The question is more productive than asking whether Illyria simply became Roman in 168 BCE. It directs attention to the institutions through which power was exercised, the local interests that Rome could enlist and the difference between collective independence and privileges granted to individual communities.
 
-## The wars with Rome
+There is a second problem, one that runs through the history of the western Balkans from antiquity to the present. The designation Illyrian does not refer to precisely the same thing in every ancient source. An ethnographic category, a kingdom, a Roman military command and a modern hypothesis about linguistic ancestry are distinct objects of inquiry. Their histories intersect, but none supplies a complete definition of the others. Confusing them obscures the achievements of the societies themselves, whose political and cultural diversity is among the most interesting features of their history.
 
-Roman intervention against the Illyrian kingdom in 229 BCE marked an important stage in Rome's involvement across the Adriatic. Polybius describes the conflict in the context of maritime insecurity and Roman diplomacy. His account reflects a Greek and Roman literary perspective; the surviving evidence does not provide an equally detailed account from the Illyrian side.
+## The sea as a political space
 
-Further conflicts followed, including the war against King Gentius in 168 BCE. Roman rule subsequently developed through changing provincial arrangements rather than a single uniform administrative settlement.
+The Adriatic should be approached from both shores. The southeastern coast of Italy and the western Balkan coast lie close enough for merchants, soldiers and migrants to have developed relations long before Roman armies intervened. The Greek cities of Epidamnus, later known as Dyrrhachium, and Apollonia occupied particularly important positions in this system. They connected maritime traffic with the interior, while their own histories were inseparable from the communities living beyond their walls.
 
-## From frontier to imperial center
+A port is not merely a point on a map. It has an economic hinterland, a set of institutions regulating access to markets and a political relationship with those who supply it. Its importance depends on the reliability of these relations. A city may have splendid fortifications but remain vulnerable to the disruption of its agricultural supply. A kingdom may have access to the coast yet rely on independent merchants and communities for much of its maritime capacity.
 
-The western Balkans became important to the Roman Empire through military recruitment, roads, cities and provincial administration. The late Roman emperors associated with the Balkan provinces illustrate how political and military power could emerge far from Rome itself.
+This helps explain why the formation of a substantial Illyrian kingdom mattered to the other powers of the Hellenistic world. It created the possibility that activity previously negotiated among several coastal communities might become subject to a more concentrated authority. That authority was itself dependent upon alliances and subordinate groups whose loyalties could change.
 
-The term Illyricum in Roman administration should not be confused with a precise ethnic designation. Its boundaries and administrative meaning changed.
+Polybius presents the kingdom of Agron and Teuta in the context of a wider struggle involving Epirus, Macedonia and the Greek leagues. His account of Phoenice is especially instructive. After the capture and ransom of the city, the Epirots and Acarnanians reached an agreement with the Illyrians rather than maintaining the alignment Polybius considered prudent (Histories II.6–7). His displeasure is a useful reminder that local diplomatic decisions were not necessarily consistent with the alliances a historian expected them to observe.
 
-## Illyrians and Albanian history
+The episode should also prevent us from picturing a single ethnic frontier along which the conflict proceeded. An alliance was a decision about security under particular circumstances, not a declaration of permanent ethnic solidarity. The existence of a Greek-speaking city or an Illyrian ruling house tells us something about the institutions involved, but it does not tell us beforehand which side its leaders would choose.
 
-The relationship between ancient Balkan populations and the emergence of Albanian is a major historical and linguistic question. An Illyrian connection is a prominent hypothesis, but the scarcity of surviving Illyrian linguistic material prevents a straightforward demonstration of an uninterrupted ethnic or linguistic identity.
+## Teuta and the problem of responsibility at sea
 
-Archaeological continuity, language history and political identity are distinct kinds of evidence. Modern national categories should not simply be projected onto ancient communities.
+In Polybius II.8, the dispute that precedes Roman intervention concerns injuries to Italian traders. The historian attributes to Teuta a distinction between the conduct of the kingdom itself and the private maritime activities of its subjects. A Roman envoy rejects this distinction and insists that public authority must provide redress for private injuries. Polybius then attributes the death of an envoy to the queen's response.
 
-Sources: Polybius, Histories II.2–12; Livy, History of Rome XLIV–XLV; [Library of Congress, Albania: A Country Study](https://tile.loc.gov/storage-services/master/frd/frdcstdy/al/albaniacountryst00zick/albaniacountryst00zick.pdf), a broad historical survey whose older interpretations should be read critically.
+The exchange is sometimes treated as a confrontation between an orderly Roman state and a society without law. This is an unsatisfactory reading even if we accept the broad outline of the episode. The disagreement concerns the reach of royal jurisdiction and the expectations a foreign power may legitimately impose upon it. The distinction between an act conducted on behalf of a ruler and one conducted by a subject is itself a political distinction. It does not make injury to merchants acceptable, but it raises the question of who was responsible for preventing it.
+
+The Roman claim had an implication beyond the immediate protection of traders. To make the kingdom answerable for activities at sea was also to demand that its ruler exercise control over people and resources according to an external standard. Rome's ability to insist upon this principle depended ultimately on the power behind its diplomacy. Other communities exposed to similar insecurity did not necessarily possess that leverage.
+
+Polybius wrote in the second century BCE, after the events he describes. His representation of the exchange belongs to a narrative that seeks to explain the expansion of Roman power to a Greek readership. His attribution of Teuta's conduct to her sex is a conspicuous part of that construction. The gendered characterization is evidence of the historian's outlook, not independent evidence concerning the queen's reasoning.
+
+There is also a discrepancy in the ancient tradition. In Appian's much later account (Illyrian Wars 7), the initiative comes from the appeal of Issa; both an envoy of Issa and a Roman envoy are reported killed, and Agron's activities occupy a different chronological position in the narrative. Appian does not reproduce Polybius's dramatic conversation in the same form.
+
+This does not establish that one historian invented the affair, or that the other preserved a more authentic account. Appian wrote at a greater distance from the events, and the relationship between his sources and those available to Polybius is not transparent. The useful conclusion is narrower: the surviving narratives agree about a diplomatic crisis followed by Roman intervention, but they offer different accounts of responsibility and causation. The exact conversation should not bear the weight of an entire theory of Illyrian government.
+
+Danijel Dzino's study of Roman political engagement across the Adriatic (2010, chapter 3) places the insecurity of commerce alongside a broader strategic concern about the relationship between the Illyrian and Macedonian kingdoms. These explanations need not compete for exclusive priority. A complaint by merchants could be genuine while the response to it was shaped by Rome's changing position in southern Italy and the eastern Mediterranean.
+
+A question worth asking is why this particular diplomatic failure produced a lasting political settlement rather than a limited demand for compensation. The answer lies at least partly in the opportunities created by intervention: the establishment of relationships with communities previously outside Rome's direct political sphere. The settlement tells us about the consequences of the war even when the intentions preceding it remain contested.
+
+## From protection to unequal authority
+
+Polybius II.11–12 describes the admission of several communities into relations with Rome, among them Apollonia, Epidamnus, the Parthini and the Atintanes. The subsequent treaty with Teuta restricted the kingdom's territory and imposed a limit on armed navigation south of Lissus. Appian 7–8 offers a related account with differences in detail.
+
+It is tempting to colour the coast on a map and declare that it changed ownership. That picture would convey an impression of uniformity for which the sources give little warrant. A city seeking Roman protection, a subject people leaving the kingdom and the remaining territory under the royal house were in different political positions. The treaty did not extinguish all local authority; it altered the conditions under which that authority operated.
+
+The naval restriction is particularly informative. A power need not administer every settlement from which vessels might depart in order to constrain the use of the sea. An imposed limit on navigation can alter the economic and diplomatic choices available to several communities at once. It can also give the victor grounds for intervention when it regards the agreement as broken.
+
+Such a settlement has an inherent difficulty. The power expected to enforce the restriction at home may have lost the resources and prestige that previously allowed it to exercise authority. The interests of subordinate groups do not cease to exist when a treaty is signed. The arrangements can therefore produce further disputes, even if the parties formally recognize the agreement.
+
+The subsequent conflict involving Demetrius of Pharos illustrates the instability of the relationships. Roman influence did not develop through a single institutional form, nor did cooperation in one war ensure permanent alignment in the next. The political history of the period is better understood as a succession of adjustments to a changing distribution of power than as the inevitable unfolding of a plan conceived in Rome before the first crossing.
+
+## Scodra and the meaning of freedom
+
+Livy XLV.26 provides an unusually concrete account of how Rome differentiated communities after the defeat of Gentius. His text is worth consulting in Latin because the distinction between freedom and exemption from tribute is visible in the wording itself. The declaration that the Illyrians should be free is followed by a specification of communities that should also be exempt from tribute. Freedom by itself was therefore not identical to fiscal exemption.
+
+The Issenses, Taulantii, Pirustae of Dassaretia and the inhabitants of Rhizon and Olcinium received exemption for having changed sides before the king was defeated. The Daorsei were similarly rewarded. Scodra and other communities were required to pay half their former royal tribute. The territory was reorganized in three divisions.
+
+The precise boundaries of these divisions are not recoverable simply by translating Livy's names into modern geography. What is clear is the principle behind his account: Rome assigned consequences to separate communities for their separate political decisions.
+
+| Element of the settlement | Institutional significance |
+| --- | --- |
+| Declaration of freedom | The end of royal subjection did not amount to unrestricted collective sovereignty. |
+| Withdrawal of garrisons | Permanent occupation was not the only means of maintaining supremacy. |
+| Selective fiscal exemptions | Communities that cooperated could gain a distinct status from their neighbours. |
+| Reduced tribute elsewhere | The removal of a king could coexist with the continuation of an external fiscal obligation. |
+| Territorial division | The defeated kingdom ceased to function as a single political unit under its former ruler. |
+
+The table separates the measures Livy reports from their political implications. It is not a reconstruction of a lost administrative code. In particular, the promise to withdraw garrisons should not be read as proof that Rome immediately abandoned all military leverage in the region.
+
+The settlement also provides a way to think about the incentives confronting local elites. Resistance carried consequences not only for a ruler but for communities that chose to support him. Defection could produce advantages that persisted after the war. That made collective opposition more difficult to sustain. At the same time, the existence of local incentives means that cooperation should not be described exclusively as coercion: there were actors who could find advantages in the new order, even if the overall terms were unequal.
+
+Livy wrote in the Augustan age, and his narrative cannot be equated with a verbatim transcript of the declaration. Nevertheless, the distinctions he preserves make it impossible to reduce the settlement to either a generous grant of liberty or immediate comprehensive annexation.
+
+## The long construction of Illyricum
+
+There is a chronological gulf between Anicius's settlement and the administrative structures of the early empire. The Roman term provincia could designate the field of responsibility of a magistrate rather than the bounded and routinely administered territorial province familiar from later imperial history.
+
+The appointment of Caesar in 59 BCE and the campaigns of Octavian in 35–33 BCE belong to later stages of this process. Dzino's chapters on the late Republic distinguish a growing legal and political conception of Illyricum from the actual extension of effective territorial government. This distinction matters because a grant of authority at Rome did not automatically create the infrastructure required to exercise it throughout the western Balkans.
+
+The rebellion of 6–9 CE demonstrates the gap particularly well. Velleius Paterculus, a participant in the Roman campaigns, describes the interruption of Tiberius's plans beyond the Danube and the extent of the revolt (II.110–116). His proximity to the conflict makes his account important, but his admiration for Tiberius and his presentation of the victory require attention. His estimates of the size of the opposing population are not equivalent to a surviving census.
+
+In II.110.5, Velleius acknowledges that the Pannonians possessed familiarity with Roman military discipline and language. This observation sits awkwardly with any simple assumption that integration necessarily diminishes the capacity for resistance. Participation in imperial institutions can create knowledge and skills useful to opponents of imperial authority. It can also intensify disputes about recruitment and obligations.
+
+The revolt and the subsequent administrative differentiation of the northern and southern regions, discussed in Dzino's chapters 8–9, show that Roman institutions were themselves altered by the societies they sought to govern. Provincialization was a response to experience, including unsuccessful arrangements. It was not the final, automatic stage of a process triggered by the first Illyrian war.
+
+The term Illyricum subsequently acquired further administrative meanings. It cannot be projected back onto Agron's kingdom or employed as if every person living within a later Roman jurisdiction spoke a common language. An administrative designation answers a question about the organization of power; an ethnonym may answer a different question about the way a population was described.
+
+## What a road changes
+
+Strabo's Geography VII.7.4 describes the Egnatian route and the convergence of roads originating near Apollonia and Epidamnus. His account makes clear why control of the eastern Adriatic involved more than protection of shipping. The landward route connected these ports with Macedonia and the wider eastern Mediterranean.
+
+The road made movement more predictable for those who could use it. It also changed the practical relationship between coastal settlements and the interior. A journey that previously depended upon several local arrangements could be conceived within a larger imperial system of measured distances and communications.
+
+This is an important distinction between a political claim and an institution. The declaration of authority over a region is an event; the routine maintenance of communications is a continuing activity. A road requires labour, materials, local knowledge and arrangements for access. Its existence creates possibilities for trade and travel as well as for government. Communities along it may benefit from greater connectivity while facing new demands on their resources.
+
+The same infrastructure may consequently acquire meanings that its builders never intended. Merchants, religious institutions and later political authorities can use a route developed under a different regime. The medieval importance of Dyrrhachium was not simply the survival of Roman government, but neither can it be understood without the earlier geography of communications.
+
+## Archaeology and the limits of political chronology
+
+Apollonia offers a material perspective on these changes. The Franco-Albanian archaeological mission has combined surface survey, excavation and geophysical investigation with the study of inscriptions. Its investigations complicate the notion that a city can be understood through a succession of discrete Greek and Roman phases separated by the dates of wars.
+
+The field report published by Jean-Luc Lamboley and colleagues in 2010 describes, among other results, evidence of street networks with different orientations in the upper city. Survey detected patterns that were not evident from the standing monumental remains alone. The finding raises questions about the chronology of urban planning, the relationship between districts and the constraints imposed by topography.
+
+The relevant inference is not that a certain grid was inherently Greek, Roman or Illyrian. Such an attribution would need independent chronological and contextual evidence. The point is that the history of the city is embedded in successive decisions about its built environment, some of which may precede or outlast a change in political allegiance.
+
+A second example comes from Marin Haxhimihali's study of Apollonia's late antique decline. He discusses ceramics and coins associated with buildings still in use in the fourth century, and material connected with the early Christian ecclesiastical centre. These observations resist the temptation to assign the disappearance of an ancient city to a single dramatic event. Different buildings and institutions could have distinct histories of abandonment, reuse or transformation.
+
+Urban continuity also has limits as a category. A place can retain a religious function after losing much of its former commercial importance; the existence of that function does not establish continuity in the composition of its population. Conversely, a reduction in the size of a city need not imply the disappearance of the surrounding communities.
+
+The early medieval cemetery and settlement at Komani offer a related problem. Etleva Nallbani's research examines the site within the development of settlements in the Drin valley rather than treating its grave goods as a self-contained ethnic inventory. Burial objects can reveal connections between communities, practices of commemoration and forms of social differentiation. A particular ornament is not a transcription of the language spoken by the deceased.
+
+These distinctions are not arguments against continuity. They make it possible to specify what continued, where and under which circumstances, instead of assigning a single explanation to every layer of the archaeological record.
+
+## The question of Albanian origins
+
+Albanian is an independent branch of the Indo-European language family. Its ancestry in the linguistic landscape of the ancient Balkans is not dependent on establishing the identity of one ancient political kingdom. Identifying its particular predecessor is, however, a difficult historical problem because the relevant ancient languages are so unevenly documented.
+
+The Illyrian hypothesis has considerable geographical plausibility. Ancient references to Illyrians occur in regions that include parts of the later Albanian-speaking world. But proximity cannot replace a demonstration of linguistic relationships. We have no securely identified continuous Illyrian text from which to reconstruct its grammar and sound system.
+
+The problem becomes clearer when one considers what is necessary for a genealogical argument. Two similar names may be related, but they may also be borrowed, independently formed or inaccurately transmitted through the writing conventions of another language. A convincing correspondence should participate in a larger pattern of regular sound developments. Shared innovations are especially useful because they distinguish a particular historical relationship from features inherited by many Indo-European languages.
+
+Brian D. Joseph and Adam Hyllested, in their 2022 chapter on Albanian (especially the concluding discussion), treat a possible close connection with Messapic as speculative and argue for substantial evidence of a relationship with Greek within a wider prehistoric linguistic grouping. The latter argument is not a claim that Albanian descends from Greek. It concerns relationships among ancestral languages at a considerably earlier level of analysis. Even if that proposed grouping is accepted, it does not identify the language of Gentius's court.
+
+The debate also concerns the evidence of language contact. Latin-derived vocabulary in Albanian is an important record of sustained interaction with the Roman world. As Walter Breu's overview of Romance–Albanian contact explains, the different layers of borrowed material can help reconstruct the development of Albanian before its extensive written documentation. A language can incorporate a considerable foreign vocabulary while retaining its genealogical identity. The Roman Empire's linguistic influence is therefore compatible with the survival of local speech.
+
+There are competing accounts of where this interaction occurred and how to interpret the relationship between Albanian and the non-Latin vocabulary of Romanian. Radu Crăciun's 2024 discussion explicitly disputes Joachim Matzinger's rejection of Illyrian descent and favours an Illyrian dialect hypothesis with a Thracian component. The debate concerns both the interpretation of fragmentary names and the historical geography of language contact. It is important not to substitute a vote among modern scholars for an examination of their evidence.
+
+The ancient label Illyrian introduces a further difficulty: it is not certain that it always referred to speakers of one language. Dzino's study of ancient ethnographic usage (2014) traces its changing political and descriptive contexts. A category that expanded geographically may have encompassed several speech communities. Even a successful demonstration that Albanian descends from one such language would not establish that every group called Illyrian spoke it.
+
+The different forms of evidence should therefore be kept in their proper relationship:
+
+| Evidence | What it can contribute | What requires separate evidence |
+| --- | --- | --- |
+| Ancient ethnonyms | Historical usage of collective names | Uniform language or self-identification |
+| Inscriptions and personal names | Attested names, writing practices and institutions | Everyday speech of the entire population |
+| Regular linguistic correspondences | Reconstructed ancestry and contact | Political borders and settlement density |
+| Stratified archaeological material | Local chronology, occupation and exchange | The language of an individual without linguistic evidence |
+| Medieval written testimony | Attested communities in a specific period | Unchanged identity across intervening centuries |
+
+The distinction between linguistic and political continuity is particularly valuable because it makes the question of Albanian origins independent of the need to find a modern state in antiquity. A community can change its political allegiance, its religion and its institutional arrangements while transmitting a language. The converse is also possible: a political name may persist long after the language of the population has changed.
+
+## The history that survives
+
+Rome did not encounter an empty frontier. It encountered rulers, cities, traders and communities with existing relations. The expansion of Roman power changed those relations unevenly. It created new opportunities for some groups, imposed obligations on others and ultimately produced institutions far removed from the initial agreements of the third century BCE.
+
+The ancient historians tell much of this story from outside the indigenous societies. Their accounts must be read for what they record and for the political assumptions that organize their explanations. Archaeology offers an independent perspective, but it too answers specific questions, not every question simultaneously. Linguistics adds a further history whose timescale often extends well beyond that of an individual kingdom or province.
+
+The declaration at Scodra is an appropriate place to return. The communities named by Livy were not passive objects of a Roman decision: their earlier choices mattered to the arrangements imposed upon them. Yet they did not control the terms of that settlement. Their history lies in the interaction between their capacity to act and the unequal circumstances within which they acted.
+
+The same attention to the actual mechanisms of change should govern the study of the centuries that followed. The western Balkans were transformed through institutions, movement, language contact, religious life and the continued work of local communities. Acknowledging the complexity of that history does not diminish the importance of Illyria to Albanian history. It gives the relationship a more substantial foundation than the assumption that an ancient name must carry an unchanged meaning through two millennia.
+
+## Sources and further reading
+
+- Polybius, [Histories, Book II](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html), especially 6–12. W. R. Paton translation, Loeb Classical Library.
+- Appian, [Illyrian Wars](https://www.livius.org/sources/content/appian/appian-the-illyrian-wars/), especially 7–8. Horace White translation.
+- Livy, [Ab urbe condita, Book XLV](https://www.thelatinlibrary.com/livy/liv.45.shtml), section 26, Latin text.
+- Strabo, [Geography VII.7](https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/7g%2A.html), especially section 4. H. L. Jones translation.
+- Velleius Paterculus, [Roman History II.94–131](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Velleius_Paterculus/2D%2A.html), especially 110–116.
+- Danijel Dzino, [Illyricum in Roman Politics, 229 BC–AD 68](https://doi.org/10.1017/CBO9780511675942), Cambridge University Press, 2010. See chapters 2–6 and 8–9.
+- Danijel Dzino, [‘Illyrians’ in ancient ethnographic discourse](https://doi.org/10.3917/dha.402.0045), Dialogues d'histoire ancienne 40.2 (2014), 45–65.
+- Jean-Luc Lamboley et al., [Apollonia d’Illyrie : nouvelles données sur l’urbanisme et l’histoire de la ville antique](https://doi.org/10.3406/dha.2010.3239), Dialogues d'histoire ancienne 36.2 (2010), 165–178.
+- Marin Haxhimihali, [Nouvelles données sur le déclin de la cité d’Apollonia](https://www.persee.fr/doc/imea_1000-1000_2011_act_5_2_1072), L'Illyrie méridionale et l’Épire dans l’Antiquité V.2 (2011), 493–496.
+- Etleva Nallbani, [Early Medieval North Albania: New Discoveries, Remodeling Connections — The Case of Medieval Komani](https://doi.org/10.14277/6969-115-7/SR-4-9), 2017.
+- Adam Hyllested and Brian D. Joseph, [Albanian](https://doi.org/10.1017/9781108758666.013), in The Indo-European Language Family: A Phylogenetic Perspective, Cambridge University Press, 2022, 223–245.
+- Walter Breu, [Romance in Contact with Albanian](https://doi.org/10.1093/acrefore/9780199384655.013.421), Oxford Research Encyclopedia of Linguistics, 2022.
+- Radu Crăciun, [The origin of the Albanian language according to linguist Joachim Matzinger](https://albanica.al/studime_filologjike/en/article/view/4903), Studime Filologjike 1 (2024), 5–36.
