@@ -8,37 +8,159 @@ tags: [Anna Komnene, Alexiad, Byzantine Empire]
 archive_order: 59
 ---
 
-The central disagreement was not simply cultural hostility. It concerned the ownership of territory recovered through cooperation between actors with different political objectives. An oath could establish an obligation without creating a shared interpretation of its scope. Antioch exposes this distinction: the parties could agree that cooperation was necessary while disagreeing about the conditions under which recovered territory should return to imperial authority. Reading the Latin and Byzantine narratives together makes this institutional conflict more intelligible than treating either side's account as a complete explanation.
+In June 1097, Nicaea returned to Roman government. A year later, Antioch fell to an army that had crossed Roman territory with the emperor's assistance, but it did not return to his government. These two outcomes emerged from the same expedition. Taken together, they raise a question that the customary division of medieval history into Byzantine history and the history of the Crusades tends to obscure: how could a coalition agree on the need to capture a city while disagreeing so fundamentally about who ought to govern it?
 
-In 1095 Pope Urban II called for an expedition to the East at Clermont. The armies that subsequently arrived in Byzantine territory presented Alexios I with a political and logistical problem as well as an opportunity. The emperor sought assistance against opponents in Anatolia, but the movement that emerged in western Europe had its own leadership, religious commitments and ambitions.
+For Anna Komnene, the history of the First Crusade is part of the reign of Alexios I. It is not an independent sacred expedition into which the Byzantine emperor occasionally intrudes. Constantinople, rather than Jerusalem or Clermont, is the political center of her narrative. This difference of perspective changes the meaning of nearly every significant encounter. An agreement celebrated in a western chronicle as a concession secured from the emperor may appear in the *Alexiad* as a necessary precaution against the dismemberment of the empire. An achievement that represents the fulfillment of a pilgrim's vow may represent an unresolved territorial claim for an imperial official.
 
-Anna Komnene's account in Books X and XI of the Alexiad provides a perspective that differs markedly from Latin narratives of the First Crusade.
+The distinction is not simply between religious idealism and political calculation. Both traditions are religious, both are political, and neither describes a community with entirely uniform interests. The difficult historical problem is to understand how cooperation remained possible despite the absence of a generally accepted authority capable of deciding disputes between the participants.
 
-## Different expectations
+## Before Clermont: the limits of an imperial invitation
 
-From the imperial court's perspective, the recovery of territories formerly under Roman rule was a central concern. The leaders of the expedition, however, were not simply imperial soldiers. Their obligations, ambitions and relationships with Alexios varied.
+The eastern Roman Empire inherited by Alexios in 1081 was neither the intact Mediterranean empire of Justinian nor a state destined inevitably to disappear. The territorial losses of the eleventh century had changed the resources available to its government. Nevertheless, a map of those losses cannot tell us how much practical influence Constantinople retained through alliances, military service, diplomacy and agreements with regional rulers.
 
-The oaths demanded of crusading leaders in Constantinople reveal this difficulty. They were an attempt to establish a political framework for cooperation and the disposition of recovered territories. The meaning and enforcement of those commitments became matters of dispute.
+The [review by Jonathan Harris](https://doi.org/10.1093/ehr/ceu050) of Peter Frankopan's *The First Crusade: The Call from the East* (2012) identifies an important revision to the familiar picture of a government in uninterrupted retreat: Frankopan emphasizes the value of Alexios's arrangements with Süleyman ibn Qutalmish and the subsequent deterioration of the situation in Anatolia. This interpretation makes the appeal for assistance intelligible as an intervention in a changing balance of regional power rather than a spontaneous admission of helplessness.
 
-The conquest of Antioch in 1098 brought these tensions into sharp relief. Bohemond's establishment of authority there conflicted with Byzantine claims. Latin and Byzantine accounts offer different explanations of responsibility and obligation.
+The evidence for that appeal is remarkably compact. Bernold of Constance, in his entry for 1095, records a delegation from the Constantinopolitan emperor asking for assistance at the council of Piacenza. The entry is available in Latin in the [University of Cologne's Repertorium Saracenorum](https://saraceni.uni-koeln.de/wiki/Bernoldi_Chronicon_0022), citing Robinson's edition, p. 520. It supplies evidence for an embassy and a request; it is not the text of a recruitment treaty between Alexios and Urban II.
 
-## The historian's vocabulary
+That distinction matters. A diplomatic message can be transmitted successfully and still produce an outcome quite different from what its sender envisaged. The appeal passed into the institutional world of the papacy, with its own language of penance, ecclesiastical authority and Christian obligation. Urban's [letter to the faithful in Flanders, December 1095](https://sourcebooks.fordham.edu/source/urban2-5vers.asp), connects eastern churches and the Holy City with the remission of sins. The pope was addressing potential participants in a religious undertaking, not merely selecting officers for a Byzantine campaign.
 
-Anna frequently describes westerners through categories inherited from classical literature and Byzantine political usage. Her language can be admiring, suspicious or hostile depending on the person and episode.
+Nor should the later accounts of Urban's sermon at Clermont be assembled into a single apparently verbatim speech. They preserve different recollections and interpretations. The coexistence of an imperial appeal and papal preaching establishes a relationship between the two initiatives without demonstrating that Alexios designed every feature of the movement that followed.
 
-It would be a mistake to treat these descriptions as neutral ethnographic observations. They belong to a literary and political framework in which the Roman imperial court understood its place in the world.
+Recruitment itself changed the political character of the enterprise. A limited contingent engaged under imperial service could in principle be subject to established command arrangements. Independently organized armies, accompanied by pilgrims and answering to several leaders, created different obligations. The emperor had reason to welcome their strength against his opponents and reason to fear its concentration near his capital. Both responses could be rational at the same time.
 
-Yet the differences between Anna and Latin chroniclers are valuable. They show that participants in the same historical process did not necessarily agree on what they were doing.
+## The crossing as a problem of government
 
-## A later perspective
+The difference between an army on a medieval map and an army in a populated province is the problem of subsistence. Moving people and animals consume resources even when they are not engaged in hostilities. Markets have to be accessible; local inhabitants need protection; merchants have to expect payment and the continued security of their property.
 
-Anna wrote after the establishment of the crusader states and after the later conflict between Alexios and Bohemond. Her knowledge of those developments shaped the narrative of earlier encounters.
+The anonymous author of the *Gesta Francorum* offers particularly revealing evidence in the account of Bohemond's passage through imperial territory. In the [selections on the journey to Constantinople](https://sourcebooks.web.fordham.edu/source/gesta-cde.asp), the narrative alternates between access to supplies, fear among the inhabitants and unauthorized appropriation of livestock. Its sympathetic presentation of Bohemond includes episodes in which he restrains his own followers.
 
-The historian's task is not to choose one account as universally trustworthy. It is to compare specific claims, identify what each author could know and examine where their interests diverged.
+The tension is more historically significant than a simple judgment about Norman character. An undertaking recognized by its participants as holy did not automatically give it legitimate access to the property of other Christians. Conversely, a refusal by provincial inhabitants to admit a large armed company into their settlement need not have expressed hostility to its religious aims. The residents could reasonably be concerned about their own safety.
 
-## Sources
+This offers a useful way of reading Anna's account of the arrival of the western armies in [Book X of the *Alexiad*](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad10.asp). The negotiations around Constantinople are part of the exercise of sovereignty. Alexios cannot simply abandon responsibility for the populations and institutions over which he rules because his guests have undertaken an expedition with a prestigious religious purpose. Yet excessive pressure on those guests risks transforming potential assistance into an immediate political crisis.
 
-- Anna Komnene, Alexiad, Books X–XI and XIII.
-- Gesta Francorum et aliorum Hierosolimitanorum, anonymous Latin narrative of the First Crusade.
-- Peter Frankopan, The First Crusade: The Call from the East, 2012.
-- [Fordham Medieval Sourcebook: Crusades](https://sourcebooks.fordham.edu/sbook1k.asp).
+The leadership structure of the expedition added another complication. An arrangement made with a prince did not necessarily bind every member of his following with equal force. It might protect an imperial official negotiating with that prince but offer much less security to an inhabitant encountering an isolated group. A successful political agreement at Constantinople therefore had to be translated into practical arrangements throughout the provinces.
+
+This is one of the reasons that the crossing of the straits should not be reduced to a ceremonial prelude to the Crusade. Constantinople was where a movement formed elsewhere encountered the responsibilities of an existing government. The encounter demanded rules, while the scale and speed of the movement limited the government's capacity to enforce them.
+
+## What exactly had been promised?
+
+Godfrey of Bouillon's undertaking in *Alexiad* X.9 concerns the return of conquered places that had previously belonged to the Roman Empire. The important element is the relationship between conquest and restitution. In Anna's account, participation in the recovery of a place does not of itself confer an independent right to govern it.
+
+The *Gesta Francorum*, in its sixth selection in the Fordham edition, reports a reciprocal commitment by the emperor concerning security, provisions and military assistance. Its account also presents territorial concessions to Bohemond in connection with his fidelity. These are not necessarily the clauses of a single surviving document: they are a partisan narrator's representation of the negotiations.
+
+Reading the two accounts together exposes three separable questions. First, who recognizes whose superior authority? Second, who provides assistance and under what circumstances? Third, what happens to a territorial claim if one party considers the other to have broken its undertaking?
+
+A profession of personal fidelity could help answer the first question without settling the second or third. An obligation to return previously imperial territory might appear unconditional to a Roman official while an expeditionary leader regarded it as inseparable from imperial performance of other obligations. There is no reason to assume that all parties agreed in advance on a tribunal, evidentiary procedure or remedy for non-performance.
+
+The surviving narratives also resist the idea of a standardized contract. Raymond of Toulouse, for example, is represented in the Latin account as resisting the same form of allegiance required of other princes. His relationship with Alexios developed differently from Bohemond's. To describe a single oath of the First Crusade is therefore to risk erasing the negotiations through which particular arrangements were made.
+
+The table distinguishes the claims that need to be evaluated rather than reconstructing a treaty whose complete wording is unavailable.
+
+| Question | Imperial claim or concern | Expeditionary claim or concern |
+| --- | --- | --- |
+| Entry into imperial territory | Protection of inhabitants and imperial authority | Access, security and supplies |
+| Recovery of former imperial territory | Restoration of government | Reward and security for those undertaking the recovery |
+| Assistance during the expedition | Commitment weighed against other imperial responsibilities | Performance of promises made at Constantinople |
+| Failure to provide assistance | Whether performance was possible in the circumstances | Whether earlier obligations remained binding |
+| Authority over a recovered city | Prior jurisdiction and negotiated allegiance | Conquest, agreement among leaders and possession |
+
+The last row is particularly important. Possession, title and recognition are distinct. A ruler can possess a city without securing recognition of his title from a neighboring emperor; that emperor can maintain a claim without having the immediate means to enforce it. The difference explains why the victory at Antioch generated further diplomatic and military conflict rather than concluding it.
+
+## Nicaea: cooperation with an unequal distribution of rewards
+
+Nicaea offers the best counterexample to the idea that the coalition was incapable of working together. Its position near Constantinople and the political importance of the city to the rulers of northwestern Anatolia made its recovery valuable to Alexios quite independently of the pilgrimage to Jerusalem.
+
+Anna, in *Alexiad* XI.1–3, and the anonymous author in the *Gesta*'s account of Nicaea both acknowledge an imperial contribution to the siege. The city surrendered to imperial authority. The outcome establishes that the earlier negotiations were not entirely empty and that the expedition could serve Byzantine territorial recovery.
+
+There was nevertheless an asymmetry in the distribution of the benefits. For the emperor, obtaining an inhabitable city under his officials was preferable to acquiring a devastated settlement. For those who had participated in the siege, a negotiated capitulation could remove opportunities for rewards that they considered customary compensation for their efforts. These interests were not equivalent, even when both groups had wanted the same opponent defeated.
+
+It is tempting to treat the resolution at Nicaea either as evidence of Byzantine deceit or as evidence that western resentment was intrinsically unreasonable. Neither judgment is sufficient. The imperial government had responsibilities toward a place it intended to administer after the expedition moved onward. Those undertaking the siege had costs and expectations that did not end when imperial officials took possession.
+
+This suggests that the Nicaea settlement worked partly because the emperor retained the local political and administrative capacity to make it effective. It did not resolve how the same principles would apply in a more distant city, after a longer campaign, with exhausted expeditionary forces and less direct imperial supervision.
+
+The historical comparison with Antioch is therefore not between an agreement that everyone accepted and one that everyone rejected. It concerns the circumstances that enabled the same coalition to produce one relatively stable territorial outcome and one profoundly contested outcome.
+
+## Antioch and the limits of a shared victory
+
+Antioch was not merely a stopping place on a western itinerary. It was a historically important patriarchal seat and a center of Roman authority in northern Syria before its loss in the eleventh century. Its relationship with Cilicia, the Mediterranean coast and the Syrian interior made it significant to the regional position of Constantinople.
+
+The narratives disagree over how the eventual division of authority came about. Anna associates the departure of the imperial representative Tatikios with Bohemond's ambitions and attributes calculated deception to the Norman leader (*Alexiad* XI.4). The Latin tradition associated with Bohemond evaluates the episode very differently. The dispute cannot be decided merely by giving priority either to an author with access to the imperial household or to an anonymous participant with access to one part of the expedition.
+
+The evidence needs to be separated into propositions. Tatikios's absence changed the institutional position of the imperial government within the coalition. That is distinguishable from the precise intentions of Bohemond, the intentions of Tatikios, and the veracity of the conversations reported decades later by Anna.
+
+Even without reconstructing those conversations, the consequences are clear. A representative capable of receiving a city on behalf of the emperor would have made restoration a more immediate practical possibility. In his absence, control depended increasingly on negotiations among the western leaders and, eventually, on arrangements made with the emperor at a distance.
+
+The *Gesta* preserves a particularly valuable complication in its account of the agreement concerning Bohemond's claim. The author reports that the proposed transfer of Antioch to Bohemond was originally conditional on whether Alexios fulfilled his commitments. The leaders' initial objections, which invoke their common effort, also imply that imperial sovereignty was not the only alternative to Bohemond's exclusive authority.
+
+Thus there were at least three competing bases of entitlement: prior imperial jurisdiction, collective expeditionary effort and the particular contribution claimed by Bohemond. None necessarily established precedence over the others for everyone involved.
+
+The significance of this distinction is that Bohemond's claim cannot be explained entirely as the consequence of a Byzantine failure. It also required a resolution of competing interests within the expedition. Equally, the imperial claim did not become irrelevant merely because those interests were eventually accommodated in a way that favored Bohemond.
+
+## Philomelium: a decision under uncertainty and its later memory
+
+The dispute about imperial assistance has often centered on Alexios's withdrawal at Philomelium in 1098. Both Anna's account in *Alexiad* XI.6 and the *Gesta Francorum* describe the receipt of alarming news from the expedition. The Latin text can be consulted directly in William Turpin's [annotated edition, 9.27.2](https://dcc.dickinson.edu/gesta-francorum/9-27-2).
+
+The interpretive difficulty is that the eventual survival of the expedition does not establish what Alexios could reasonably have known when he made his decision. News conveyed across considerable distances was incomplete, and the consequences of committing imperial forces to a failed relief effort might extend far beyond the fate of Antioch.
+
+This is not a defense of every decision made by the emperor. It is a distinction between the quality of a decision at the time and its consequences as subsequently understood. A successful rescue was desirable to the expedition. But a rescue attempt also had to be considered within the emperor's wider responsibilities. The two sets of interests were related without being identical.
+
+Conversely, those who endured the siege had reason to judge imperial assistance by whether it actually reached them. A detailed explanation of the constraints on Alexios would not necessarily satisfy someone whose political commitments were based on the expectation of receiving help. The breach of trust, whether or not the underlying action amounted to a culpable breach of a promise, could have material consequences.
+
+In *Victory in the East* (1994), [John France's chapter on divisions](https://doi.org/10.1017/CBO9780511562426.010) emphasizes the continued force of earlier commitments among the princes and the subsequent dispute over Antioch. Savvas Neocleous, in [The Memory of Philomelium in First Crusade Narratives](https://doi.org/10.3989/aem.2025.55.2.1467) (2025), challenges explanations that place the decisive change in western opinion at the withdrawal itself. He argues that the apparent failure of the subsequent embassy to obtain a response from Alexios played a more important role in the later remembrance of the affair.
+
+The difference between these approaches is worth taking seriously. If hostility developed primarily through news of a military withdrawal, the main explanation lies in expectations of battlefield cooperation. If the failure of subsequent diplomacy transformed the meaning of the withdrawal, then the recognition and communication of political obligations became at least as important as the original military event.
+
+A historical account cannot simply read the eventual accusation back into the minds of all participants at the earlier moment. The existence of an accusation in a later source establishes that it was available to that author. Its earlier distribution, acceptance and influence require other evidence.
+
+Neocleous also questions claims of a majority supporting Bohemond at the November 1098 council, drawing attention to narratives in which leading princes continued to recognize the imperial claim. This does not deny the eventual creation of the principality. It challenges a linear interpretation in which that outcome had already become inevitable months before.
+
+## From Antioch to Devol: an agreement that did not govern the ground
+
+The *Alexiad* is especially illuminating because it does not conclude its treatment of the Normans with the arrival of the Crusade in Jerusalem. Bohemond's later conflict with Alexios and the Treaty of Devol in 1108 provide an opportunity to compare the contested commitments of 1097 with a much more elaborated political settlement.
+
+In [Book XIII of the *Alexiad*](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad13.asp), the agreement is represented in substantial detail. It includes personal allegiance, territorial arrangements and the appointment of the patriarch of Antioch. Its provisions reveal how closely civil government and ecclesiastical jurisdiction were intertwined in the dispute.
+
+The specificity of these provisions is significant even though it did not guarantee their implementation. An agreement can define who is to exercise authority, what lands are included and how subordinate officeholders are to be bound, yet leave the parties without sufficient means to bring the arrangement into effect. Tancred's continued authority at Antioch illustrates the difference. A settlement accepted by Bohemond did not automatically establish the emperor's control over the men and institutions administering the principality.
+
+[Ralph-Johannes Lilie's study of Byzantine relations with the crusader states](https://doi.org/10.1093/acprof:oso/9780198204077.003.0002) emphasizes the particular strategic importance of Antioch among the new Latin powers. The political geography of the region explains why the imperial court could distinguish its relations with Antioch from those with Jerusalem or Edessa. The Latin East was not a single foreign state against which Constantinople could negotiate a uniform policy.
+
+It is also misleading to project the existence of the later principalities backward onto every stage of the expedition. Their emergence reflected contingent political settlements, local relationships and competition among leaders. The possession of an urban center could become the foundation of a principality, but acquiring such a center did not itself create all the institutions necessary to sustain it.
+
+Devol thus supplies a sobering epilogue to the original oaths. More precise language could reduce interpretive ambiguity without overcoming the political problem of enforcement.
+
+## Religion, language and the historian's distance
+
+Anna's treatment of western Christians belongs to a literary tradition in which classical ethnonyms, moral characterizations and the political vocabulary of the Roman Empire coexist. She uses inherited categories for contemporary populations. Translating those names directly into modern national identities would obscure rather than clarify their meaning.
+
+Nor is the distance between Anna and the anonymous Latin author simply one of religion. Each represents the suffering and conduct of others within a narrative of obligation and moral judgment. Neither author needs to have fabricated the broad events for the structure of the narrative to favor one political interpretation.
+
+William Turpin's [introduction to the annotated *Gesta Francorum*](https://dcc.dickinson.edu/gesta-francorum/intro/introduction) explains the probable association of the anonymous writer with Bohemond's following and his later participation with Raymond's army. The text's proximity to the events is valuable, but it does not give its author access to every negotiation in Constantinople. Similarly, Anna's proximity to the imperial family gives her account a distinctive institutional perspective without establishing that all its speeches are direct recollections.
+
+The political vocabulary itself deserves attention. If a western author describes a gesture as humiliating homage and Anna understands a comparable gesture as recognition of imperial rank, the historian should not silently substitute one category for the other. The meanings attributed to the gesture may be part of the disagreement being investigated.
+
+The relative silence of both traditions about some of the populations affected by their enterprises is equally important. Antioch was inhabited and governed before it became a point of contention between Alexios and Bohemond. Its people were not passive components of a territory waiting to be distributed. The Byzantine and Latin accounts consulted here make the political conflict visible but cannot provide a complete history of the city's religious communities, local elites or everyday life. A wider history must consult Armenian, Syriac and Arabic evidence rather than treating their absence from the central narrative as absence from the historical process.
+
+## What the two cities reveal
+
+Nicaea and Antioch do not demonstrate that cooperation was impossible, nor that mutual Christian affiliation guaranteed it. They reveal how a coalition can achieve substantial common objectives while leaving the disposition of those achievements unsettled.
+
+The distinctive value of the *Alexiad* is that it makes visible the problem faced by an established government whose assistance helped bring into existence new political powers. The distinctive value of the *Gesta* is that it helps recover the expectations of the expeditionary participants, expectations not fully represented by the imperial understanding of restitution.
+
+Reading each against the other is more productive than deciding in advance which deserves the reader's sympathy. The question of whether particular actors fulfilled their promises remains important, but so does the deeper question of whether those promises created an arrangement that could withstand disagreement over their interpretation.
+
+At Nicaea, military cooperation, negotiated surrender and imperial administration could be brought together. At Antioch they separated. Devol attempted to join them again by specifying territorial and institutional obligations, but political authority remained dependent on acceptance and enforcement.
+
+The First Crusade through Anna's eyes is consequently more than a Byzantine commentary on an expedition celebrated elsewhere. It is a history of the difficulty of combining external military assistance with the preservation of existing political authority. It demonstrates the fragility of agreements whose participants can agree about an immediate objective while disagreeing about the order that should follow its achievement.
+
+## Sources and further reading
+
+- Anna Komnene, *Alexiad*, trans. Elizabeth A. Dawes (1928), [Book X](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad10.asp), [Book XI](https://sourcebooks.fordham.edu/basis/annacomnena-alexiad11.asp), [Book XIII](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad13.asp). The book and section references above follow this translation.
+- Anonymous, *Gesta Francorum et aliorum Hierosolimitanorum*, selections translated by August C. Krey, [Fordham Medieval Sourcebook](https://sourcebooks.web.fordham.edu/source/gesta-cde.asp), especially selections 4–8 and 12. For the annotated Latin text, see William Turpin, ed., [Dickinson College Commentaries](https://dcc.dickinson.edu/gesta-francorum/intro/introduction) (2025).
+- Bernold of Constance, *Chronicon*, entry for 1095, ed. I. S. Robinson (2003), p. 520, [Latin excerpt](https://saraceni.uni-koeln.de/wiki/Bernoldi_Chronicon_0022).
+- Urban II, letter to the faithful in Flanders, December 1095, in [Fordham's collection of Clermont texts](https://sourcebooks.fordham.edu/source/urban2-5vers.asp), selection 6.
+- Peter Frankopan, *The First Crusade: The Call from the East* (2012); see Jonathan Harris's [review](https://doi.org/10.1093/ehr/ceu050), *English Historical Review* 129 (2014), 419–421.
+- John France, *Victory in the East: A Military History of the First Crusade* (1994), [chapter 10, Divisions](https://doi.org/10.1017/CBO9780511562426.010), pp. 297–324.
+- Savvas Neocleous, [The Memory of Philomelium in First Crusade Narratives](https://doi.org/10.3989/aem.2025.55.2.1467), *Anuario de Estudios Medievales* 55, no. 2 (2025).
+- Ralph-Johannes Lilie, *Byzantium and the Crusader States 1096–1204* (1994), [chapter 2](https://doi.org/10.1093/acprof:oso/9780198204077.003.0002), pp. 61–95.
+
+Related essays: [Anna Komnene as historian](/blog/anna-komnene-historian/) and [Dyrrhachium in the Alexiad](/blog/anna-komnene-dyrrhachium/).
