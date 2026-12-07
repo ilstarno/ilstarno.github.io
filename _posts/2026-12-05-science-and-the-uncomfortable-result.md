@@ -7,28 +7,138 @@ topic: "Science"
 archive_order: 42
 ---
 
-An experiment becomes particularly valuable when it can distinguish between explanations that would otherwise produce the same attractive demonstration. This is a stronger standard than asking whether an experiment confirms an expectation.
+In November 1887, Albert Michelson and Edward Morley published an experiment whose most interesting feature was what the apparatus had failed to reveal. Their optical instrument had been designed to detect a consequence of the Earth's motion through a stationary luminiferous ether. The predicted displacement of the interference pattern was about four-tenths of a fringe under their stated assumptions. The observed displacement was much smaller.
 
-## Two explanations for one result
+The difficulty was not that they had obtained an untidy set of numbers. The difficulty was that a quantitative expectation had survived the design of an elaborate experiment but not its confrontation with the observations. Their paper is worth reading because it exposes the distance between these two achievements: constructing an instrument capable of testing an idea, and establishing what its measurements permit one to conclude.
 
-Suppose a parser processes a document in half the time after a change. One explanation is that the parsing algorithm improved. Another is that the new implementation reused cached data while the old implementation read from storage. Both explanations are consistent with the observed timing.
+A century later, an engineer comparing two implementations of a document parser faces a structurally similar problem. The scale and consequences are different, but the result still depends on an explanation of what an instrument measures. A faster run might establish a better algorithm, a favorable memory state, a different amount of work, or some combination of these. Until the experiment separates those possibilities, the most impressive number may be its least informative feature.
 
-To distinguish them, compare cold and warm runs separately, control the input and verify that both implementations perform equivalent work. If the advantage disappears in cold runs, that is not automatically a failed optimization. It is evidence that the original explanation was incomplete.
+The value of an uncomfortable result lies in its capacity to discriminate between explanations. An experiment that cannot disappoint its author cannot do much to distinguish a theory from its competitors.
 
-A benchmark should specify in advance which observations would contradict its claim. Otherwise, an unexpected result can always be explained away after the event.
+## What Michelson and Morley actually established
+
+The [1887 paper](https://doi.org/10.2475/ajs.s3-34.203.333), especially its discussion of the observations on pages 340–341, is more interesting than the familiar textbook summary of an experiment that disproved the ether.
+
+A beam of light was divided and sent along different optical paths. After reflection, the returning beams could interfere. Changes in the relative travel times would manifest themselves in changes in the interference pattern. Rotating the apparatus exchanged the orientations of the paths relative to the hypothesized motion. This arrangement allowed a very small effect to be inferred from a pattern rather than requiring a direct measurement of the travel time of a single beam.
+
+The authors estimated a displacement of 0.4 fringe from the Earth's orbital motion in the model under consideration. They judged the actual displacement to be below one twentieth of that prediction, and probably below one fortieth. These were their estimates of the observed effect, not a confidence interval in the modern statistical sense.
+
+The quantitative reasoning is important. In their model the displacement varies with the square of the relative velocity. Reducing the predicted displacement by a factor of forty would therefore reduce the inferred velocity by approximately the square root of forty, not by forty. An experiment can place a useful limit on a proposed mechanism even when the quantity being sought cannot be resolved precisely.
+
+The result did not logically eliminate every imaginable theory involving an ether. Alternative accounts could alter assumptions about the interaction between matter and the medium or the behavior of measuring instruments. The [American Physical Society's historical account](https://www.aps.org/apsnews/2007/11/november-1887-michelson-uminiferous-ether) discusses the contraction proposals associated with FitzGerald and Lorentz. A particular failed prediction can motivate the revision of an auxiliary assumption rather than the immediate abandonment of an entire theoretical framework.
+
+That possibility is not a defect of scientific reasoning. Experiments necessarily involve more than the hypothesis they are designed to test. The optical model, the apparatus, the environmental conditions and the interpretation of the observations enter together. The decisive issue is whether a revised explanation has independent consequences that can themselves be investigated.
+
+An adjustment which merely accommodates an existing result and one which predicts a new, previously unobserved phenomenon have different evidential standing. The latter exposes the revised theory to additional risk. The former may be necessary, but it has not yet earned the same confidence.
+
+## When the anomaly belongs to the instrument
+
+In September 2011 the OPERA collaboration reported an apparent excess in the velocity of neutrinos traveling from CERN to the underground laboratory at Gran Sasso. The distance was about 730 kilometres. The discrepancy was small relative to the flight time but large relative to the estimated timing uncertainty. If interpreted as a property of the neutrinos, it would have had profound implications for physics.
+
+The announcement and its successive corrections are preserved in [CERN's account of the measurement](https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/). The sequence matters more than the familiar anecdote about a cable.
+
+The measurement required two geographically separated systems to agree about the time of departure and arrival. The observations depended on geodesy, synchronization, transmission delays and detector electronics. Repeating the event measurement could improve precision without necessarily revealing a persistent offset in that chain.
+
+In November 2011 a specially structured beam provided a check on the association between detected events and the originating pulses. That experiment did not remove the anomaly. By February 2012, however, two possible instrumental effects had been identified: one concerning the timing oscillator, the other the optical connection carrying the external clock signal. Their possible contributions had opposite signs.
+
+In March the ICARUS experiment, using independent timing, reported a result compatible with the speed of light. In June CERN announced the agreement of four experiments on a result consistent with that limit. The later [OPERA analysis of the dedicated 2012 measurements](https://arxiv.org/abs/1212.1276) reported an arrival-time difference for muon neutrinos of 0.6 nanoseconds, with statistical uncertainty of 0.4 nanoseconds and systematic uncertainty of 3.0 nanoseconds.
+
+This history illustrates the distinction between precision and validity. A persistent timing offset will remain in the average of many observations. Collecting more events improves the estimate of the biased quantity. A second instrument, with a different error structure, can be much more informative than another million observations made with the first.
+
+A negative result therefore need not belong to the original theory. It can belong to the theory of the instrument. The original anomaly deserved examination because the measurement appeared to be incompatible with established physics. The subsequent work deserved equal attention because it tested the possibility that the apparent incompatibility had arisen in the measurement chain.
+
+There is a danger in both directions. Treating every anomaly as revolutionary is not justified; dismissing every anomaly because established theory is successful is equally unsatisfactory. The useful response is to identify measurements that would behave differently under the competing explanations.
+
+## Three quantities which must not be confused
+
+Suppose an engineering experiment estimates the reduction in processing time introduced by a new implementation. There are at least three different questions. Is the measured change distinguishable from ordinary variability? Is it large enough to matter? Is the improvement attributable to the mechanism proposed by the author?
+
+A statistical test can help with the first question. A declared engineering tolerance can help with the second. A controlled design, including measurements of intermediate quantities, can help with the third. No one of these answers automatically supplies the others.
+
+The [American Statistical Association's 2016 statement](https://doi.org/10.1080/00031305.2016.1154108) makes a particularly relevant distinction between the magnitude of an effect and the statistical evidence against a specified model. Its subsequent [2021 task force statement](https://magazine.amstat.org/blog/2021/08/01/task-force-statement-p-value/) also makes clear that significance testing has a legitimate place in inference. The problem is not the existence of a threshold; it is making a threshold carry the entire argument.
+
+For a concrete example, imagine that a system must demonstrate performance equivalence within five milliseconds before two implementations can be considered interchangeable. The following are hypothetical estimates and 90% confidence intervals for the difference in latency, expressed as new minus old. They are deliberately constructed examples, not measurements of any deployed system.
+
+| Estimated difference | Interval | Interpretation relative to the declared tolerance |
+| --- | --- | --- |
+| 0 ms | −20 to +20 ms | Too imprecise to establish equivalence |
+| +1 ms | −2 to +4 ms | Supports equivalence within ±5 ms |
+| +8 ms | +6 to +10 ms | Supports a practically important slowdown |
+| +4 ms | +2 to +6 ms | Suggests a slowdown; practical importance remains uncertain |
+
+Under the usual assumptions of the two one-sided tests procedure at the 5% level, a 90% confidence interval entirely within the predeclared equivalence bounds supports equivalence. A confidence interval containing zero but extending well beyond the bounds does not. Daniël Lakens develops this reasoning in his [2017 primer on equivalence tests](https://doi.org/10.1177/1948550617697177).
+
+The tolerance should be derived from a requirement, not selected after the results become available. Five milliseconds might be immaterial in an overnight data transformation and consequential in a repeatedly executed interactive path. An equivalent average can also conceal unacceptable changes in memory usage or tail latency.
+
+The distinction between a small effect and insufficient precision is one of the most useful forms of negative knowledge. It tells us whether the next decision should be to abandon an optimization, collect better evidence, or change the question.
+
+## What does a faster parser prove?
+
+Consider the parser example more closely. A benchmark reports that a new implementation completes the same document in half the elapsed time. Even with perfectly accurate timing, the observation is compatible with several explanations.
+
+The new parser might genuinely execute fewer instructions for the same work. It might avoid allocating temporary objects. It might reuse a decoded representation left by a previous invocation. It might return before resolving some references that the previous implementation resolved eagerly. It might silently accept malformed input that the previous implementation detected.
+
+These are not equivalent engineering achievements. Reusing a decoded representation can be valuable, but its benefit depends on reuse frequency, invalidation rules and memory limits. Deferring work may improve the initial response while transferring latency to subsequent operations. Omitting work required by the contract is a correctness defect, not an optimization.
+
+A useful experimental design separates the mechanisms before comparing outcomes.
+
+| Proposed explanation | Discriminating observation |
+| --- | --- |
+| More efficient parsing | Same validated output; reduced work on cold and warm inputs |
+| Reuse of decoded state | Improvement concentrated in runs with reusable state |
+| Deferred processing | Initial latency falls; subsequent materialization carries additional cost |
+| Different validation semantics | Implementations disagree on malformed or adversarial fixtures |
+
+The comparison needs a definition of equivalent results. For a parser that definition includes more than the number of records produced. It may include error behavior, ordering guarantees, duplicate handling and the interpretation of unusual encodings. Otherwise the benchmark risks comparing two different contracts under the same name.
+
+Even after correctness is established, the unit of repetition matters. A thousand iterations in one process are not equivalent to a thousand independent process starts. Shared allocator state, runtime compilation, operating-system caches and thermal conditions may induce dependence between observations. Kalibera and Jones's [work on rigorous benchmarking](https://doi.org/10.1145/2491894.2464160) addresses variability at multiple levels of experimental execution. Its implications extend beyond managed runtimes: uncertainty must be estimated at the level where it arises.
+
+One possible design alternates implementation order across independent sessions, randomizes the input order within each session, distinguishes warmed and newly initialized state, and records both output equivalence and resource consumption. In a storage-backed workload, a cold process alone does not guarantee cold filesystem caches. The condition must be described in terms of what was actually controlled.
+
+There is also a practical limit to the precision worth pursuing. If a migration requires a minimum improvement of twenty percent to justify the disruption, the experiment need not resolve a difference of a tenth of a percent. It needs enough precision to distinguish the viable decision from the nonviable one. This is a better allocation of engineering effort than collecting repetitions until a preferred statistic crosses a threshold.
 
 ## The median can hide the user
 
-Consider 100 requests: 99 take 10 ms and one takes 2,000 ms. The median is 10 ms, while the mean is 29.9 ms. Neither statistic alone describes the experience of the unlucky request.
+The original attraction of a benchmark average is understandable. A single number is easy to compare. But the distribution of the work may determine whether a change is useful.
 
-A performance report should choose statistics according to the question being asked. Typical throughput, interactive responsiveness and worst-case resource consumption are distinct concerns. Instrumentation itself may alter timing and memory behavior, so its cost should also be considered.
+Consider one hundred hypothetical requests. Ninety-nine complete in 10 milliseconds; one completes in 2,000 milliseconds. The median is 10 milliseconds, and the arithmetic mean is 29.9 milliseconds. With the nearest-rank convention the 99th percentile is also 10 milliseconds; the maximum is 2,000 milliseconds. Other quantile estimators can produce different values for the 99th percentile at this sample size.
 
-## From engineering to public reasoning
+Now consider a second implementation in which all one hundred requests finish in 30 milliseconds. Its median is worse and its mean is slightly worse, but it eliminates the two-second stall in the constructed workload. The choice between the implementations depends on whether the application values typical responsiveness, predictable response, aggregate work or a hard deadline.
 
-The same distinction between observation and explanation matters outside software. If an economic indicator improves after a policy change, the temporal sequence is evidence of sequence, not sufficient evidence of causation. Other policies, demographic changes and external economic conditions may also contribute.
+A further distinction emerges when one user operation requires many component requests. If each request independently has a one percent chance of encountering a long delay, the probability that at least one of one hundred requests encounters that delay is:
 
-Controlled experiments are not always possible. Historical and observational evidence can still support useful conclusions when competing explanations are examined and uncertainty is acknowledged.
+`1 − 0.99^100 ≈ 63.4%`
 
-The intellectual value of a negative result is that it can reduce the space of plausible explanations. A culture that rewards only successful demonstrations loses precisely that information.
+If all the component requests must finish before the user sees a result, a rare component event can become a common user experience. This is a simple probability model, not a measured service distribution. Correlations between requests, shared resources, timeouts, retries and partial results can change the actual probability substantially.
 
-Further reading: [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/).
+Dean and Barroso examine the architectural importance of latency tails in [The Tail at Scale](https://research.google/pubs/the-tail-at-scale/). The implication for experimental design is that measurement boundaries should follow the operation whose quality is being evaluated. An efficient internal function is not necessarily an efficient interaction.
+
+A benchmark which initially appears disappointing may reveal a much more valuable improvement than the intended one: reduced variability, fewer severe stalls, or a better bound on resource consumption. Such conclusions should come from the observed distribution and the relevant contract, not from choosing a new headline metric simply because the original metric failed to improve.
+
+## Exploration is not confirmation
+
+Experiments often generate questions that were not anticipated when the work began. That is a strength of empirical investigation. A trace may reveal an unexpected allocation pattern or a surprising dependence on document structure. A histogram may expose two distinct populations of latency. In historical research, an overlooked document may change the interpretation of a chronology.
+
+The difficulty begins when a pattern discovered in the observations is subsequently presented as if the same observations had independently tested a prediction about that pattern.
+
+Nosek and colleagues discuss the distinction in their [2018 paper on preregistration](https://doi.org/10.1073/pnas.1708274114). Specifying an analysis in advance can help preserve the difference between prediction and retrospective explanation. This does not mean that exploration should be suppressed or that every investigation must follow an immutable protocol.
+
+An engineering investigation can keep a simple distinction between the initial performance claim, changes made after inspecting results, and tests on new inputs. Suppose that a parser improves only for documents with deeply nested arrays. That observation can motivate an explanation involving allocation or traversal. A new collection of documents designed to vary nesting depth independently of size can test that explanation. The discovery dataset has done useful work; the second collection does different work.
+
+There are limits to rigid advance planning. Instrumentation defects must be corrected, invalid test inputs replaced, and ambiguous requirements clarified. A protocol that cannot change when an assumption is found to be false is not necessarily rigorous. The essential requirement is that the change remains visible and that the strength of the resulting inference reflects the evidence actually obtained.
+
+The distinction has an institutional dimension. If a team celebrates only the final passing benchmark, it creates an incentive to discard the evidence explaining earlier failures. Preserving those observations is useful because the next engineer may encounter the same conditions after a change in workload, dependency or deployment environment.
+
+## What another investigator needs
+
+Re-running an analysis and independently repeating an investigation are separate achievements. The [National Academies' 2019 report on reproducibility and replicability](https://www.nationalacademies.org/read/25303/chapter/3) distinguishes computational reproduction using existing materials from replication using newly collected data. Agreement across different contexts is a further question.
+
+In software, a deterministic fixture and its expected output can make an exact calculation reproducible. They cannot establish that the fixture represents a production distribution. An independent run on another machine may test portability; it may not test whether the input corpus was representative. A production observation may reveal an operational effect without identifying its cause.
+
+A durable evidence record should therefore preserve the claim, input conditions, version of the implementation, method of measurement, exclusions and the results that would contradict the claim. It should also preserve enough information to identify what was not measured. This is especially valuable when confidentiality prevents releasing the original input data. A synthetic fixture can expose the mechanism without revealing customer records, but its relationship to the original workload must remain explicit.
+
+In public reasoning the corresponding distinction is between an observed change and the intervention to which it is attributed. An indicator moving after a policy decision can be consistent with that decision having an effect, but the relevant causal comparison concerns what would have happened without it. Historical evidence, observational studies and comparisons between institutions can contribute to that judgment even when controlled experiments are unavailable. Their value depends on the plausibility of the alternative explanations and the quality of the comparisons, not on pretending that history was a laboratory experiment.
+
+Michelson and Morley's experiment and the OPERA anomaly illustrate opposite sides of a common problem. In the first, a predicted effect remained elusive despite an instrument designed to detect it. In the second, an unexpected effect appeared until scrutiny of the measurement chain and independent observations changed the interpretation. Neither story is adequately described as a victory of skepticism over belief. Both involved the patient construction of observations capable of separating competing accounts.
+
+A useful experiment is not necessarily one that confirms the proposed explanation. It is one that leaves fewer serious explanations standing than before. The most expensive failure in research or engineering is not an unsuccessful experiment. It is an experiment whose apparent success teaches us nothing about why it succeeded.
