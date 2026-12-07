@@ -7,21 +7,15 @@ topic: "Science"
 archive_order: 48
 ---
 
-Europe's renewable electricity share describes a significant change in its generating system. It does not, by itself, describe the service purchased by an industrial customer. A factory needs electricity at particular times, at sufficient power and at an economically sustainable total cost.
+A country can generate as much electricity as it consumes over a year and still depend on its neighbours during a particular winter evening. It can also have an abundant supply of inexpensive electricity in the afternoon and struggle to connect a new industrial facility. These are not contradictions. They are consequences of measuring a system that must continuously coordinate production and consumption by means of statistics that aggregate energy across time and space.
+
+Europe's growing renewable electricity share represents a substantial industrial and environmental transformation. Understanding the achievement requires understanding its limits as a statistical measure. A factory buys more than an annual quantity of energy: it depends on the availability of power at particular times and at a particular location. An electricity system capable of supporting a competitive industrial economy has to deliver that service while reducing emissions and managing its exposure to imported fuels.
 
 ## What the statistics establish
 
-Eurostat's January 2026 release records the following renewable shares of EU gross electricity consumption.
+[Eurostat's January 2026 release](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260114-1) records an increase of 31.6 percentage points in the renewable share of gross electricity consumption between 2004 and 2024: 12.7 in the first decade and 18.9 in the second.
 
-| Year | Share |
-|---|---:|
-| 2004 | 15.9% |
-| 2014 | 28.6% |
-| 2024 | 47.5% |
-
-The increase over twenty years is 31.6 percentage points: 12.7 in the first decade and 18.9 in the second.
-
-Eurostat's March 2026 release measures electricity generated within the EU, a different denominator. It reports 47.3% renewable generation in 2025 against 47.2% in 2024, with solar generation rising 24.6% and hydro falling 11.8%.
+[Eurostat's March 2026 release](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260319-2) measures electricity generated within the EU, a different denominator. It reports 47.3% renewable generation in 2025 against 47.2% in 2024, with solar generation rising 24.6% and hydro falling 11.8%.
 
 These figures should not be combined into a single continuous series. Consumption and domestic generation describe different quantities, while changes within the renewable mix can be substantial even when the aggregate share moves little.
 
@@ -32,9 +26,15 @@ Eurostat's 13 July 2026 extraction of its renewable energy statistics subsequent
 | 2004 | 15.9% |
 | 2014 | 28.6% |
 | 2024 | 47.5% |
-| 2025 | 49.9% |
+| 2025 (provisional) | 49.9% |
 
 The increase in the last year is 2.4 percentage points. A percentage point change is not the same as a percentage change in the amount of renewable electricity produced. If total consumption changes, the numerator can grow faster or slower than the share suggests. Neither does a higher share establish that fossil generation declined by an identical quantity: nuclear output, imports, exports and total demand can all change.
+
+The methodology introduces another difference that matters even in a country with balanced international trade. In the renewable consumption indicator, wind and hydro generation are statistically normalised to reduce the influence of variations in weather. Electricity produced from previously pumped water is excluded from renewable hydro generation. Under the current renewable energy directive, electricity assigned to renewable fuels of non-biological origin is accounted for in the sector in which those fuels are ultimately consumed rather than counted twice. These conventions make the consumption indicator useful for monitoring policy progress, but they also mean that it is not an hourly inventory of physical electricity flows.
+
+Consider a simplified national electricity balance before any normalisation or other regulatory adjustments. Domestic generation is 100 units, of which 60 are renewable. Net exports are 20 units. The domestic generation share is 60%, while the ratio of renewable generation to domestic consumption is 60 divided by 80, or 75%. This does not identify which electricity was exported or establish that exactly 75% of the energy received by each consumer came from renewable plants. Both ratios describe aggregates constructed for different purposes.
+
+The renewable consumption indicator can even exceed 100% in a net-exporting country. That possibility, explicitly explained by Eurostat, is not a violation of conservation of energy. It results from comparing a production numerator with a consumption denominator.
 
 ## The industrial service
 
@@ -59,6 +59,60 @@ A daily example does not establish a seasonal storage requirement. The latter de
 
 There is also a spatial counterpart to the temporal problem. A generating unit can produce electricity at a time when a factory needs it and still be unable to deliver the required power because of network constraints. A transmission corridor, distribution transformer or local connection can become the binding limit. The IEA's [Electricity 2026 grid analysis](https://www.iea.org/reports/electricity-2026/grids) describes the mismatch between the development times of networks and those of new generation and large loads. Faster installation of generating equipment does not automatically accelerate the construction of the infrastructure through which its output is delivered.
 
+## What the annual average conceals
+
+The temporal problem becomes more apparent when the duration of an interruption varies. Suppose a lossless store can deliver 40 MWh at 10 MW and begins fully charged. In a four-hour interruption of a constant 10 MW supply, it can theoretically cover the entire deficit. If the same interruption lasts sixteen hours, the demand during the interruption is 160 MWh and the store covers only the first quarter of that energy requirement. Increasing the power rating without increasing usable energy does not resolve the latter problem.
+
+A useful distinction is between the ability to respond quickly and the ability to sustain the response. A device capable of delivering electricity almost immediately may be valuable for stabilising the system after a disturbance. That characteristic alone says little about its ability to supply a prolonged deficit. The same physical resource may offer both services, but their specifications are different.
+
+The balance between renewable generation and industrial demand can be described through residual load: demand remaining after the output of selected generating sources has been subtracted. The residual may be positive, requiring additional generation, imports, storage discharge or lower consumption. It may also be negative, creating opportunities for exports, charging, additional flexible consumption or curtailment.
+
+Two generating portfolios with identical annual output can produce very different residual loads. The relevant information is not simply their average production or even the highest hourly deficit. It includes the chronology of consecutive deficits, the rate at which the residual changes and whether neighbouring regions experience similar conditions.
+
+A reservoir with a useful seasonal energy inventory, a battery designed for frequent short cycles and an industrial process able to defer production are therefore not interchangeable. Their relative contribution depends on when the system needs assistance. Assessing one by the technical characteristics of another obscures the actual engineering problem.
+
+## Reliability is a distribution, not an average
+
+ENTSO-E's [European Resource Adequacy Assessment, 2025 edition](https://www.entsoe.eu/eraa/2025/) examines future electricity supply adequacy by simulating multiple possible conditions rather than assuming that the average year is representative of all years. Among its indicators are the expected duration of insufficient supply and the expected quantity of electricity not served. These measures illuminate different properties of the same system.
+
+To see the distinction, consider two hypothetical systems, each with four equally weighted annual scenarios. In this example, no demand goes unserved in the first three scenarios.
+
+| Scenario | A: deficit hours | A: unserved MWh | B: deficit hours | B: unserved MWh |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 0 | 0 | 0 | 0 |
+| 2 | 0 | 0 | 0 | 0 |
+| 3 | 0 | 0 | 0 | 0 |
+| 4 | 4 | 8 | 4 | 40 |
+| Expected annual value | 1 | 2 | 1 | 10 |
+
+Both systems have a loss of load expectation of one hour per year in this deliberately small model. System B, however, has five times the expected unserved energy of A. The duration metric cannot reveal the depth of the shortfall by itself.
+
+Nor does the average mean that customers should expect one hour of interruption in every calendar year. In the constructed example, all of the shortage is concentrated in one possible outcome. Actual adequacy studies have to account for correlated weather, available generation, plant outages, network constraints and uncertain demand. Their estimates cannot be interpreted as guarantees concerning the precise timing or location of an interruption.
+
+Adequacy at the level of a bidding zone is also different from the reliability of an individual factory's connection. Local equipment failures, protection arrangements and distribution network conditions may interrupt a facility even when the wider electricity market has sufficient resources. A manufacturer whose production process requires continuous power may need its own resilience measures. National generation capacity is only one element of that assessment.
+
+The 2025 European assessment warns of a possible loss of economically viable thermal capacity and the risk of insufficient replacement resources. Its conclusion concerns the combination of assumed future demand, investment decisions and technical availability. It is not a forecast of inevitable interruptions. The authors specifically caution that assumptions and modelling methods change between editions. A comparison of headline results without examining these changes can confuse a change in methodology with a change in the physical system.
+
+## The geographical value of interconnection
+
+An integrated electricity market can reduce the need for each country to maintain resources against every contingency independently. When production and demand differ across regions, trade allows a surplus in one region to support a deficit elsewhere. But access to that surplus depends on physical transmission capability and on the operating constraints of the wider system.
+
+Consider two regions, each with a 10 MW load and a 5 MW transfer limit between them. For simplicity, ignore losses and all other network constraints.
+
+| Condition | Generation in A | Generation in B | Transfer from A to B | Remaining deficit in B |
+| --- | ---: | ---: | ---: | ---: |
+| Complementary output | 15 MW | 5 MW | 5 MW | 0 MW |
+| Insufficient transfer capacity | 18 MW | 2 MW | 5 MW | 3 MW |
+| Common shortage | 6 MW | 6 MW | 0 MW | 4 MW |
+
+In the second row, aggregate generation equals aggregate demand, yet the transfer limit leaves unmet demand in B and unused generation in A. In the third, B is not the only region experiencing a shortage: A also has a deficit of 4 MW. A connection cannot supply energy that neither region has available.
+
+Real networks are more complex than this two-region model. In an alternating-current mesh, flows depend on the electrical characteristics and operating state of the network. Commercial schedules are constrained by these physical relationships; they do not simply select the route that a transaction takes. A market region can have substantial generation and still experience internal congestion.
+
+ACER's [2026 assessment of Southeast European electricity markets](https://www.acer.europa.eu/monitoring/MMR/crosszonal-electricity-trade-capacities-2026) provides a documented example of these mechanisms operating together. In its examination of the summer of 2024, the regulator identifies a shortage of resources able to respond as solar output declined during hours of high demand. It also identifies restricted cross-border exchange, partly associated with maintenance, as a constraint on the region's ability to obtain lower-priced electricity elsewhere. The regional price differences persisted beyond the original episode.
+
+The report concerns six EU member states and should not be read as a measurement of every electricity system in Southeast Europe. Its significance is that the observed problem was not attributable to one annual generation ratio. Both local flexibility and effective international exchange mattered. Remedies therefore include operational coordination and more effective use of existing networks as well as physical investment and additional flexible resources.
+
 ## A better comparison of alternatives
 
 The appropriate economic comparison holds the required reliability constant. It includes generation, networks, balancing, storage, imports and dispatchable capacity, alongside fuel exposure and emissions.
@@ -67,8 +121,28 @@ Demand flexibility should also be valued according to the actual industrial proc
 
 An industrial price comparison also needs a consistent definition of the purchased service. Eurostat's [electricity price statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_price_statistics) distinguish consumption bands and the treatment of recoverable taxes. Its [non-household price component dataset](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205_c/default/table) separates supply, network and fiscal components. A comparison of wholesale prices alone therefore cannot establish the relative delivered cost for two factories, particularly if their demand profiles or connection requirements differ.
 
+There is an additional economic complication. The value of a generating unit depends partly on the times at which it produces. When many generators respond to the same weather conditions, their output can coincide with lower wholesale prices. A generator may deliver a large amount of energy yet receive a lower average price for that energy than a resource operating at times of scarcity.
+
+Lion Hirth's 2013 study, [The market value of variable renewables](https://doi.org/10.1016/j.eneco.2013.02.004), examines this mechanism with empirical data and a model of European electricity markets. Its central contribution is the distinction between the quantity of energy generated and the market value of its production profile. The numerical outcomes of the study depend on the technology mix, model assumptions and market conditions of its period. They should not be treated as current projections for every European country.
+
+Low prices during hours of abundant generation can benefit a consumer able to alter its demand. They do not necessarily establish that an inflexible consumer can obtain the same advantage. A contract that prices electricity according to actual consumption times allocates exposure differently from one that provides a stable price irrespective of the hour. Similarly, a producer's ability to finance future investment cannot be inferred from total production alone.
+
+The economic question changes as demand adapts. A process that can consume more electricity during abundant hours increases the usefulness of electricity that might otherwise have been curtailed or exported. The resulting change in demand can also change the market value of generation. A static comparison that fixes both supply and consumption patterns misses this feedback.
+
+An ordinary comparison of generation technologies through levelised cost estimates can reveal important differences in the lifetime resource requirements of individual installations. But even consistent project-level estimates do not necessarily answer which combination of resources provides the desired system reliability. A portfolio with additional firm resources may need less storage, transmission or redundant generating capacity; a portfolio with cheaper variable generation may reduce dependence on conventional fuels. Both effects belong in a comparison that holds service and environmental requirements constant.
+
+In their 2018 paper [The role of firm low-carbon electricity resources in deep decarbonization of power generation](https://doi.org/10.1016/j.joule.2018.08.006), Nestor Sepulveda, Jesse Jenkins, Fernando de Sisternes and Richard Lester examine a wide range of modelled pathways. They find that allowing firm low-carbon options often reduces the system cost of stringent decarbonisation. Their result is conditional on modelled resource availability, technology characteristics and other constraints. The authors explicitly note that certain emerging forms of long-duration storage were not included. The study is evidence for preserving technological options, not proof that a particular plant should be built in a particular European location.
+
+Different technology choices may also shift the type of dependence an economy faces. Imported fuel is a recurrent requirement; imported equipment may instead concentrate dependence around construction, maintenance or replacement. These risks cannot be expressed adequately by a single domestic production share. Their significance depends on inventories, supplier alternatives and the time needed to recover from a disruption.
+
 The distinction is not an argument against renewable generation. It is an argument for evaluating the portfolio that delivers the service rather than assigning every responsibility to a single technology. A flexible industrial customer may absorb surplus output that would otherwise have limited value; a continuous process may need a different arrangement. Interconnection can exploit differences in regional weather and demand, while common weather conditions can reduce that benefit. Storage can move energy between hours, but its finite capacity constrains how long it can substitute for generation. Each intervention has a different physical role.
 
-The next stage of European electricity policy should be evaluated not only through the composition of annual generation but through the cost and reliability of the service delivered. Renewable shares establish an important dimension of progress; they cannot establish the entire economic outcome.
+## The service Europe should be able to promise
+
+A credible evaluation of an electricity transition should therefore distinguish at least four questions. Is the system reducing its environmental impact? Does it possess sufficient usable resources during difficult combinations of weather and demand? Can the network carry the required electricity to the places where it will be consumed? Can industrial users obtain a predictable service under commercially viable terms?
+
+There is no reason to expect these dimensions to improve at precisely the same rate. Renewable installations can be commissioned before the infrastructure required to use their full output. A well-connected system can still face a shortage shared by its neighbours. A stable industrial contract can coexist with volatile short-term prices, because the contract and the market serve different purposes. Progress in one dimension is meaningful, but it should not be used as evidence that the others have been resolved.
+
+Europe's electricity statistics record a remarkable change in the way the continent produces energy. The next challenge is to convert that change into a dependable service for households, transport and industry. Measuring the annual share remains worthwhile. Designing institutions and infrastructure around the actual chronology and geography of demand is what makes that share economically consequential.
 
 Sources: [Eurostat, renewable electricity consumption in 2024](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260114-1); [Eurostat, renewable electricity generation in 2025](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260319-2).
