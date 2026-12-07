@@ -7,30 +7,134 @@ topic: "Geopolitics"
 archive_order: 41
 ---
 
-A country can own the infrastructure on which an essential service operates and still lack the ability to maintain that service independently. Ownership describes an asset; sovereignty concerns the choices available when its surrounding dependencies fail.
+A government may own a water treatment plant, employ the people who operate it and determine the rules under which it supplies water. Yet a control unit inside the plant might be replaceable only by a manufacturer whose production is subject to another jurisdiction. If the unit fails, the government has legal authority over an installation that it cannot operate as intended. This is not a paradox of ownership. It is a distinction between authority and the means of exercising it.
 
-## The time dimension of dependence
+The same distinction applies to a factory, a hospital, a payment system or a public archive. The political question raised by interdependence is not whether a country relies on others. Every sophisticated economy does. It is whether that reliance leaves the country with credible alternatives when circumstances change, and whether exercising those alternatives would require sacrifices disproportionate to the decision at stake.
 
-Two imported components may have identical annual purchase costs but radically different strategic importance. One can be replaced within a month. The other requires two years of qualification and redesign.
+The idea of strategic autonomy becomes useful when it addresses this question. It becomes less useful when it is reduced to the percentage of goods produced within a particular border. Geography matters, but so do the architecture of production, the institutions that govern exchange and the time available to respond to an interruption. A foreign supplier may extend the range of choices available to a country; a domestic monopoly may narrow it.
 
-If inventory covers three months and an alternative requires eighteen months, the uncovered interval is fifteen months. That interval provides a more useful starting point for policy than the nationality of the supplier.
+## From mutual benefit to unequal bargaining power
 
-A dependency assessment should therefore consider substitution time, reserves, upstream concentration and the consequences of interruption. Domestic production is one remedy, but shared reserves, alternative suppliers and accelerated qualification may address the same exposure.
+The benefits of specialization are not difficult to understand. A small economy cannot maintain an efficient industry for every component of every machine it uses. Access to a larger market allows specialized firms to serve more customers, and allows those customers to choose from technologies developed in many places. The political case for such exchange, expressed in the postwar trading system, is that governments have something valuable to lose if they destroy their commercial relationships.
 
-## Diversification is not a count of suppliers
+The difficulty is that the benefits of exchange and the costs of losing it need not be evenly distributed. Suppose one party needs a component to keep a service running while its supplier can redirect production to other customers. The buyer may be far more exposed to an interruption, even if the relationship has been mutually profitable for decades. Conversely, a manufacturer dedicated to a single foreign buyer may be unable to find another market without changing its product. Neither party's dependence can be inferred simply by comparing the size of its economy.
 
-Three suppliers relying on the same upstream factory do not provide three independent sources of resilience. Similarly, replacing foreign suppliers with a single domestic producer can exchange political exposure for industrial concentration.
+Henry Farrell and Abraham Newman develop a related but distinct argument in their 2019 article [Weaponized Interdependence](https://doi.org/10.1162/ISEC_a_00351). Their concern is the way certain international networks have evolved around central intermediaries and the capacity of governments with jurisdiction over those intermediaries to use that position for strategic purposes. They distinguish the informational advantages of observing a network from the ability to restrict access to it. Their account also requires institutional conditions that make the exercise of that power possible; centrality alone does not establish coercive capacity.
 
-A useful analysis follows dependencies beyond the first contractual relationship. Which inputs, transport routes, energy sources and technical standards are shared? Which failures would disable several alternatives simultaneously?
+The argument is important because a trading relationship is not always a relationship between just two states. Transactions between entities in separate jurisdictions can depend on infrastructure governed elsewhere. The network can confer influence on a third party that is absent from conventional measures of bilateral trade.
 
-This is especially relevant to software. An institution may own its servers while depending on a proprietary identity system, document format or update service. Replacing the visible application can require replacing an entire chain of supporting systems.
+It would be wrong to conclude that every concentrated network is a political weapon. There are often good reasons for concentration: fixed costs, common technical standards and the usefulness of having many counterparties available through the same system. The ability to restrict access is not evidence that a restriction will be imposed, let alone that it would achieve its intended purpose. Governments also face legal constraints, the interests of their own industries and the possibility that repeated interventions encourage others to construct alternatives.
 
-## The price of retaining a choice
+These qualifications matter for both sides of the debate. Integration is not proof that political conflict has become impossible. Nor does the possibility of coercion establish that every commercial relationship should be dismantled. The interesting question lies between these positions: which features of a relationship determine the consequences of its interruption?
 
-Redundancy appears inefficient when measured only during normal operation. Its value depends on the interruption it can absorb. An investment in resilience should specify the failure it addresses, the duration of protection and the cost of alternative arrangements.
+## A dependency has a duration
 
-This does not make every industrial subsidy defensible. A subsidy that creates production without addressing a consequential dependency may simply transfer resources to a favored industry.
+The annual quantity of imported material is a poor guide to the urgency of replacing it. A frequently purchased input may have an extensive market and require little adaptation. Another input, representing a negligible share of expenditure, may be essential to the operation of a machine and have no approved substitute.
 
-The useful objective of strategic autonomy is not self-sufficiency in every product. It is the ability to maintain essential functions and make consequential decisions without being constrained by a dependency for which no credible substitute exists.
+Consider a service consuming 100 identical units of an input each month. It holds 300 usable units in reserve and depends on a supplier that has ceased deliveries. A second supplier can deliver a qualified replacement from the beginning of month seven. In the absence of other supplies or conservation, the existing stock covers three months. Months four through six remain uncovered. The problem is not the loss of the original contractual relationship in itself; it is the mismatch between the rate at which reserves are exhausted and the time required to restore the function.
 
-Further reading: [OECD, Global value chains](https://www.oecd.org/en/topics/global-value-chains.html).
+This simple calculation can be extended. Imagine an emergency measure that reduces monthly consumption to 60 units, while leaving essential functions intact. The same reserve now lasts five months. A small independent supplier might deliver an additional 20 units each month throughout the interruption. The monthly draw on the reserve is then 40 units, and six months of interrupted primary supply consumes 240 units rather than 600.
+
+| Hypothetical response | Monthly requirement | Continuing deliveries | Reserve needed over six months | Uncovered units with stock of 300 |
+| --- | ---: | ---: | ---: | ---: |
+| No adaptation | 100 | 0 | 600 | 300 |
+| Conservation only | 60 | 0 | 360 | 60 |
+| Independent supplier only | 100 | 20 | 480 | 180 |
+| Both measures | 60 | 20 | 240 | 0 |
+
+The table assumes constant consumption and deliveries, immediately usable stock, and a fully qualified replacement available after six months. It is an arithmetic example, not a description of an actual industry. The value lies in showing why a combination of imperfect measures may cover an interruption that none of them could cover alone.
+
+The implications extend beyond purchasing. A supplier that has signed an agreement but cannot begin delivering until a new safety qualification is completed is not equivalent to a supplier already qualified. An inventory of parts that cannot be installed by available personnel does not confer the same protection as an inventory accompanied by trained staff. A warehouse can be full while an essential service remains exposed.
+
+The time needed for substitution should therefore be understood as a chain of activities: identifying an alternative, verifying its technical suitability, securing access, transporting it, installing or integrating it, and restoring reliable operation. Some activities can proceed simultaneously; others cannot. Policy that shortens this chain can be as valuable as policy that increases stock.
+
+There is also a difference between surviving an interruption and adapting to a permanent change. A reserve can bridge a temporary shortage or provide the time necessary to make a transition. It cannot sustain an indefinitely unavailable input. An industrial policy justified by a permanent change in the structure of production must ultimately explain how new capacity becomes viable, rather than relying on the repeated replenishment of emergency reserves.
+
+## Counting suppliers is not counting independent alternatives
+
+An organization buys from three distributors. All three are legally separate, operate in different cities and appear on different invoices. Their products, however, are made on the same production line. The organization has diversified its contracts, but not the industrial process on which those contracts depend.
+
+Now consider another organization purchasing from two manufacturers whose facilities use different processing techniques and whose transport routes do not overlap. Its supplier list is shorter, but it may be less vulnerable to certain disruptions. The appropriate unit of analysis is the underlying cause of a failure, not the number of corporate names in the procurement system.
+
+The point can be expressed with a simplified capacity example:
+
+| Hypothetical procurement network | Normal monthly supply | Supply after loss of the shared upstream plant |
+| --- | ---: | ---: |
+| Three distributors, all dependent on that plant | 120 | 0 |
+| Two independent production chains, only one using that plant | 120 | 60 |
+
+If essential demand is 50 units, the second arrangement can maintain essential service in this particular scenario. If demand is 100 units, it cannot do so without additional measures. The result says nothing about the probability of the plant failing, or the relative risks of other interruptions. It isolates one mechanism.
+
+Even genuine independence at one stage may conceal common dependencies elsewhere. Separate manufacturers may rely on the same category of specialized equipment, the same feedstock or a common logistics corridor. Two software systems may be written by independent organizations but depend on identical infrastructure for authentication. A useful investigation follows these relationships until the remaining uncertainty is explicit.
+
+Concentration indicators remain valuable screening instruments. They can help identify products whose availability depends disproportionately on a small number of producers. But they cannot, by themselves, reveal spare capacity, contractual priority during shortages, quality compatibility or the extent to which alternatives could respond to additional demand. The most concentrated input may not be the most consequential if its function can be performed another way.
+
+There is a further distinction between a firm and a country. One firm's emergency supplier might be another firm's ordinary supplier. A response that is realistic for one buyer is not necessarily scalable to an entire industrial sector. If every purchaser assumes it can draw on the same unused capacity at the same moment, the sum of the contingency plans can exceed what the industry can deliver. Strategic assessments must account for competing claims on alternatives, not just their existence.
+
+## Minerals and the stages of industrial capacity
+
+The distinction between an input and a functioning supply chain is particularly visible in critical minerals. Having access to a mineral deposit is not equivalent to having the chemical processing capacity to turn its output into a material appropriate for a battery, magnet or other manufactured component. Different forms of the same element may have different industrial uses. Processing, purification and manufacturing knowledge can therefore be consequential independently of the location of extraction.
+
+The International Energy Agency's [Global Critical Minerals Outlook 2026, executive summary](https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary) reports that the mean share of the leading refining country, excluding rare earths, reached 72 percent in 2025, compared with 70 percent in 2023. This is a concentration indicator for the minerals in its analysis, not the import dependence of a particular country. Rare earth refining moved in the opposite direction, illustrating why aggregated measures should not be substituted for individual assessments.
+
+An especially interesting feature of the agency's [2025 outlook](https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals) is its adaptation of the N-1 assessment to mineral supply. In its 2035 scenario it compares output and consumption after removing the largest producing country from both sides of the global balance. For graphite and rare earth elements, the remaining supply would satisfy only about 35–40 percent of remaining demand under the specified assumptions. This is not a prediction of an embargo. It is an assessment of the structure of a possible future market under a particular disruption.
+
+Removing consumption as well as output matters. A country that produces an essential material may also consume a substantial amount itself. A hypothetical global calculation that removed its production but retained all of its domestic demand would answer a different question. A regional exposure study would require still another calculation, including access to suppliers and the demands of other buyers. The usefulness of a model depends on clarity about which of these questions it answers.
+
+The [European Critical Raw Materials Act, Regulation (EU) 2024/1252](https://eur-lex.europa.eu/eli/reg/2024/1252/oj), illustrates how policymakers can address distinct stages rather than treat mining as the entire problem. Article 5 sets 2030 benchmarks covering extraction, processing and recycling as well as diversification of external sourcing. These are objectives for developing and diversifying capacity, not evidence that the objectives have been achieved.
+
+The distinction has practical consequences for industrial policy. Financing extraction without creating a viable route to processing may leave the material dependent on an external bottleneck. Supporting processing without securing appropriate feedstock may merely move the bottleneck in the other direction. Recycling can reduce the need for primary material, but the quantity and composition of material available to recycle depend in part on the products already in use and the time at which they are retired.
+
+An industry cannot be made autonomous simply by drawing its entire production chain inside a national boundary on a map. The chain must work as an industrial system. Its personnel, energy, infrastructure and equipment must remain available at the necessary scale. That is a more demanding test than announcing a new facility.
+
+## Shared reserves and the ability to act
+
+The international oil stockholding system supplies a useful counterexample to the idea that resilience always requires domestic production. Under the International Energy Agency's [emergency response arrangements](https://www.iea.org/about/oil-security-and-emergency-response), net-importing members are required to maintain reserves corresponding to at least ninety days of net oil imports. The agency describes arrangements under which qualifying stocks can even be held abroad with bilateral guarantees of access.
+
+The obligation is calculated in relation to net imports, rather than all domestic consumption. It would therefore be inaccurate to describe it as a guarantee that every member could meet all of its oil needs for ninety days after every conceivable disruption. The type and location of stocks, refinery compatibility, transport and the nature of the interruption matter. The underlying institutional achievement is the creation of a commitment to maintain a buffer and a mechanism through which countries can respond collectively.
+
+A common reserve raises problems of its own. Participants must agree on release rules and on the responsibility for maintaining capacity during ordinary conditions. If each assumes that others will provide protection, collective arrangements may be inadequate. If access during a crisis depends entirely on a new political negotiation, the reserve may be less useful than the inventory figures suggest.
+
+But there is no reason to assume that these institutional problems are unique to foreign cooperation. A national reserve also requires competent administration and a reliable means of distribution. It is possible to have legal ownership of a stockpile without being able to deliver its contents where they are needed. Domestic institutions deserve the same scrutiny as international ones.
+
+The attraction of shared arrangements is that they can create options unavailable to smaller participants acting alone. The disadvantage is that their reliability depends on the durability of their rules and the conduct of the parties. A serious assessment must ask both whether cooperation expands material capacity and whether commitments remain credible under the conditions for which they were designed.
+
+## Digital infrastructure and the right to leave
+
+Software brings these questions into an environment in which the object being purchased may be less important than the accumulated relationships around it. A public institution can own computers and hold copies of its records while relying on an external service to determine which users can access them. A database export may preserve rows and columns without preserving the application rules that gave them meaning.
+
+There are several distinct kinds of portability. Data portability concerns the ability to recover information. Operational portability concerns the ability to restore functions in a different environment. Organizational portability concerns whether people possess the skills and authority to carry out that restoration. These can diverge dramatically.
+
+Consider an institution that exports all its case records every evening. In a replacement system those records may be readable, but the historical permissions, decision rules and audit relationships may be missing. Without these, the replacement might support research into past cases but not the continuation of current administrative work. This is a particularly serious distinction when the records concern rights, obligations or public decisions that must remain attributable to their original authors.
+
+The European [Data Act, Regulation (EU) 2023/2854](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R2854), addresses switching between data processing services in Chapter VI. Article 23 identifies contractual, organizational and technical barriers that providers must address within the framework of the regulation; Article 24 limits the scope of certain source-provider responsibilities. The legislation is significant because it recognizes that a market is not necessarily competitive merely because several products are offered. The ability of an existing customer to change its arrangement also matters.
+
+A legal duty facilitating a switch, however, does not prove that every complex application can be moved unchanged. The operational test is whether the institution can restore a defined function in an alternative environment within the time it can tolerate. That requires a specification of what must survive: identity relationships, permissions, records, processing rules and evidence of previous actions. It also requires personnel who understand how the components fit together.
+
+A sensible procurement process could require a recovery exercise before a long-term commitment is made and repeat it when significant architectural changes occur. The purpose would not be to demand duplicate production systems for every small application. It would be to discover which arrangements really preserve the institution's ability to continue its essential work. A provider might offer excellent service and still benefit from a customer having a credible exit, since clear responsibilities reduce uncertainty for both sides.
+
+## Why isolation can make a country more fragile
+
+There is a serious case for public intervention in narrowly defined circumstances. A specialized industrial capability may take years to establish. Investors may be unwilling to maintain unused capacity for emergencies whose consequences fall primarily on other organizations or the public. Once the relevant knowledge, equipment and workforce disappear, buying them back may take longer than a crisis permits.
+
+This is an argument for identifying a neglected capability, not for insulating every established industry from competition. Domestic production can itself be exposed to local disasters, energy constraints, failures of administration or the loss of imported equipment. A policy that removes external alternatives while creating a single domestic source can worsen the outcome of some disruptions.
+
+The [OECD Supply Chain Resilience Review](https://doi.org/10.1787/94e3a8ea-en), published in 2025, models broad supply-chain relocalization and finds that the resulting economies are not consistently more stable. Its scenarios are conditional on model assumptions; they are not estimates of the effect of a particular targeted intervention. The distinction is fundamental. A finding about broad economic separation is not sufficient to reject a specific measure addressing a demonstrated industrial bottleneck.
+
+Similarly, the [World Trade Report 2023](https://www.wto.org/english/res_e/publications_e/wtr23_e.htm) argues for cooperation and renewed integration as a response to fragmentation. Its institutional perspective is worth setting beside the network-power argument: international rules may reduce some sources of uncertainty, while concentrations of authority can create others. These are compatible observations about different properties of the same system.
+
+One weakness of a debate conducted at the level of globalization versus national production is that it gives little attention to what would actually be lost. Losing access to a popular consumer product is not the same as losing the ability to maintain sanitation, administer justice or operate an essential industrial process. Nor are all losses within those categories equally serious. Identifying a minimum acceptable service level allows a government to evaluate alternatives without assuming that ordinary consumption must continue unchanged in every emergency.
+
+This approach also requires confronting distributional choices. Maintaining backup capacity consumes resources that could improve everyday public services. Shifting extraction or manufacturing to another country does not remove its environmental or labor consequences. A subsidy that survives long after the risk it addressed has changed may protect incumbents rather than public capabilities. The opportunity cost is part of the policy, even if no interruption ever occurs.
+
+The evaluation should therefore be renewed as technologies and markets change. A once-essential input may become replaceable through redesign. A supplier that initially appeared independent may acquire the same upstream dependencies as its competitors. A reserve may become obsolete. Neither the existence of a strategic program nor the initial justification for it is evidence of continuing usefulness.
+
+## What should remain possible?
+
+Before choosing a response, an institution should be able to describe the function it intends to preserve, the level of interruption it can tolerate and the sequence through which that function can be restored. It should identify which alternatives are genuinely independent and which depend on promises that may be difficult to enforce. Where it cannot determine these matters, that uncertainty should form part of its decision.
+
+Different answers lead to different policies. When the difficulty is a short interruption, reserves and conservation may suffice. When the difficulty is technical qualification, common standards and advance testing may be more effective. Where productive knowledge is scarce and the consequences of its loss severe, maintaining industrial capability may be justified. Where the difficulty is the loss of operational control over a digital system, an enforceable and tested right to migrate may be more important than the nationality of its supplier.
+
+What unites these cases is not a preference for imports or domestic production. It is the preservation of practical choice. A country that can cooperate with others on reliable terms and adapt when those terms change has more freedom of action than one that must reproduce everything it uses or accept whatever conditions its suppliers impose.
+
+Sovereignty is not measured by the absence of relationships. The more meaningful measure is whether the relationships a society chooses leave it able to sustain its essential institutions, change its course and accept the consequences of its own political decisions.
