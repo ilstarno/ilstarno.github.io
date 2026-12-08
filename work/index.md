@@ -44,6 +44,16 @@ A contact centre brings together people, PBX and VoIP infrastructure, SIP signal
 
 The operational representation should separate session identity, communication state and work ownership. When connectivity is lost, the application must establish which responsibilities can safely be reassigned and which require confirmation from the communication system. A useful interface makes uncertain states visible instead of silently interpreting them as success or failure.
 
+### Where the application and the call diverge
+
+[SIP (RFC 3261), sections 12–14](https://www.rfc-editor.org/rfc/rfc3261.html#section-12), distinguishes ongoing dialogs from the exchanges used to establish and modify them. A dialog is identified by the Call-ID and the two endpoint tags. [The SDP offer/answer model (RFC 3264)](https://www.rfc-editor.org/rfc/rfc3264.html) describes how endpoints negotiate media parameters. These mechanisms do not establish that a customer record has been updated or that speech is reaching both participants.
+
+A representative integration might have a contact centre application that assigns an incoming enquiry to an operator, while the PBX manages the corresponding voice connection. If the operator's application loses its connection to the server, the voice session may continue. If a call is transferred, the telephony system may create or change call legs while the underlying enquiry remains the same business operation.
+
+The application needs its own durable interaction identifier, correlated with the telephony identifiers rather than replaced by one of them. The communication adapter should retain enough information to reconcile the observed state after reconnecting, distinguishing confirmed events from missing evidence. Where the provider supports event identifiers or ordered streams, they can help detect duplicate or missing notifications; otherwise reconciliation must use the available authoritative state.
+
+A useful integration test separates three situations: a signalling failure, a loss of media connectivity and an interrupted application session. The expected business response is different in each case. An operator should not receive a duplicate assignment simply because the application has not yet established whether the previous call is still active.
+
 This is another instance of the distinction between an application event and the external event it is intended to describe, examined in [Framing and transaction boundaries in peripheral protocols](/blog/cctalk-protocol-boundaries/).
 
 ## Postal services and distributed fulfilment

@@ -137,6 +137,26 @@ Different technology choices may also shift the type of dependence an economy fa
 
 The distinction is not an argument against renewable generation. It is an argument for evaluating the portfolio that delivers the service rather than assigning every responsibility to a single technology. A flexible industrial customer may absorb surplus output that would otherwise have limited value; a continuous process may need a different arrangement. Interconnection can exploit differences in regional weather and demand, while common weather conditions can reduce that benefit. Storage can move energy between hours, but its finite capacity constrains how long it can substitute for generation. Each intervention has a different physical role.
 
+## The inherited electricity system
+
+Hirth's distinction between alternative modelling horizons deserves attention beyond the headline finding about declining market value. Section 4.3 and Table 7 of his [2013 paper, available in full](https://neon.energy/Hirth-2013-Market-Value-Renewables-Solar-Wind-Power-Variability-Price.pdf), compare a fixed infrastructure, a system that can modify existing capacity, and one designed without an inherited fleet. These are different assumptions about what decisions remain open, not simply different dates on a forecast.
+
+Consider a region that introduces substantial renewable generation while retaining a conventional fleet built for an earlier demand profile. In the immediate operating problem, the new output may displace fuel consumption. The conventional equipment remains installed and may still be needed during a prolonged shortage. Its annual operating hours can decline without a corresponding reduction in the installed capacity necessary to maintain reliability.
+
+Now consider a region approaching the replacement date of much of its fleet. It can choose equipment suited to the anticipated residual load, invest in a stronger connection to a neighbouring system or develop flexible industrial demand. These choices may avoid obligations that cannot be avoided in the first case. An evaluation that gives both regions the same freedom to redesign their infrastructure would conceal the significance of their different starting positions.
+
+| Planning question | Decisions still available |
+| --- | --- |
+| Operate the existing system | Change dispatch, charging, trade and flexible consumption within current limits |
+| Adapt an inherited system | Retire or replace equipment, expand networks and change demand arrangements |
+| Design an alternative portfolio | Choose the composition of infrastructure subject to resource and reliability requirements |
+
+This distinction matters to the interpretation of a model result. A comparison of two redesigned portfolios can identify desirable long-run characteristics without showing how to move from the present system to either one. Conversely, an assessment limited to existing equipment can identify genuine immediate constraints without showing whether those constraints should determine future investment.
+
+The institutional difficulty is that individual investments have different planning periods and owners. A manufacturer deciding whether to electrify a production process may need assurance of a network connection before placing an equipment order. A network operator may need credible evidence of future demand before justifying an expansion. The commercial problem is not necessarily an absence of economically useful projects; it can be an inability to coordinate decisions whose benefits depend on one another.
+
+Hirth's conclusions also identify limitations of the model's treatment of flexibility and distinguish the value of the production profile from effects associated with balancing and location. That distinction is particularly relevant today: a lower average market value for a generation profile does not, by itself, quantify the entire cost of integrating that resource. The practical challenge is to evaluate infrastructure choices and the order in which they become available, rather than assume that a theoretically attractive end state supplies a feasible transition path.
+
 ## The service Europe should be able to promise
 
 A credible evaluation of an electricity transition should therefore distinguish at least four questions. Is the system reducing its environmental impact? Does it possess sufficient usable resources during difficult combinations of weather and demand? Can the network carry the required electricity to the places where it will be consumed? Can industrial users obtain a predictable service under commercially viable terms?
