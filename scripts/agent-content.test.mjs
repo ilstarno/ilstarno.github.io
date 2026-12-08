@@ -29,3 +29,34 @@ test('XML and plain-text sitemaps have identical canonical URLs',async()=>{
  assert.ok(urls.length<=50000);
  assert.ok(Buffer.byteLength(xml)<=50*1024*1024);
 });
+
+test('WebMCP discovery, search, citations and Markdown retrieval against published catalog',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {runInNewContext}=await import('node:vm');
+ const items=await catalog().json(), registered=new Map(), requests=[];
+ const origin='https://ilstarno.github.io';
+ const context={registerTool(t){assert(!registered.has(t.name));registered.set(t.name,t);}};
+ const fetch=async(input)=>{const url=new URL(input,origin);requests.push(url.href);assert.equal(url.origin,origin);if(url.pathname==='/agent-catalog.json')return Response.json(items);const d=items.find(x=>x.markdown===url.href);return d?new Response(d.text):new Response('',{status:404});};
+ runInNewContext(await readFile('public/webmcp.js','utf8'),{document:{modelContext:context},navigator:{},location:{origin},fetch,URL});
+ assert.equal(registered.size,22);
+ for(const t of registered.values()){assert.equal(t.annotations.readOnlyHint,true);assert.equal(t.inputSchema.type,'object');assert.equal(t.inputSchema.additionalProperties,false);}
+ const call=(name,args)=>registered.get(name).execute(args);
+ const a=items.find(x=>x.id.startsWith('blog/'));
+ const search=await call('search_articles',{query:a.title,limit:30});
+ assert(search.some(x=>x.id===a.id),'article discoverable by title');
+ assert(search.every(x=>!Object.hasOwn(x,'text')),'search returns metadata');
+ const citation=await call('get_citation',{id:a.id});
+ assert.equal(citation.url,a.url);assert.equal(citation.markdown,a.markdown);assert.equal(citation.author,'Indrit Zeqiri');
+ const result=await call('read_document',{id:a.id});
+ assert.equal(result.markdown,a.text);assert.equal(result.url,a.url);
+ assert.equal((await call('get_document_outline',{id:a.id})).url,a.url);
+ assert.equal((await call('get_document_references',{id:a.id})).source,a.url);
+ const first=await call('list_articles',{limit:1}), second=await call('list_articles',{limit:1,offset:first.nextOffset});
+ assert(first.total>1);assert.notEqual(first.items[0].id,second.items[0].id);
+ assert((await call('list_articles',{limit:0})).error);
+ assert((await call('search_articles',{query:' '})).error);
+ assert((await call('read_document',{id:'_editorial/review.md'})).error);
+ assert((await call('read_document',{id:'https://example.com/'})).error);
+ assert.equal(requests.filter(x=>x===origin+'/agent-catalog.json').length,1);
+ assert.equal((await call('get_discovery_endpoints')).manifest,origin+'/agent-manifest.json');
+});
