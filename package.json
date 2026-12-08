@@ -3,9 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/prepare.mjs && node scripts/social-cards.mjs && astro build",
+    "build": "npm run test:agent && node scripts/prepare.mjs && node scripts/social-cards.mjs && astro build",
     "dev": "astro dev",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "test:agent": "node --test scripts/agent-content.test.mjs"
   },
   "dependencies": {
     "astro": "^5.0.0",

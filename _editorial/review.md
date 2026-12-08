@@ -255,3 +255,7 @@ These files are candidates, not all independent pages; classify visitor-facing c
 - Constraint result workflow 47841577133 succeeded; external public URL retrieval failed. Current tree inventory reconciled: all 153 tracked paths present, 77 posts, no untracked posts. RouteSolver article revised against pinned source; independent finite model validates move deltas and array reconstruction, with explicit local-optimum counterexample. No completed engineering collection changes. New CI and live rendering outstanding.
 
 - Initial article redevelopment coverage now includes every non-owner-exempt article; owner-reported engineering completion remains separate. Additional verification and public-content review remain outstanding. Fasty workflow 47964721008 was in progress at precommit inspection.
+
+## Agent-native infrastructure
+
+- Added explicit canonical XML sitemap, agent manifest, full-text catalog, archive Markdown exports, reference and outline tools, and build-time content consistency tests. Existing WebMCP tools retained. Source-level review only; CI, browser registration and live sitemap retrieval pending. New endpoints are public and read-only; private editorial material is excluded. Remote MCP is not deployed.

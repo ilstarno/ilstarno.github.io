@@ -58,6 +58,8 @@ const metadata=seo({title,description:summary,url,image,article,context,paper});
     {paper && article?.published && <meta property="article:published_time" content={article.published}/>}
     {paper && article?.updated && <meta property="article:modified_time" content={article.updated}/>}
     <link rel="alternate" type="application/rss+xml" href="/feed.xml" />
+    <link rel="alternate" type="application/json" title="Public agent catalog" href="/agent-catalog.json" />
+    <link rel="alternate" type="application/json" title="Agent discovery manifest" href="/agent-manifest.json" />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/theme.css" />
     <link rel="icon" href="/assets/icon.svg" />
