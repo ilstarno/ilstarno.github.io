@@ -29,7 +29,7 @@ test('navy and platinum themes',async({page})=>{
 
 test('brand icons are embedded locally',async({page})=>{await page.goto('/projects/pdfshield/');await expect(page.locator('.brand-mention').filter({hasText:'Salesforce'}).first().locator('svg')).toBeVisible();});
 
-test('document workflow changes output',async({page})=>{await page.goto('/');const flow=page.locator('.editorial-project:has(a[href="/projects/pdfshield/"]) .project-flow');await expect(flow).toHaveAttribute('data-ready','true');await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(flow.getByRole('button',{name:'Data',exact:true})).toHaveAttribute('aria-pressed','true');await expect(flow.locator('pre')).toContainText('annualValue');});
+test('document workflow changes output',async({page})=>{await page.goto('/');const flow=page.locator('.editorial-project:has(a[href="/projects/pdfshield/"]) .project-flow');await expect(flow).toHaveAttribute('data-ready','true');await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(flow.getByRole('button',{name:'Data',exact:true})).toHaveAttribute('aria-pressed','true');await expect(flow.locator('pre')).toContainText('customerRef');await expect(flow.locator('pre')).not.toContainText('annualValue');expect(JSON.parse(await flow.locator('pre').textContent())).toEqual({agreement:1042,customerRef:'C-018',status:'draft'});});
 
 
 import home from '../../content/editorial-home.json' with {type:'json'};
