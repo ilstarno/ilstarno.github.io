@@ -101,7 +101,7 @@ The material evidence offers a way to ask more precise questions. Coins can esta
 
 The description of Constantinople as New Rome is usually treated as a direct consequence of its foundation. Yet the institutional relationships implied by the expression developed over time.
 
-A senate in Constantinople, for example, was not necessarily equivalent at every stage to the Senate of Rome. Scholarship on the early development of the eastern senate has challenged the conventional dating of its elevation to equal status in 357, arguing for important changes earlier in the reign of Constantius II and for precedents under Constantine.
+A senate in Constantinople, for example, was not necessarily equivalent at every stage to the Senate of Rome. Alexander Skinner's scholarship on the early development of the eastern senate has challenged the conventional dating of its elevation to equal status in 357, arguing for important changes earlier in the reign of Constantius II and for precedents under Constantine.
 
 The precise chronology matters because it changes our understanding of the foundation. If the eastern senate acquired additional standing after Constantine's death, some of the institutions conventionally associated with his completed capital were in fact part of an ongoing political development.
 
@@ -110,6 +110,24 @@ The same distinction applies to the residence of emperors. A city might possess 
 The collection *Two Romes: Rome and Constantinople in Late Antiquity* offers an important historiographical warning against treating the eventual predominance of Constantinople as inevitable from the circumstances of 330. The continued importance of Rome and the developing distinctiveness of Constantinople should be examined together.
 
 The relationship was not a simple competition for a fixed quantity of Roman identity. The existence of an additional imperial city could expand the institutional capacity of the empire while changing the relative importance of its existing centers.
+
+## What it meant to belong to a second senate
+
+The creation of a senate was more than the provision of a distinguished assembly hall. It changed the relationship between an individual of senatorial standing and the geography of imperial government.
+
+The anonymous account of Constantine's reign preserved in the *Excerpta Valesiana*, [section 6.30](https://penelope.uchicago.edu/thayer/l/roman/texts/Excerpta_Valesiana/1%2A.html), connects the foundation with the emperor's desire to make Constantinople comparable to Rome. Yet the same passage describes a senate of inferior rank and assigns its members the title *clari*. The tension within the passage is instructive: the ambition to create another Rome is not evidence that parity had already been achieved.
+
+Alexander Skinner's study of the eastern senate (*Byzantine and Modern Greek Studies*, 32, 2008, pp. 128–148, particularly pp. 133–135) challenges the conventional division of the senatorial order in 357. His argument brings the careers of identifiable individuals into conversation with the surviving legislation. Among his examples is Ablabius, a senior servant of Constantine from Crete; his career complicates the idea of a body recruited solely from the local civic elite. The cases of officials under Constantius II likewise make it difficult to regard 357 as the beginning of provincial recruitment. Skinner places the decisive institutional development in the period following the division of imperial responsibilities in 337.
+
+An older legal principle helps explain why such a development mattered. The jurist Paul, in a passage preserved at [Digest 1.9.11](https://droitromain.univ-grenoble-alpes.fr/Corpus/d-01.htm), distinguishes a senator's domicile in Rome from his domicile of origin. Acquisition of the former does not extinguish the latter. The principle belongs to an earlier Roman legal setting, not to legislation establishing Constantinople's senate. Its relevance is that membership of a body centred on an imperial city could coexist with continuing ties elsewhere.
+
+A later constitution of Valentinian and Valens, preserved at [Theodosian Code 2.1.4](https://droitromain.univ-grenoble-alpes.fr/Constitutiones/CTh02_mommsen.htm), illustrates another aspect of senatorial status. It assigns a dispute initiated by a senator against a provincial to the provincial governor, whereas proceedings brought against a senator fall to the urban prefect. The document addresses the governor of Tuscia and belongs to 364, decades after the foundation. It cannot be used as a direct description of Constantinople's institutions in 330. It does, however, show why the allocation of legal jurisdiction was consequential to relations between senators and provincial inhabitants.
+
+One can therefore distinguish three aspects of the city's institutional development: the formation of an assembly, the admission of persons to the wider senatorial order and the allocation of legal responsibilities associated with that status. The dates at which those processes reached important stages need not coincide.
+
+Imagine the practical position of a provincial resident bringing a civil complaint against a high-ranking official. For the resident, the distinction between an ordinary provincial court and an authority located in an imperial capital is not merely ceremonial. It concerns the journey required to present the case, the opportunity to produce witnesses and the difficulty of pursuing a decision far from the place where the disputed events occurred. For the official, senatorial standing could mean access to a different judicial forum. These are potential consequences of the arrangement, not evidence that every provincial litigant experienced the same obstacles.
+
+The establishment of a second senatorial centre thus prompts questions about the distribution of privileges as well as the distribution of prestige. Bringing imperial institutions closer to the eastern provinces could reduce some geographical burdens while preserving substantial inequalities of legal standing. The city's growing importance was not simply an imitation of Roman architecture. It involved the adaptation of inherited relationships between the imperial government, provincial elites and the people subject to their authority.
 
 ## The ecclesiastical consequences of imperial geography
 
@@ -171,7 +189,9 @@ What Constantine established was an additional center capable of accumulating im
 - Albrecht Berger, [Constantine's City: the Early Days of a Christian Capital](https://doi.org/10.18778/2084-140X.10.01), *Studia Ceranea* 10 (2020), pp. 11–29.
 - Lucy Grig and Gavin Kelly (eds.), *Two Romes: Rome and Constantinople in Late Antiquity*, Oxford University Press, 2012, [introduction](https://academic.oup.com/book/2453/chapter-abstract/142704179).
 - Neil McLynn, [Two Romes, Beacons of the Whole World: Canonizing Constantinople](https://doi.org/10.1093/acprof:oso/9780199739400.003.0015), in *Two Romes*, pp. 345–363.
-- [The early development of the senate of Constantinople](https://www.cambridge.org/core/journals/byzantine-and-modern-greek-studies/article/early-development-of-the-senate-of-constantinople/FE76DF3636BA0743BE90719D6F2B44F7), *Byzantine and Modern Greek Studies*.
+- Alexander Skinner, [The early development of the senate of Constantinople](https://www.cambridge.org/core/journals/byzantine-and-modern-greek-studies/article/early-development-of-the-senate-of-constantinople/FE76DF3636BA0743BE90719D6F2B44F7), *Byzantine and Modern Greek Studies* 32 (2008), pp. 128–148.
+- *Excerpta Valesiana*, [6.30, Latin text](https://penelope.uchicago.edu/thayer/l/roman/texts/Excerpta_Valesiana/1%2A.html) and [Rolfe's English translation](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Excerpta_Valesiana/1%2A.html).
+- Digest 1.9.11, [Mommsen–Krueger Latin edition](https://droitromain.univ-grenoble-alpes.fr/Corpus/d-01.htm); Theodosian Code 2.1.4, [Mommsen–Meyer Latin edition](https://droitromain.univ-grenoble-alpes.fr/Constitutiones/CTh02_mommsen.htm).
 - [Constantinople](https://www.cambridge.org/core/books/abs/cambridge-encyclopaedia-of-late-antique-art-and-archaeology/constantinople/44175C651929967EFA0E0BA9076D460C), in *The Cambridge Encyclopaedia of Late Antique Art and Archaeology*.
 - [Constantinople](https://academic.oup.com/edited-volume/61673/chapter-abstract/548753391), *Oxford Classical Dictionary*.
 - Council of Constantinople, Canon 3 (381); Council of Chalcedon, Canon 28 (451). [Texts](https://pages.uoregon.edu/sshoemak/324/texts/Constantinople.htm).
