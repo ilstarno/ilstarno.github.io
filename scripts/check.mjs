@@ -55,3 +55,20 @@ console.log('Historical photograph attribution and editorial output exclusion ve
 
 for(const doc of catalog){const html=readFileSync('dist'+new URL(doc.url).pathname+'index.html','utf8');assert(!html.includes('class="brand-mention"'),doc.id+' no automatic trademark decoration');}
 console.log('Public prose and labels are free of automatic third-party logo injection');
+
+const identities=JSON.parse(readFileSync('content/project-imagery.json','utf8'));
+for(const identity of Object.values(identities)){
+ assert(existsSync('dist'+identity.image),identity.image+' published');
+ assert(existsSync('dist'+identity.source+'index.html'),identity.source+' diagram analysis');
+ assert(existsSync('dist'+identity.href+'index.html'),identity.href+' project');
+ assert(identity.caption && identity.alt && identity.sourceLabel,identity.name+' accessible diagram context');
+ const related=catalog.filter(doc=>doc.url==='https://ilstarno.github.io'+identity.href || (doc.id.startsWith('blog/') && (identity.slugs.includes(doc.id.slice(5)) || (identity.prefix && doc.id.slice(5).startsWith(identity.prefix)))));
+ assert(related.length>0,identity.name+' related pages');
+ for(const doc of related){
+  const html=readFileSync('dist'+new URL(doc.url).pathname+'index.html','utf8');
+  assert(html.includes('src="'+identity.image+'"'),doc.id+' identity diagram');
+  assert(html.includes(identity.sourceLabel),doc.id+' analysis link');
+  assert(html.includes(identity.caption.replaceAll('&','&amp;').replaceAll('>','&gt;')),doc.id+' illustrative caption');
+ }
+}
+console.log('Project identity illustrations, descriptive captions and source routes verified');

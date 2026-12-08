@@ -3,7 +3,7 @@
     "name": "Commodo AI",
     "href": "/projects/commodo-ai/",
     "image": "/assets/diagrams/inference-kv-layout.svg",
-    "alt": "Key and value cache memory layout",
+    "alt": "Separate contiguous key and value buffers, with token rows in one illustrative attention layer",
     "slugs": [
       "local-inference-memory",
       "commodo-ai-retrospective",
@@ -11,16 +11,22 @@
       "commodo-cache-checkpoints",
       "commodo-memory-pools"
     ],
-    "prefix": "commodo-"
+    "prefix": "commodo-",
+    "caption": "One possible token-major cache layout: each token uses 2,048 bytes per buffer with eight heads, 128 elements per head and two bytes per element. This is a layout example, not a depiction of every model or an allocation measurement.",
+    "source": "/blog/local-inference-memory/",
+    "sourceLabel": "Read the memory-layout analysis"
   },
   "orchestrata": {
     "name": "Orchestrata",
     "href": "/projects/orchestrata/",
     "image": "/assets/diagrams/routesolver-local-search.svg",
-    "alt": "Tour relocation and constraint optimization",
+    "alt": "Vertex j moves from between a and b to between i and c",
     "slugs": [
       "constraint-solver-results",
       "orchestrata-retrospective"
-    ]
+    ],
+    "caption": "A single relocation move in a route: a → j → b becomes a → b, and i → c becomes i → j → c. The diagram illustrates a neighbourhood operation, not a route plan or an optimality certificate.",
+    "source": "/blog/routesolver-local-search/",
+    "sourceLabel": "Read the route-relocation analysis"
   }
 }
