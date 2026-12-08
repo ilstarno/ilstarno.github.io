@@ -19,7 +19,7 @@ NVIDIA's importance is not merely a consequence of the performance of its proces
 
 On 12 November, NVIDIA [announced a leadership transition](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition). Colette Kress was appointed interim chief executive while retaining her responsibilities as chief financial officer, and Harvey Jones became board chair. The associated [regulatory filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) records that the board had accepted Huang's resignation on 11 November. The distinction between the decision and its public announcement is worth preserving.
 
-On 23 November, the board [announced his reinstatement](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm) as chief executive, president and director. It stated that it had received input from senior levels of government and expressed confidence that his return did not constitute a national security risk. It also said the independent directors' investigation would continue, announced a separate committee concerned with national security and export controls, and described plans to appoint a compliance officer.
+On 23 November, NVIDIA [announced his reinstatement](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm) as chief executive, president and director. The corresponding [Form 8-K, item 5.02](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) dates the board's decision to 22 November, one day before the public announcement. It stated that it had received input from senior levels of government and expressed confidence that his return did not constitute a national security risk. It also said the independent directors' investigation would continue, announced a separate committee concerned with national security and export controls, and described plans to appoint a compliance officer.
 
 These statements establish what the board decided and what the company communicated. They do not independently settle the underlying questions. Nor does the existence of an investigation establish that an individual has committed an offence. As of the cutoff of this essay, I do not have a completed independent investigation on which to base such a conclusion.
 
@@ -85,7 +85,7 @@ The governance question would matter less to the wider world if NVIDIA were simp
 
 CUDA is an especially instructive example. A programming platform acquires value when developers learn its abstractions, libraries implement important algorithms, debuggers understand its execution model and organizations build operational procedures around it. A developer who has spent years optimizing numerical kernels has made an investment that cannot necessarily be transferred intact to another platform.
 
-NVIDIA's [CUDA programming documentation](https://docs.nvidia.com/cuda/cuda-c-programming-guide/) illustrates the breadth of the programming model, from execution and memory organization to synchronization and device capabilities. The existence of alternative processors does not automatically remove dependence on that model.
+NVIDIA's [CUDA programming documentation](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html) illustrates the breadth of the programming model, from execution and memory organization to synchronization and device capabilities. The existence of alternative processors does not automatically remove dependence on that model.
 
 The resulting economic advantage is not inherently illegitimate. A well-designed ecosystem reduces friction for its users. Its libraries and tools embody genuine engineering work. A company that anticipates the needs of developers should benefit from doing so.
 
@@ -99,7 +99,7 @@ The appropriate response is not to reject CUDA, which has substantial practical 
 
 ## Two competing theories of technology exports
 
-Huang's broader argument about China is important even independently of the immediate governance controversy. One theory holds that selling American computing technology abroad keeps foreign developers within an American-led ecosystem, sustains investment in domestic technological development and makes competing platforms less attractive. Another holds that access to advanced computing resources can accelerate strategically sensitive capabilities and that the short-term commercial benefits of sales may conflict with national security objectives.
+The broader argument for retaining Chinese customers within an American technology ecosystem is important even independently of the immediate governance controversy. One theory holds that selling American computing technology abroad keeps foreign developers within an American-led ecosystem, sustains investment in domestic technological development and makes competing platforms less attractive. Another holds that access to advanced computing resources can accelerate strategically sensitive capabilities and that the short-term commercial benefits of sales may conflict with national security objectives.
 
 Both theories identify real mechanisms. Neither follows automatically from the fact that a particular processor is exported.
 
@@ -111,7 +111,11 @@ The disagreement is consequently about time, substitution and risk. Does denying
 
 There is no universal answer. Different types of hardware, workloads and customers warrant different assessments. A restriction that is effective for a scarce manufacturing input may be much less effective for an easily substitutable computing service.
 
-[Reuters reporting dated 2 December](https://www.reuters.com/world/china/tougher-curbs-ai-chip-sales-china-likely-after-nvidia-ceo-resigns-2026-12-02/) describes renewed congressional interest in export restrictions and overseas access to computing infrastructure. The proposals should be distinguished from enacted obligations. Their emergence nonetheless illustrates that the political debate extends beyond whether physical processors cross a particular border.
+[Reuters reporting from 1 December](https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5060215) describes renewed congressional interest in restrictions on access to advanced processors. The [Congressional Research Service report R48642, updated 2 December](https://www.everycrsreport.com/files/2026-12-02_R48642_4669e0b3dfc3d3e41628409ea90b59e7fd8138e3.html), considers the policy choices and third-country computing centres separately. Proposals should be distinguished from enacted obligations.
+
+A further distinction concerns the time horizon of the policy. A temporary delay in access can matter even if a competitor eventually develops an alternative; a permanent restriction is not necessary for a policy to have a strategic effect. Conversely, an incumbent can retain software compatibility while gradually losing control over the physical infrastructure executing that software. The economic objective and the security objective therefore require different evidence. The first might be assessed through the durability of developer investment and complementary services; the second requires an assessment of the actual capabilities that become available to the recipient. Neither is adequately measured by the number of chips sold alone.
+
+The institutional question follows from this difference. A manufacturer has considerable expertise about its products and their commercial alternatives, but it should not be the sole authority deciding how much national security risk is acceptable. A government has a responsibility to evaluate that risk, but its policies can be ineffective when they misunderstand technical substitutability. The respective expertise should inform the decision without collapsing the distinction between commercial advocacy and public authority.
 
 ## The boundary of the data centre
 
@@ -182,6 +186,8 @@ The greatest evidence of a founder's success may eventually be that the institut
 - NVIDIA, [CEO transition announcement, 12 November 2026](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition).
 - NVIDIA, [Form 8-K concerning the leadership transition](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm).
 - NVIDIA, [board reinstatement announcement, 23 November 2026, filed with the SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm).
-- Reuters, [congressional proposals concerning advanced AI chip exports, 2 December 2026](https://www.reuters.com/world/china/tougher-curbs-ai-chip-sales-china-likely-after-nvidia-ceo-resigns-2026-12-02/).
-- NVIDIA, [CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/), living technical documentation used for architectural context.
+- NVIDIA, [Form 8-K concerning the reinstatement decision of 22 November 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm).
+- Reuters, [congressional proposals concerning advanced AI chip exports, 1 December 2026](https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5060215), syndicated by Investing.com.
+- Congressional Research Service, [U.S. Export Controls and China: Advanced Semiconductors, R48642, 2 December 2026](https://www.everycrsreport.com/files/2026-12-02_R48642_4669e0b3dfc3d3e41628409ea90b59e7fd8138e3.html), archived HTML edition; summary and Issues for Congress.
+- NVIDIA, [CUDA Programming Guide, §1.2](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html), living technical documentation used for architectural context.
 - Related essay: [Europe and the cost of fragmentation](/blog/europe-and-the-cost-of-fragmentation/).

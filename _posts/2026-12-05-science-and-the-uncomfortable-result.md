@@ -129,6 +129,29 @@ There are limits to rigid advance planning. Instrumentation defects must be corr
 
 The distinction has an institutional dimension. If a team celebrates only the final passing benchmark, it creates an incentive to discard the evidence explaining earlier failures. Preserving those observations is useful because the next engineer may encounter the same conditions after a change in workload, dependency or deployment environment.
 
+## The experiment after the experiment
+
+A difficulty with the distinction between exploration and confirmation is that information does not disappear merely because a new analysis begins. The later sections of Nosek and colleagues' [paper, particularly Challenges 3 and 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/), consider research conducted on already collected observations and the use of a withheld part of a dataset. The relevant question is whether the decisions defining a test could have been influenced by knowledge of its eventual result.
+
+In engineering, the problem often arises in the selection of test inputs. A corpus may have been divided into a development collection and a validation collection. During successive iterations, engineers inspect the validation failures, adjust an algorithm and run it again. The separation between the two collections remains physically intact, but its evidential meaning has changed. Information from the validation collection now influences the implementation. A passing run is useful evidence of conformance to those particular inputs, not an independent estimate of performance on unfamiliar ones.
+
+It is perfectly reasonable to convert a troublesome input into a permanent regression fixture. The mistake would be to continue counting that input as a previously unseen test. Its value has changed: it now protects the implementation against a known error. A separate collection, acquired or withheld under a defined procedure, can investigate whether the correction extends to cases the development process did not encounter.
+
+The following is one possible way to separate the evidence in a performance investigation. It assumes no particular implementation or measured result.
+
+| Evidence collection | What can legitimately change after inspecting it? | What the result establishes |
+| --- | --- | --- |
+| Development corpus | Algorithm, instrumentation and proposed explanation | Candidate mechanisms and discovered defects |
+| Regression corpus | Corrections to known defects; additions of reproducing cases | Continued conformance to specified examples |
+| Withheld evaluation corpus | Subsequent hypotheses, not the implementation being evaluated | Performance of the fixed candidate on the selected unseen inputs |
+| Independent operational observations | Future implementation and evaluation plans | Behavior under the conditions actually observed |
+
+Even a withheld corpus can be misleading. If its documents share templates or generated structures with the development corpus, the apparent independence may be largely nominal. Holding out individual records is not the same as holding out a family of inputs. For a service with strong seasonal changes, it may be more informative to reserve a later period than a random sample from an earlier one. The unit of separation should correspond to the generalization being claimed.
+
+There is a similar difficulty in deciding when to stop an experiment. An engineer who computes a conventional confidence interval after every batch and stops as soon as a desired result appears cannot generally interpret the final interval as if the sample size had been fixed in advance. A planned stopping rule with an appropriate inference method, or an independent confirmation after exploration, addresses a different question from simply continuing until the number looks persuasive.
+
+The practical lesson is not that ordinary development should become a succession of formally registered trials. Most changes are evaluated against explicit correctness requirements, and a known failing fixture can be sufficient to demonstrate a defect. But a general claim about comparative performance on unseen workloads carries a greater evidential burden than a claim about a particular corrected case. The procedure should distinguish those claims rather than making both depend on the same favorable benchmark.
+
 ## What another investigator needs
 
 Re-running an analysis and independently repeating an investigation are separate achievements. The [National Academies' 2019 report on reproducibility and replicability](https://www.nationalacademies.org/read/25303/chapter/3) distinguishes computational reproduction using existing materials from replication using newly collected data. Agreement across different contexts is a further question.
