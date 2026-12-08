@@ -123,7 +123,7 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 | `content/home.json` | Pending accuracy, rights and public-copy review |
 | `content/project-imagery.json` | Pending accuracy, rights and public-copy review |
 | `content/sculpture.json` | Pending accuracy, rights and public-copy review |
-| `content/site.json` | Pending accuracy, rights and public-copy review |
+| `content/site.json` | Public navigation and footer inspected against Site layout; narrowed cookie statement to site behavior and disclosed optional remote browser speech/model downloads and external services. CI/browser/live verification pending; third-party privacy policies not audited. |
 
 ## Astro public-copy candidates (47)
 
@@ -131,19 +131,19 @@ These files are candidates, not all independent pages; classify visitor-facing c
 
 | File | Review status |
 | --- | --- |
-| `src/components/AgentDialog.jsx` | Pending copy classification and review |
+| `src/components/AgentDialog.jsx` | Reviewed clipboard implementation and links; clarified that copying a prompt does not send it to an assistant and that interpretations require source checking. New CI/browser verification pending. |
 | `src/components/ArticleMedia.astro` | Pending copy classification and review |
 | `src/components/ArticleVisual.astro` | Pending copy classification and review |
 | `src/components/ConstraintSketch.jsx` | Pending copy classification and review |
 | `src/components/EngineeringAtlas.jsx` | Pending copy classification and review |
-| `src/components/ListenDialog.jsx` | Pending copy classification and review |
-| `src/components/ProjectFlow.jsx` | Pending copy classification and review |
-| `src/components/ProjectIdentity.astro` | Pending copy classification and review |
+| `src/components/ListenDialog.jsx` | Reviewed voice selection and status copy against both narration hooks and MDN SpeechSynthesisVoice.localService; disclose remote browser voice possibility and model download before playback. New CI/browser and device-specific narration verification pending. |
+| `src/components/ProjectFlow.jsx` | Inspected tab interaction and example rendering; homepage explicitly labels workflow illustrative. Existing browser test covers exact output; new CI pending. |
+| `src/components/ProjectIdentity.astro` | Inspected link, image and alt rendering; diagram provenance and full visual verification remain outstanding. |
 | `src/components/ReaderDialog.jsx` | Pending copy classification and review |
 | `src/components/SectionIcon.astro` | Pending copy classification and review |
-| `src/components/Share.jsx` | Pending copy classification and review |
+| `src/components/Share.jsx` | Inspected platform link construction, native share and manual clipboard paths; no automatic social posting found. Platform-specific behavior and icon rights remain outstanding. |
 | `src/components/ThemeSelect.jsx` | Pending copy classification and review |
-| `src/components/Tools.jsx` | Pending copy classification and review |
+| `src/components/Tools.jsx` | Inspected; only composes theme and article-only agent dialog, no independent public claims. Integrated browser verification pending. |
 | `src/components/VoiceOrb.jsx` | Pending copy classification and review |
 | `src/components/cube/CubeScene.jsx` | Pending copy classification and review |
 | `src/components/cube/EngineeringCube.jsx` | Pending copy classification and review |
@@ -156,27 +156,27 @@ These files are candidates, not all independent pages; classify visitor-facing c
 | `src/components/experience/useChapter.js` | Pending copy classification and review |
 | `src/components/sculpture/EngineeringSculpture.jsx` | Pending copy classification and review |
 | `src/components/sculpture/MechanismScene.jsx` | Pending copy classification and review |
-| `src/hooks/useLocalNarration.js` | Pending copy classification and review |
-| `src/hooks/useNarration.js` | Pending copy classification and review |
-| `src/layouts/Site.astro` | Pending copy classification and review |
+| `src/hooks/useLocalNarration.js` | Inspected source: Kokoro model fetched via from_pretrained, WASM execution, Web Audio playback; no independent device execution claimed. Disclosure added in ListenDialog; model dependency and network trace verification outstanding. |
+| `src/hooks/useNarration.js` | Inspected localService preference and remote fallback, interruption and error messages. Remote possibility disclosed in player; browser/OS-specific voice behavior outstanding. |
+| `src/layouts/Site.astro` | Inspected public footer, navigation, metadata, sharing, narration and discovery links. Footer disclosure revised in site.json; social asset rights and new browser/live verification pending. |
 | `src/lib/brands.js` | Pending copy classification and review |
 | `src/lib/content.js` | Rendering helper inspected: no independent visitor-facing narrative; uses trusted repository Markdown, marked and brand markup. Security review of raw HTML trust boundary and dependency audit remain separate outstanding work. |
-| `src/lib/export-content.js` | Pending copy classification and review |
+| `src/lib/export-content.js` | Reviewed generated page and article sources; retained illustrative workflow label before examples and labeled integration mentions in exported homepage. New agent contract test; CI and live parity pending. |
 | `src/lib/narration-text.js` | Pending copy classification and review |
 | `src/lib/seo.js` | Pending copy classification and review |
 | `src/lib/social.js` | Pending copy classification and review |
 | `src/pages/404.astro` | Reviewed actual error-page content; added recovery choices for both archives, projects and home; existing SEO function supplies noindex. New built and browser checks added; CI/live pending. |
-| `src/pages/[...export].md.js` | Pending copy classification and review |
+| `src/pages/[...export].md.js` | Inspected static paths and shared Markdown formatter; excludes article routes and private records. New CI/live parity pending. |
 | `src/pages/[...path].astro` | Route and rendering source inspected: eight Markdown-backed pages use shared Site metadata and ProjectIdentity; no independent narrative copy. Current Markdown content reviews recorded separately; live rendering outstanding. |
 | `src/pages/agent-catalog.json.js` | Pending copy classification and review |
-| `src/pages/agent-profile.json.js` | Pending copy classification and review |
+| `src/pages/agent-profile.json.js` | Inspected public profile mapping; examplesAreIllustrative already explicit. Underlying product claim evidence remains separate; new CI/live parity pending. |
 | `src/pages/blog/[slug].astro` | Pending copy classification and review |
-| `src/pages/blog/[slug].md.js` | Pending copy classification and review |
+| `src/pages/blog/[slug].md.js` | Inspected standalone article Markdown route; title and source body retained, canonical URL available in catalog. New CI/live parity pending. |
 | `src/pages/blog/index.astro` | Visitor-facing copy and navigation reviewed against actual article collection filter and Markdown export; distinguishes research and personal archives, adds project, RSS and Markdown links while preserving metadata and article order. New browser parity test; CI/live pending. |
-| `src/pages/feed.xml.js` | Pending copy classification and review |
+| `src/pages/feed.xml.js` | Inspected RSS source: includes personal and technical articles; corrected channel description. Existing titles and URLs preserved; new CI/live validation pending. |
 | `src/pages/index.astro` | Reviewed actual homepage template; preserved original front-matter metadata description, limited personal essay preview to six with existing archive link. Source-level navigation inspected; build, responsive/accessibility and live rendering outstanding. |
-| `src/pages/llms-full.txt.js` | Pending copy classification and review |
-| `src/pages/llms.txt.js` | Pending copy classification and review |
+| `src/pages/llms-full.txt.js` | Inspected concatenated public document export; receives corrected homepage workflow context from shared exporter. New CI/live parity pending. |
+| `src/pages/llms.txt.js` | Inspected generated index: links all public Markdown documents with descriptions, no private checklist source. Production HTTP retrieval previously passed; new CI/live parity pending. |
 | `src/pages/personal/index.astro` | Visitor-facing copy and navigation reviewed against actual personal category filter, topic headings and Markdown export; adds research, RSS and Markdown links. Preserves existing anchors, ordering, title and description; new browser parity test, CI/live pending. |
 
 ## Publication verification
@@ -269,3 +269,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 - Production agent-discovery workflow 47975925376 completed successfully on 849a827: 14 HTTP 200 responses, 88 unique catalog documents matching sitemap, public profile, index/full text and RSS fetched, three Markdown/canonical pairs compared (about, Donation of Constantine, Commodo AI project). WebMCP contract workflow 47975558200 passed with simulated registration; native browser API and named AI providers remain unverified. This run reconciled pinned main (77 article files and eight dated redirects), reviewed archive/404 routes and all eight redirect sources, and addressed raw Jekyll front matter being copied into static HTML. Added build assertions and desktop/mobile archive navigation tests. No owner-exempt engineering collections changed. New CI/live verification pending.
 
 - Archive/recovery/redirect workflow 47978657316 succeeded. Reconciled main bdebf3e: all 153 tracked paths present, 77 posts, no untracked posts. pgShield and ZarkWAF public project descriptions revised against authoritative protocol and database documentation, not an implementation audit; preceding repository lookups unavailable. No owner-exempt engineering collections changed. New CI/live verification outstanding.
+
+- Security project workflow 47994103697 completed successfully. Reconciled pinned main ea03c86: 153 tracked paths, 0 missing, 77 articles. Reviewed generated public copy, narration/agent disclosures and homepage export context. MDN localService reference and Kokoro model documentation consulted; no device or privacy-network audit claimed. Existing URLs, article metadata and owner-exempt collections preserved. New CI and live verification outstanding.

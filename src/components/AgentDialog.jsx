@@ -21,7 +21,7 @@ export default function AgentDialog({ title }) {
 
   return (
     <ReaderDialog label="Open with an agent" title="Discuss this paper">
-      <p>Use the original text with an assistant of your choice.</p>
+      <p>Copy a reading prompt into an assistant of your choice. The prompt is not sent automatically. Check any interpretation against the original article and its references.</p>
       <Button onPress={copyPrompt}>Copy reading prompt</Button>
       <p role="status">{notice}</p>
       <p><a href="/llms.txt">Article index</a></p>

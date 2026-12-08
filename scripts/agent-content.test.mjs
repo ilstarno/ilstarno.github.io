@@ -60,3 +60,12 @@ test('WebMCP discovery, search, citations and Markdown retrieval against publish
  assert.equal(requests.filter(x=>x===origin+'/agent-catalog.json').length,1);
  assert.equal((await call('get_discovery_endpoints')).manifest,origin+'/agent-manifest.json');
 });
+
+
+test('homepage exports preserve the illustrative status of workflows',async()=>{
+ const home=JSON.parse(await (await import('node:fs/promises')).readFile('content/editorial-home.json','utf8'));
+ const doc=documents().find(d=>d.slug==='index');
+ const expected=home.projects.filter(p=>p.steps?.length).length;
+ assert.equal(doc.body.split(home.exampleLabel).length-1,expected);
+ for(const p of home.projects.filter(p=>p.integrations?.length))assert.ok(doc.body.includes('Integration mentions: '+p.integrations.join(', ')));
+});
