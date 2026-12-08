@@ -90,17 +90,17 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 
 | File | Review status |
 | --- | --- |
-| `404.html` | Pending content or redirect validation |
+| `404.html` | Legacy Jekyll source inspected; not the Astro publication template. Actual 404 page reviewed separately. No changes to legacy metadata. |
 | `about/index.md` | Substantive professional-copy revision; removed uncorroborated team-size/deployment detail, preserved project links and front matter, separated technical and personal writing. Astro route source inspected; live rendering and profile-link verification outstanding. |
-| `blog/2026/12/05/commodo-ai-retrospective/index.html` | Pending content or redirect validation |
-| `blog/2026/12/05/constraint-solver-results/index.html` | Source redirect checked: canonical, refresh and fallback link target /blog/constraint-solver-results/; scripts/prepare.mjs copies legacy blog paths. Live HTTP and rendered canonical still outstanding. |
-| `blog/2026/12/05/engineering-beyond-technology/index.html` | Legacy redirect source inspected; canonical, noindex, refresh and fallback link point to unchanged article URL; independent live response pending. |
-| `blog/2026/12/05/local-inference-memory/index.html` | Pending content or redirect validation |
-| `blog/2026/12/05/orchestrata-retrospective/index.html` | Source redirect checked: canonical, refresh and fallback link target /blog/orchestrata-retrospective/; scripts/prepare.mjs copies legacy blog paths. Live HTTP and rendered canonical still outstanding. |
-| `blog/2026/12/05/pdf-incremental-updates/index.html` | Pending content or redirect validation |
-| `blog/2026/12/05/pdfshield-retrospective/index.html` | Pending content or redirect validation |
-| `blog/2026/12/05/retrying-distributed-work/index.html` | Pending content or redirect validation |
-| `blog/index.html` | Pending content or redirect validation |
+| `blog/2026/12/05/commodo-ai-retrospective/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
+| `blog/2026/12/05/constraint-solver-results/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
+| `blog/2026/12/05/engineering-beyond-technology/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
+| `blog/2026/12/05/local-inference-memory/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
+| `blog/2026/12/05/orchestrata-retrospective/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
+| `blog/2026/12/05/pdf-incremental-updates/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
+| `blog/2026/12/05/pdfshield-retrospective/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
+| `blog/2026/12/05/retrying-distributed-work/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
+| `blog/index.html` | Legacy Jekyll source inspected; Astro serves the current research archive from src/pages/blog/index.astro. No changes to legacy metadata. |
 | `index.md` | Reviewed legacy Markdown used for homepage metadata and possible exports; aligned body with current project and writing navigation, preserved front matter. No uncorroborated specific delivery anecdotes retained. Export and live verification outstanding. |
 | `projects/commodo-ai/index.md` | Pending content or redirect validation |
 | `projects/index.md` | Substantive directory review; replaced raw HTML cards with semantic Markdown and project descriptions, linked six historical repositories to their source-reviewed essays, retained project years and front matter. Existing historical evidence records and article sources inspected; no new engineering capability claims or experiments. Build/export/live validation outstanding. |
@@ -165,19 +165,19 @@ These files are candidates, not all independent pages; classify visitor-facing c
 | `src/lib/narration-text.js` | Pending copy classification and review |
 | `src/lib/seo.js` | Pending copy classification and review |
 | `src/lib/social.js` | Pending copy classification and review |
-| `src/pages/404.astro` | Pending copy classification and review |
+| `src/pages/404.astro` | Reviewed actual error-page content; added recovery choices for both archives, projects and home; existing SEO function supplies noindex. New built and browser checks added; CI/live pending. |
 | `src/pages/[...export].md.js` | Pending copy classification and review |
 | `src/pages/[...path].astro` | Route and rendering source inspected: eight Markdown-backed pages use shared Site metadata and ProjectIdentity; no independent narrative copy. Current Markdown content reviews recorded separately; live rendering outstanding. |
 | `src/pages/agent-catalog.json.js` | Pending copy classification and review |
 | `src/pages/agent-profile.json.js` | Pending copy classification and review |
 | `src/pages/blog/[slug].astro` | Pending copy classification and review |
 | `src/pages/blog/[slug].md.js` | Pending copy classification and review |
-| `src/pages/blog/index.astro` | Pending copy classification and review |
+| `src/pages/blog/index.astro` | Visitor-facing copy and navigation reviewed against actual article collection filter and Markdown export; distinguishes research and personal archives, adds project, RSS and Markdown links while preserving metadata and article order. New browser parity test; CI/live pending. |
 | `src/pages/feed.xml.js` | Pending copy classification and review |
 | `src/pages/index.astro` | Reviewed actual homepage template; preserved original front-matter metadata description, limited personal essay preview to six with existing archive link. Source-level navigation inspected; build, responsive/accessibility and live rendering outstanding. |
 | `src/pages/llms-full.txt.js` | Pending copy classification and review |
 | `src/pages/llms.txt.js` | Pending copy classification and review |
-| `src/pages/personal/index.astro` | Pending copy classification and review |
+| `src/pages/personal/index.astro` | Visitor-facing copy and navigation reviewed against actual personal category filter, topic headings and Markdown export; adds research, RSS and Markdown links. Preserves existing anchors, ordering, title and description; new browser parity test, CI/live pending. |
 
 ## Publication verification
 
@@ -265,3 +265,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 - Plain-text sitemap workflow 47969977935 completed successfully on 87b6501, including XML/TXT parity assertions and deployment. Owner's last screenshot shows Google report unresolved; acceptance of text sitemap not yet independently verified. Work and project directory batch removes unsupported deployment details, preserves all existing front matter and links historical repository evidence to public analyses. No owner-exempt technical collections changed. New CI and live checks outstanding.
 
 - Work/project publication workflow 47970735364 succeeded. Live sitemap verification workflow 47971979110 succeeded on cf6abb1: XML, TXT, sitemap index and robots returned HTTP 200 with appropriate media types; XML parsed and text parity passed using a Googlebot user-agent request from GitHub Actions. Actual Google crawler access and Search Console acceptance remain unverified. SEO commit 27d5602 adds exact per-sitemap-page canonical, indexability and favicon existence checks; new CI result pending. No article review status changed.
+
+- Production agent-discovery workflow 47975925376 completed successfully on 849a827: 14 HTTP 200 responses, 88 unique catalog documents matching sitemap, public profile, index/full text and RSS fetched, three Markdown/canonical pairs compared (about, Donation of Constantine, Commodo AI project). WebMCP contract workflow 47975558200 passed with simulated registration; native browser API and named AI providers remain unverified. This run reconciled pinned main (77 article files and eight dated redirects), reviewed archive/404 routes and all eight redirect sources, and addressed raw Jekyll front matter being copied into static HTML. Added build assertions and desktop/mobile archive navigation tests. No owner-exempt engineering collections changed. New CI/live verification pending.

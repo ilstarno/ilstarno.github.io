@@ -22,3 +22,20 @@ const textSitemap=readFileSync('dist/sitemap.txt','utf8');
 assert.equal(textSitemap,locations.slice().sort().join('\n')+'\n','published XML and text sitemap parity');
 assert.ok(readFileSync('dist/robots.txt','utf8').includes('Sitemap: https://ilstarno.github.io/sitemap.txt'));
 console.log('Plain-text sitemap matches all canonical XML locations');
+
+const redirects=readdirSync('blog/2026',{recursive:true}).filter(p=>p.endsWith('/index.html'));
+assert(redirects.length>0,'legacy article redirects');
+for(const p of redirects){
+ const slug=p.split('/').at(-2);
+ const target='/blog/'+slug+'/';
+ const html=readFileSync('dist/blog/2026/'+p,'utf8');
+ assert.match(html,/^<!doctype html>/i,'HTML starts with doctype: '+p);
+ assert(html.includes('content="noindex"'),p+' noindex');
+ assert(html.includes('rel="canonical" href="https://ilstarno.github.io'+target+'"'),p+' canonical');
+ assert(html.includes('content="0;url='+target+'"'),p+' refresh');
+ assert(html.includes('<a href="'+target+'">'),p+' fallback');
+ assert(existsSync('dist'+target+'index.html'),p+' target');
+ assert(!locations.includes('https://ilstarno.github.io/blog/2026/'+p.replace(/index\.html$/,'')),p+' excluded from sitemap');
+}
+assert.match(readFileSync('dist/404.html','utf8'),/<meta name="robots" content="noindex,follow"/,'404 noindex');
+console.log('Validated '+redirects.length+' legacy redirects and error-page indexability');

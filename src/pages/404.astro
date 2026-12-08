@@ -1,4 +1,15 @@
 ---
 import Site from '../layouts/Site.astro';
 ---
-<Site title="Page not found" description="Page not found"><h1>Page not found</h1><a href="/">Return home</a></Site>
+<Site title="Page not found" description="Page not found">
+  <h1>Page not found</h1>
+  <p>The address you followed does not match a published page. If you arrived through an older link, the article or project may still be available in one of the directories below.</p>
+  <nav aria-label="Find a published page">
+    <ul>
+      <li><a href="/blog/">Research and technical writing</a> — software systems, architecture and engineering articles.</li>
+      <li><a href="/personal/">Personal blog</a> — essays on history, science, society and public affairs.</li>
+      <li><a href="/projects/">Projects</a> — software and independent engineering projects.</li>
+      <li><a href="/">Return home</a></li>
+    </ul>
+  </nav>
+</Site>
