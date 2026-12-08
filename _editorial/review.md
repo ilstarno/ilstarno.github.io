@@ -92,7 +92,7 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 | File | Review status |
 | --- | --- |
 | `404.html` | Legacy Jekyll source inspected; not the Astro publication template. Actual 404 page reviewed separately. No changes to legacy metadata. |
-| `about/index.md` | Substantive professional-copy revision; removed uncorroborated team-size/deployment detail, preserved project links and front matter, separated technical and personal writing. Astro route source inspected; live rendering and profile-link verification outstanding. |
+| `about/index.md` | Owner-directed substantive professional repositioning: application architecture, scalable systems, connectivity, PBX/VoIP/SIP and postal services; explicit owner-provided domain experience distinguished from representative architectural discussion. Description updated intentionally; URL preserved. CI/live rendering pending. |
 | `blog/2026/12/05/commodo-ai-retrospective/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
 | `blog/2026/12/05/constraint-solver-results/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
 | `blog/2026/12/05/engineering-beyond-technology/index.html` | Reviewed source canonical, noindex, immediate refresh and fallback target; matching article exists in pinned main tree. Source front matter retained; prepare step now removes it from served HTML. Built redirect assertions added; CI and live navigation pending. |
@@ -170,7 +170,7 @@ These files are candidates, not all independent pages; classify visitor-facing c
 | `src/pages/[...export].md.js` | Inspected static paths and shared Markdown formatter; excludes article routes and private records. New CI/live parity pending. |
 | `src/pages/[...path].astro` | Route and rendering source inspected: eight Markdown-backed pages use shared Site metadata and ProjectIdentity; no independent narrative copy. Current Markdown content reviews recorded separately; live rendering outstanding. |
 | `src/pages/agent-catalog.json.js` | Reviewed public catalog mapping; added structured contextual photograph credits and source/license URLs without altering article text, headings or canonical URLs. New CI/live parity pending. |
-| `src/pages/agent-profile.json.js` | Inspected public profile mapping; examplesAreIllustrative already explicit. Underlying product claim evidence remains separate; new CI/live parity pending. |
+| `src/pages/agent-profile.json.js` | Aligned public professional focus and domain experience with owner-directed About revision; preserved product and illustrative-example mapping. CI/live parity pending. |
 | `src/pages/blog/[slug].astro` | Reviewed breadcrumb, description, source body, cover/media, related-reading and Markdown navigation. Shared photograph components corrected; no independent narrative copy altered. New CI/live rendering outstanding. |
 | `src/pages/blog/[slug].md.js` | Replaced separate formatter with shared canonical Markdown formatter; source URL and photograph attribution now retained without changing article body or metadata. New parity tests; CI/live pending. |
 | `src/pages/blog/index.astro` | Visitor-facing copy and navigation reviewed against actual article collection filter and Markdown export; distinguishes research and personal archives, adds project, RSS and Markdown links while preserving metadata and article order. New browser parity test; CI/live pending. |
@@ -319,3 +319,6 @@ These files are candidates, not all independent pages; classify visitor-facing c
 
 
 - Pinned main e8a616e: 165 tracked paths present, 78 posts, zero missing paths or untracked articles. Six preceding push workflows succeeded; electric-car workflow 48129565238 build, browser tests, deployment, sitemap and agent discovery checks passed. Energy essay follow-up consulted FlashAttention conference PDF (printed pp. 2 and 5 visually inspected) and Luccioni et al. revised arXiv HTML §§3.2 and 4.2.1; added original storage arithmetic and service-routing critique, no benchmark claims or reproduced figures. Direct electric-car article URL inaccessible. No imported imagery, metadata, URL or owner-exempt engineering changes. New CI/live verification pending.
+
+
+- Owner-directed About revision prioritizes application architecture, scalable systems, connectivity and communications (PBX/VoIP/SIP); postal services replaces narrow transactional-printing framing. Work page and agent profile aligned. No employer names, metrics or unconfirmed deployment details added. CI/live verification pending.

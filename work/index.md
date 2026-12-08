@@ -40,15 +40,15 @@ The [pdfShield project](/projects/pdfshield/) concerns the document-processing l
 
 ## Connecting communications systems {#communications}
 
-A contact centre brings together people, voice infrastructure and the applications through which work is assigned and recorded. A browser session and a telephone call may survive different interruptions. A communication adapter cannot assume that the disappearance of a user interface means that the corresponding call has ended.
+A contact centre brings together people, PBX and VoIP infrastructure, SIP signalling and the applications through which work is assigned and recorded. Signalling, media transport and application events must be treated as distinct concerns. A browser session and a telephone call may survive different interruptions. A communication adapter cannot assume that the disappearance of a user interface means that the corresponding call has ended.
 
 The operational representation should separate session identity, communication state and work ownership. When connectivity is lost, the application must establish which responsibilities can safely be reassigned and which require confirmation from the communication system. A useful interface makes uncertain states visible instead of silently interpreting them as success or failure.
 
 This is another instance of the distinction between an application event and the external event it is intended to describe, examined in [Framing and transaction boundaries in peripheral protocols](/blog/cctalk-protocol-boundaries/).
 
-## Coordinating distributed print jobs
+## Postal services and distributed fulfilment
 
-A print job may produce a physical document that cannot simply be rolled back. A worker that loses its connection after submitting an instruction may have no immediate evidence of whether the printer accepted it. Resubmitting the job without considering that ambiguity can duplicate the physical output.
+Postal workflows coordinate information systems with physical production and fulfilment. One example is distributed document production: a print job may produce a physical document that cannot simply be rolled back. A worker that loses its connection after submitting an instruction may have no immediate evidence of whether the printer accepted it. Resubmitting the job without considering that ambiguity can duplicate the physical output.
 
 Durable execution begins with a stable operation identifier, a recorded intent and a way to reconcile the outcome. A retry policy is useful only when the receiving system can recognize the same operation or provide reliable status evidence. Otherwise an unresolved operation may need explicit reconciliation rather than automatic repetition.
 
