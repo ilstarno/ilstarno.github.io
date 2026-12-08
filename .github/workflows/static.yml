@@ -55,3 +55,43 @@ jobs:
             cat "/tmp/$path.headers"
           done
           python3 -c 'import xml.etree.ElementTree as E; a=E.parse("/tmp/sitemap.xml.body").getroot(); ns="{http://www.sitemaps.org/schemas/sitemap/0.9}"; urls=[x.text for x in a.iter(ns+"loc")]; assert urls and sorted(urls)==sorted(open("/tmp/sitemap.txt.body").read().splitlines()); assert E.parse("/tmp/sitemap-index.xml.body").getroot().tag==ns+"sitemapindex"'
+      - name: Verify public agent discovery and retrieval
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+          base = 'https://ilstarno.github.io'
+          def get(url):
+              assert urllib.parse.urlsplit(url).netloc == 'ilstarno.github.io', url
+              with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent':'PublicAgentInteropCheck/1.0'}), timeout=30) as r:
+                  assert r.status == 200 and r.url == url, (r.status,r.url,url)
+                  body = r.read()
+                  print(r.status, r.headers.get_content_type(), len(body), url)
+                  return body
+          manifest = json.loads(get(base+'/agent-manifest.json'))
+          assert manifest['origin'] == base
+          interfaces = manifest['interfaces']
+          catalog = json.loads(get(interfaces['catalog']))
+          assert len(catalog) == manifest['documentCount'] and len(catalog) > 0
+          assert len({d['id'] for d in catalog}) == len(catalog)
+          assert len({d['url'] for d in catalog}) == len(catalog)
+          assert json.loads(get(interfaces['profile']))['name'] == 'Indrit Zeqiri'
+          index = get(interfaces['llms']).decode()
+          full = get(interfaces['fullText']).decode()
+          assert index.strip() and len(full) > len(index)
+          assert b'registerTool' in get(interfaces['webmcp']['script'])
+          ET.fromstring(get(interfaces['rss']))
+          sitemap = ET.fromstring(get(interfaces['sitemap']))
+          urls = {x.text for x in sitemap.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+          assert urls == {d['url'] for d in catalog}
+          for d in catalog:
+              assert '_editorial' not in d['id'] and '_editorial' not in d['markdown']
+              assert d['url'].startswith(base+'/') and d['markdown'].startswith(base+'/')
+              assert d['title'] and d['text']
+          samples = [next(d for d in catalog if d['id'] == 'about'),next(d for d in catalog if d['id'].startswith('blog/')),next(d for d in catalog if d['id'].startswith('projects/'))]
+          for d in samples:
+              text = get(d['markdown']).decode()
+              assert d['text'].strip() in text, d['id']
+              assert b'rel="canonical"' in get(d['url'])
+          print('PASS: public discovery, catalog, sitemap parity and three citation/Markdown retrieval paths;',len(catalog),'documents')
+          PY
