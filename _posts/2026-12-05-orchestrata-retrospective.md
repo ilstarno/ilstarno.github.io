@@ -31,6 +31,33 @@ Nothing in this example requires prediction, machine learning or a geographical 
 
 The capacity version of this problem is represented in the public engine by the capacity-matching module. That narrower structure deserves its own algorithm rather than treating every possible assignment as a candidate for general-purpose enumeration. The distinction between a specialized solver and a reusable modelling interface is not a contradiction: a useful interface can expose the structure that makes a specialized method applicable.
 
+## Two different meanings of serving as much demand as possible
+
+The three-job example above asks how many jobs can be assigned. That is an important question when a service has more requests than available capacity. But maximizing the number of assignments and minimizing the consequences of leaving requests unserved are not necessarily the same problem.
+
+Consider a small batch of service requests. Worker A can carry out an urgent inspection, and worker B can carry out a routine visit. Each has capacity for one job. The inspection has a service cost of two units and an omission cost of twenty; the routine visit has a service cost of seven and an omission cost of three. These are hypothetical units of operational preference, not monetary amounts or measured outcomes.
+
+| Plan | Jobs served | Service cost | Omission cost | Combined cost |
+| --- | ---: | ---: | ---: | ---: |
+| Both jobs | 2 | 9 | 0 | 9 |
+| Inspection only | 1 | 2 | 3 | 5 |
+| Routine visit only | 1 | 7 | 20 | 27 |
+| Neither | 0 | 0 | 23 | 23 |
+
+A policy that first maximizes coverage selects the first plan. A policy that minimizes the sum of service and omission costs selects the second. Both satisfy the eligibility and capacity constraints. The second leaves a job unassigned even though a qualified worker has spare capacity. This is a consequence of the objective, not an error in the allocation.
+
+The engine makes this distinction explicit in two related implementations. Its [weighted capacity matcher](https://github.com/ilstarno/orchestrata-engine/blob/cdb2a8d2f321e912d3a88697630d84f15b488a42/crates/solver/src/capacity_matching/weighted/solve.rs) builds a directed network in which each job supplies at most one unit of flow, eligible job-to-worker edges carry the stated service costs, and worker-to-sink edges impose count capacities. It augments the flow until no additional assignment can be made. The stated objective is maximum cardinality followed by minimum service cost among those maximum-cardinality assignments.
+
+The [penalized matcher](https://github.com/ilstarno/orchestrata-engine/blob/cdb2a8d2f321e912d3a88697630d84f15b488a42/crates/solver/src/capacity_matching/weighted/penalized/solve.rs) introduces an additional edge directly from each job to the sink, carrying the cost of not serving that job. Every job can therefore contribute one unit of flow, either through an eligible worker or through its omission edge. The objective becomes minimizing combined cost. There is no secondary rule that prefers greater coverage when combined costs are equal.
+
+Both implementations share a [residual network](https://github.com/ilstarno/orchestrata-engine/blob/cdb2a8d2f321e912d3a88697630d84f15b488a42/crates/solver/src/capacity_matching/weighted/network.rs) that records reverse edges with the opposite cost. An augmentation can undo an earlier allocation as part of finding a better one. This is why a successive shortest-path method is not merely a greedy policy that commits permanently to the cheapest visible assignment. The implementation maintains node potentials for its shortest-path calculations.
+
+The distinction has consequences for the application interface. A dispatcher must know whether leaving work unassigned is an authorized option or a last resort when the available resources cannot serve every request. A penalty is a representation of an operational judgment, not evidence that the judgment is appropriate. In the example, raising the routine omission cost above seven makes serving it preferable; setting it to seven makes the two plans equally costly under the combined objective. If an inspection must occur regardless of relative cost, the application should enforce that requirement rather than relying on a large but finite penalty.
+
+The two matchers are deliberately narrower than general scheduling: their capacities count independent unit-demand jobs, not working hours, and neither represents overlapping appointments or travel between visits. Two tasks that fit a worker's count capacity can still be impossible to perform in the same afternoon. A contact-centre application may find count-based allocation useful for a small batch of requests; a shift scheduler needs a different representation of time, continuity and skill coverage.
+
+An important part of the contract is therefore not only the returned assignment but the objective that produced it, the meaning of capacity and the policy governing omitted work. The [weighted assignment result](https://github.com/ilstarno/orchestrata-engine/blob/cdb2a8d2f321e912d3a88697630d84f15b488a42/crates/solver/src/capacity_matching/weighted/assignment.rs) reports assigned count and service cost; the [penalized result](https://github.com/ilstarno/orchestrata-engine/blob/cdb2a8d2f321e912d3a88697630d84f15b488a42/crates/solver/src/capacity_matching/weighted/penalized/assignment.rs) separately reports service, omission and combined cost. Preserving that distinction at the application boundary allows an operator to ask a more useful question than whether the solver succeeded: what exactly did the chosen policy ask it to achieve?
+
 ## The model is an interpretation of the operation
 
 An operational model is more than a collection of data. Its variables and domains identify the choices that the planner is authorized to make. Its constraints identify the relationships that must hold between those choices. Its objective describes how one acceptable result is preferred to another.

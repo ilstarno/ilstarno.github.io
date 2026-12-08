@@ -18,7 +18,9 @@ The same modelling approach can be applied to workforce scheduling, field servic
 | Bounded local search | Verified feasible incumbent, when found, with a stop reason |
 | Solution verification | Checks assignment domains, hard conditions and the reported score |
 | Plan comparison | Records changes between verified assignments, distinguishing removed domain values from changes whose causes are not established |
-| Specialized methods | Capacity matching and bounded pickup-and-delivery route construction |
+| Specialized methods | Capacity matching, weighted matching, matching with explicit omission costs, and bounded pickup-and-delivery route construction |
+
+For independent unit-demand jobs, the [weighted matcher](https://github.com/ilstarno/orchestrata-engine/blob/cdb2a8d2f321e912d3a88697630d84f15b488a42/crates/solver/src/capacity_matching/weighted/solve.rs) maximizes coverage before minimizing service cost. The [penalized matcher](https://github.com/ilstarno/orchestrata-engine/blob/cdb2a8d2f321e912d3a88697630d84f15b488a42/crates/solver/src/capacity_matching/weighted/penalized/solve.rs) instead minimizes service and omission costs together, so an eligible job may remain unassigned. These are different policy choices. Both count jobs rather than hours and are limited to 200 jobs and 200 workers; neither models calendars or travel. For a worked example, see [Planning is more than finding a route](/blog/orchestrata-retrospective/).
 
 The routing constructor uses caller-supplied travel times. It is not a mapping or traffic service. The engine's [README](https://github.com/ilstarno/orchestrata-engine/blob/cdb2a8d2f321e912d3a88697630d84f15b488a42/README.md) documents its interfaces and current input limits, along with its native C ABI and language bindings.
 
