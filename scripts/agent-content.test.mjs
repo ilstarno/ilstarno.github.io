@@ -107,3 +107,19 @@ test('lightweight index, section fragments and Markdown integrity',async()=>{
  assert.deepEqual(sections('## Same\n\n## Same\n').map(s=>s.id),['section-same','section-same-2']);
  assert.equal((await manifest().json()).interfaces.index,'https://ilstarno.github.io/agent-index.json');
 });
+
+test('explicit link graph and read-only OpenAPI discovery',async()=>{
+ const {citationGraph}=await import('../src/lib/citation-graph.js');
+ const {GET}=await import('../src/pages/openapi.json.js');
+ const graph=citationGraph(), ids=new Set(graph.nodes.map(n=>n.id));
+ assert.equal(ids.size,graph.nodes.length);
+ assert.equal(graph.nodes.filter(n=>n.kind==='document').length,documents().length);
+ assert(graph.edges.length>0);
+ for(const edge of graph.edges){assert(ids.has(edge.source));assert(ids.has(edge.target));assert.match(edge.href,/^https?:\/\//);}
+ const fixture=citationGraph([{slug:'a',title:'A',url:'https://ilstarno.github.io/a/',body:'[B](/b/#part) [external](https://example.org/) [unsafe](javascript:alert) \x60[not a link](https://example.net/)\x60'},{slug:'b',title:'B',url:'https://ilstarno.github.io/b/',body:''}]);
+ assert.equal(fixture.edges.length,2);assert.equal(fixture.edges[0].target,'b');assert.equal(fixture.edges[0].href,'https://ilstarno.github.io/b/#part');
+ const api=await GET().json();assert.equal(api.openapi,'3.1.0');
+ for(const path of Object.values(api.paths))assert.deepEqual(Object.keys(path),['get']);
+ const info=await manifest().json();assert.equal(info.interfaces.openapi,'https://ilstarno.github.io/openapi.json');assert.equal(info.interfaces.graph,'https://ilstarno.github.io/agent-graph.json');
+ assert.equal(api.paths['/agent-sections/{slug}.json'].get.parameters[0].schema.enum.length,documents().filter(d=>d.slug.startsWith('blog/')).length);
+});
