@@ -83,7 +83,7 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 | `_posts/2026-12-05-the-day-the-web-became-public.md` | CI passed (47910606307); substantial historical and architectural rewrite; 1989 and November 1990 original proposals, CERN historical and licensing accounts, May 1993 and November 1994 archival announcements, W3C 2004 architecture and patent-policy history, RFC 1945 and 3986, Berners-Lee chronology and Katz/Shapiro 1985 bibliographic record consulted. Original integration-count example checked (three rows); both media registries inspected, no matching entry; no imported images. Full Katz/Shapiro paper not accessed; independent live rendering outstanding. |
 | `_posts/2026-12-05-the-price-of-cheap-software.md` | CI passed (47923517664); substantial rewrite; GAO 2020 chapters 4 and 11 (printed pp. 39 and 130 screenshots inspected), Lehman 1980 abstract, Parnas 1994 abstract and indexed opening, Williamson 2009 indexed lecture introduction, UK Service Standard and open standards/cloud lock-in guidance, NIST SSDF 1.1 publication abstract consulted. Original hypothetical staff-effort and sensitivity tables; 13 arithmetic assertions passed; no financial figures or third-party images. Both media registries and ArticleVisual checked. Full Lehman/Parnas/Williamson texts and empirical validation outstanding; new CI and independent live rendering pending. |
 | `_posts/2026-12-05-the-value-of-understanding.md` | CI passed (47890599385); substantial rewrite; Dijkstra 1972 original HTML, Naur 1985 bibliographic record and HTML transcription listing, Hoare 1969 publisher abstract, RFC 9110 §9.2.2, QuickCheck Chalmers abstract and DBLP DOI record, Peng et al. 2023 and Becker et al. 2025 preprint abstracts, METR 24 February 2026 methodology update, Bastani et al. 2025 PNAS abstract and main findings consulted. Original retry history, sorting property and review-capacity tables; five executable checks including 121 sequences, reproducible model in _editorial/understanding-model.cjs. Both media registries and ArticleVisual checked; no imported photograph or body image. Full historical and empirical research texts, study replication and independent live rendering outstanding; CI pending. |
-| `_posts/2026-12-05-time-away-from-the-screen.md` | Substantial reflective rewrite; Sio/Ormerod 2009 PubMed abstract, Leroy 2009 publisher abstract/DOI and ILO January 2023 working-time report overview consulted. Original argument on attention, allocation of saved time and institutional scheduling; hypothetical examples explicitly distinguished from evidence. Both media registries inspected, no matching entries or imported images. Complete academic papers and ILO report, CI and independent live rendering outstanding; not fully certified. |
+| `_posts/2026-12-05-time-away-from-the-screen.md` | CI passed (47965141808); substantial reflective rewrite; Sio/Ormerod 2009 PubMed abstract, Leroy 2009 publisher abstract/DOI and ILO January 2023 working-time report overview consulted. Original argument on attention, allocation of saved time and institutional scheduling; hypothetical examples explicitly distinguished from evidence. Both media registries inspected, no matching entries or imported images. Complete academic papers and ILO report, CI and independent live rendering outstanding; not fully certified. |
 | `_posts/2026-12-06-donation-of-constantine.md` | Substantial essay; Coleman edition and introduction, Eusebius IV.61–64, council canons, Fried bibliographic summary and Renaissance Quarterly article checked; linked primary texts and extended reception analysis. Remaining bibliography, eighth-century chronology, live related links and visual rights need review. |
 
 ## Pages and redirects (19)
@@ -91,7 +91,7 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 | File | Review status |
 | --- | --- |
 | `404.html` | Pending content or redirect validation |
-| `about/index.md` | Pending content or redirect validation |
+| `about/index.md` | Substantive professional-copy revision; removed uncorroborated team-size/deployment detail, preserved project links and front matter, separated technical and personal writing. Astro route source inspected; live rendering and profile-link verification outstanding. |
 | `blog/2026/12/05/commodo-ai-retrospective/index.html` | Pending content or redirect validation |
 | `blog/2026/12/05/constraint-solver-results/index.html` | Source redirect checked: canonical, refresh and fallback link target /blog/constraint-solver-results/; scripts/prepare.mjs copies legacy blog paths. Live HTTP and rendered canonical still outstanding. |
 | `blog/2026/12/05/engineering-beyond-technology/index.html` | Legacy redirect source inspected; canonical, noindex, refresh and fallback link point to unchanged article URL; independent live response pending. |
@@ -101,7 +101,7 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 | `blog/2026/12/05/pdfshield-retrospective/index.html` | Pending content or redirect validation |
 | `blog/2026/12/05/retrying-distributed-work/index.html` | Pending content or redirect validation |
 | `blog/index.html` | Pending content or redirect validation |
-| `index.md` | Pending content or redirect validation |
+| `index.md` | Reviewed legacy Markdown used for homepage metadata and possible exports; aligned body with current project and writing navigation, preserved front matter. No uncorroborated specific delivery anecdotes retained. Export and live verification outstanding. |
 | `projects/commodo-ai/index.md` | Pending content or redirect validation |
 | `projects/index.md` | Pending content or redirect validation |
 | `projects/orchestrata/index.md` | CI passed (47830012758); substantive content review against pinned engine source; result contracts and input responsibilities clarified, metadata retained, no unsupported scale or production claims. External project site and live rendering not verified; CI pending. |
@@ -118,7 +118,7 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 | `content/article-media.json` | Removed duplicate Justinian mosaic with conflicting licensing metadata; empty registry now; ArticleVisual supplies the single credited cover. Live rendering pending. |
 | `content/brands.json` | Pending accuracy, rights and public-copy review |
 | `content/cube.json` | Pending accuracy, rights and public-copy review |
-| `content/editorial-home.json` | Pending accuracy, rights and public-copy review |
+| `content/editorial-home.json` | Substantive visitor-facing review against actual Astro consumer; clarified project purposes, marked local model milestone as a development update, removed financial figures from illustrative document workflow, scoped optimization and memory examples. Owner-reported engineering claims preserved; integration evidence, brand rights and interactive rendering outstanding. |
 | `content/experience.json` | Pending accuracy, rights and public-copy review |
 | `content/home.json` | Pending accuracy, rights and public-copy review |
 | `content/project-imagery.json` | Pending accuracy, rights and public-copy review |
@@ -174,7 +174,7 @@ These files are candidates, not all independent pages; classify visitor-facing c
 | `src/pages/blog/[slug].md.js` | Pending copy classification and review |
 | `src/pages/blog/index.astro` | Pending copy classification and review |
 | `src/pages/feed.xml.js` | Pending copy classification and review |
-| `src/pages/index.astro` | Pending copy classification and review |
+| `src/pages/index.astro` | Reviewed actual homepage template; preserved original front-matter metadata description, limited personal essay preview to six with existing archive link. Source-level navigation inspected; build, responsive/accessibility and live rendering outstanding. |
 | `src/pages/llms-full.txt.js` | Pending copy classification and review |
 | `src/pages/llms.txt.js` | Pending copy classification and review |
 | `src/pages/personal/index.astro` | Pending copy classification and review |

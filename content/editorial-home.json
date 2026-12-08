@@ -1,6 +1,6 @@
 {
-  "title": "Engineering for the real economy.",
-  "intro": "Software products and research focused on reducing operational costs, improving decisions and automating complex business processes.",
+  "title": "Indrit Zeqiri — software engineering and research",
+  "intro": "Independent software projects and technical research on operational planning, local AI, document integrity and reliable systems. Explore the implementations, architectural decisions and essays behind the work.",
   "projectsLabel": "Projects",
   "researchLabel": "Research and technical notes",
   "allResearch": "All research",
@@ -25,17 +25,17 @@
         },
         {
           "title": "Execution",
-          "description": "Admit the workload only when the budget permits.",
+          "description": "Compare the illustrative memory requirement with the stated budget before execution.",
           "example": "Available: 8 GiB\nRequired: 7 GiB",
           "icon": "play"
         }
       ],
-      "detail": "Development milestone: Qwen 3.8 27B and Inkling Mini running on consumer hardware"
+      "detail": "Project development update: Qwen 3.8 27B and Inkling Mini on consumer hardware"
     },
     {
       "name": "pdfShield",
       "category": "Document infrastructure",
-      "description": "Production-grade PDF infrastructure for document reading, generation, AcroForms, bookmarks, annotations, signatures, electronic seals, archival documents and embedded OCR. Connect documents with business applications and AI agents.",
+      "description": "A reusable PDF engine for document generation, reading, interactive forms, annotations, bookmarks, signatures, electronic seals, archival formats and OCR. Designed to connect document operations with business applications.",
       "href": "/projects/pdfshield/",
       "detail": "Complete enterprise PDF core · In production",
       "integrations": [
@@ -48,13 +48,13 @@
         {
           "title": "PDF",
           "description": "An incoming agreement contains business information.",
-          "example": "Agreement #1042\nCustomer: Northwind\nAnnual value: €12,000",
+          "example": "Agreement #1042\nCustomer reference: C-018\nStatus: Draft",
           "icon": "file"
         },
         {
           "title": "Data",
           "description": "A structured representation can be passed to an application or agent.",
-          "example": "{\n  \"agreement\": 1042,\n  \"annualValue\": 12000,\n  \"currency\": \"EUR\"\n}",
+          "example": "{\n  \"agreement\": 1042,\n  \"customerRef\": \"C-018\",\n  \"status\": \"draft\"\n}",
           "icon": "database"
         },
         {
@@ -68,7 +68,7 @@
     {
       "name": "Orchestrata",
       "category": "Operational optimization",
-      "description": "Plan work, allocate resources and make better decisions under real operational constraints.",
+      "description": "Assign work to available people and resources while respecting skills, time windows and operational requirements. Compare feasible plans and inspect their constraints.",
       "href": "/projects/orchestrata/",
       "steps": [
         {
@@ -85,7 +85,7 @@
         },
         {
           "title": "Allocation",
-          "description": "A feasible illustrative assignment.",
+          "description": "An illustrative assignment satisfying the stated skills constraints.",
           "example": "Alex → Job A\nSam → Job B",
           "icon": "network"
         }
@@ -107,9 +107,9 @@
   "exampleLabel": "Illustrative workflow",
   "news": {
     "label": "Commodo AI · Development milestone",
-    "title": "Large AI models. Consumer hardware.",
-    "description": "Commodo AI now reports local execution of Qwen 3.8 27B and Inkling Mini.",
+    "title": "Local inference on consumer hardware",
+    "description": "A development update from Commodo AI on running Qwen 3.8 27B and Inkling Mini locally.",
     "href": "/blog/commodo-consumer-device-models/",
-    "action": "Read the announcement"
+    "action": "Read the development update"
   }
 }

@@ -3,35 +3,38 @@ layout: default
 title: About
 description: Software engineering, architecture and technical leadership focused on business operations, independent products and applied research.
 ---
+
 # About
 
-Software engineering, architecture and technical leadership, with a focus on turning complex business problems into reliable software.
+I am Indrit Zeqiri, a software engineer and architect working on enterprise systems, operational software and independent research. My interests range from the way business processes are represented in software to the details of execution, persistence and resource ownership.
 
-The work spans logistics, telecommunications, transactional printing, digital identity and education. Across these industries, the recurring challenge has been connecting people, information and operational processes without introducing unnecessary complexity.
+## Engineering practice
 
-## Engineering and delivery
+My work spans logistics, telecommunications, transactional printing, digital identity and education. These domains differ considerably, but they share a recurring problem: a system must preserve the meaning of a business operation as it moves between people, applications and infrastructure.
 
-Experience extends from the initial definition of a business problem through architecture, implementation, deployment and ongoing operation. It includes leading a team of ten engineers to deliver a distributed logistics platform, building integrated enterprise applications, connecting communications systems and developing software for regulated digital transactions.
+The technical work includes requirements analysis, architecture, implementation, migration, deployment and maintenance, as well as technical leadership. I am interested in how decisions made during implementation affect the ability to understand, operate and change a system later.
 
-The emphasis is on understanding the operational problem before choosing the technology: where work is duplicated, where systems fail to communicate, where costs accumulate and where software can make a measurable difference.
+The [engineering work](/work/) section discusses these architectural problems in greater detail.
 
-## Independent products and research
+## Independent projects
 
-- [Commodo AI](/projects/commodo-ai/) — local AI execution and durable agent workloads, with a focus on consumer hardware and control over computing resources.
-- [pdfShield](/projects/pdfshield/) — a completed document engine for complex PDF generation, interactive forms, signatures, agentic contracts and business integrations.
-- [Orchestrata](/projects/orchestrata/) — constraint optimization for operational planning, scheduling and resource allocation.
-- [ZarkWAF](/projects/zarkwaf/) and [pgShield](/projects/pgshield/) — application and database security.
+- [Commodo AI](/projects/commodo-ai/) explores local model execution, memory management and durable AI workloads.
+- [pdfShield](/projects/pdfshield/) is a reusable PDF engine covering document generation, interactive forms, annotations, signatures, seals and archival processing.
+- [Orchestrata](/projects/orchestrata/) addresses constraint optimization in planning, scheduling and resource allocation.
+- [ZarkWAF](/projects/zarkwaf/) and [pgShield](/projects/pgshield/) concern application and database security.
 
-These projects explore how software can reduce dependency on external services, improve operational efficiency and give organizations greater control over their systems.
+The projects have different technical and operational scopes. Their individual pages describe the implementation, research questions and related articles.
 
-## Engineering principles
+## Research and writing
 
-Business requirements come before implementation preferences. Reliability, clear contracts, measurable outcomes and maintainability matter more than the choice of programming language. Research should be supported by reproducible experiments, and software should make its limitations understandable to the people who depend on it.
+The technical collection examines algorithms, programming languages, distributed systems, numerical computation and document formats. A recurring theme is the distinction between a system's intended behaviour and the evidence that establishes its actual behaviour.
 
-The [research collection](/blog/) documents technical investigations, architectural decisions and lessons from building these systems.
+The [personal essays](/personal/) cover history, science, European affairs and the relationship between technological change and institutions. They are separate from product documentation and engineering claims.
 
-## Further information
+## Correspondence
 
-[Engineering work](/work/) · [Projects](/projects/) · [Research](/blog/)
+Technical questions, corrections and discussions are welcome.
+
+[Engineering work](/work/) · [Projects](/projects/) · [Writing](/blog/)
 
 [LinkedIn](https://www.linkedin.com/in/indrit-z-3b6b8ba6/) · [GitHub](https://github.com/ilstarno)

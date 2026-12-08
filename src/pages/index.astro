@@ -9,7 +9,7 @@ import '../components/editorial-home.css';
 const p=page('index.md');
 const recent=papers().filter(p=>p.category!=='personal').slice(0,6);
 ---
-<Site title={p.title} description={home.intro}>
+<Site title={p.title} description={p.description}>
  <div class="editorial-home">
   <section class="editorial-intro">
    <h1>{home.title}</h1>
@@ -29,6 +29,6 @@ const recent=papers().filter(p=>p.category!=='personal').slice(0,6);
    {recent.map(paper=><article><h3><a href={'/blog/'+paper.slug+'/'}>{paper.title} ↗</a></h3><p>{paper.description}</p></article>)}
    <a href="/blog/"><SectionIcon label={home.allResearch}/> ↗</a>
   </section>
-  <section class="editorial-research"><h2>Personal blog</h2>{papers().filter(p=>p.category==='personal').map(p=><article><h3><a href={'/blog/'+p.slug+'/'}>{p.title} ↗</a></h3><p>{p.description}</p></article>)}<a href="/personal/">All personal essays ↗</a></section>
+  <section class="editorial-research"><h2>Personal blog</h2>{papers().filter(p=>p.category==='personal').slice(0,6).map(p=><article><h3><a href={'/blog/'+p.slug+'/'}>{p.title} ↗</a></h3><p>{p.description}</p></article>)}<a href="/personal/">All personal essays ↗</a></section>
  </div>
 </Site>
