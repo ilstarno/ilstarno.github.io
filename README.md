@@ -19,3 +19,25 @@ Projects, experiments and technical notes.
 - [Engineering beyond technology](https://ilstarno.github.io/blog/engineering-beyond-technology/)
 
 [Website](https://ilstarno.github.io/) · [RSS](https://ilstarno.github.io/feed.xml)
+
+
+## Agent interfaces
+
+Public discovery: [manifest](https://ilstarno.github.io/agent-manifest.json), [lightweight index](https://ilstarno.github.io/agent-index.json), [OpenAPI](https://ilstarno.github.io/openapi.json), [link graph](https://ilstarno.github.io/agent-graph.json).
+
+The local read-only MCP adapter requires Node.js 22 or later. Clone this repository and configure an MCP-compatible client with the absolute path to the script:
+
+```json
+{
+  "mcpServers": {
+    "indrit-knowledge": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/ilstarno.github.io/scripts/knowledge-mcp.mjs"
+      ]
+    }
+  }
+}
+```
+
+The adapter uses the published metadata index and verifies Markdown and section hashes. It supports metadata search, document retrieval, section discovery, section retrieval and incremental synchronization. It does not expose a remote MCP endpoint or require API credentials. Client configuration formats vary.
