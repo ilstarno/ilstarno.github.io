@@ -69,6 +69,18 @@ This interpretation does not require the assumption that the document was the so
 
 The more useful question is how the document could alter the language in which those arrangements were justified.
 
+## The problem of locating a medieval author
+
+The debate over the date of the document turns partly on how historians interpret the survival of written evidence. Fried's hypothesis places its composition in the Carolingian political crisis of the early 830s, associating it with Wala of Corbie and Hilduin of Saint-Denis. In their detailed response to his book, Caroline Goodson and Janet Nelson defend the case for a Roman setting while accepting that the intellectual resources of the Frankish world could have supported such a composition.
+
+The difference is not simply a matter of national attribution. If the text emerged in eighth-century Rome, the negotiation of papal authority in Italy provides a particularly relevant context. If it emerged amid the conflicts of the sons of Louis the Pious, its original purpose might instead be understood through controversies over the relationship between imperial unity and ecclesiastical independence.
+
+One example of the difficulty is the resemblance between the imperial titulature in the Constitutum and the succession arrangements promulgated by Charlemagne in 806. As Goodson and Nelson explain (pp. 449–450), resemblance does not by itself settle which text influenced the other. A shared repertoire of imperial expressions is another possible explanation. If a historian uses the resemblance to date the Constitutum after 806, the direction of borrowing must be established by additional evidence.
+
+An archive presents a similar problem. A collection of papal correspondence preserved north of the Alps tells us something about the preservation of those letters and their importance to Frankish readers. It does not follow that an author who drew upon papal language must have lived there. Documents were written, copied, transported and read in different places. The geography of their survival can differ substantially from the geography of their composition.
+
+These distinctions matter because a plausible political motive is not yet an identification of an author. A text can be compatible with several political environments, particularly when those environments maintained close relations with one another. The strongest historical argument must explain not only why a particular group could have produced a document but why competing explanations fit the available evidence less well.
+
 ## The eastern empire and the invented division of Rome
 
 From the perspective of Constantinople, the political geography implied by the Donation presents a fundamental difficulty.
@@ -98,6 +110,22 @@ The distinction between textual authenticity and institutional reception is esse
 Nor did acceptance necessarily entail agreement about every legal consequence. Medieval arguments over the Donation could concern whether Constantine possessed the authority to make such a grant, what the grant meant, or how its provisions should be applied. The dispute over authenticity was only one possible form of criticism.
 
 This is why the history of the document cannot be reconstructed as a simple sequence of universal credulity followed by Renaissance enlightenment. Different readers asked different questions of the text.
+
+## Dante and the limits of an imperial gift
+
+More than a century before Valla's intervention, Dante approached the question from a different direction in the third book of his *Monarchia*. In chapter 10 he examines an argument advanced by defenders of papal authority: if Roman government belonged to the Church by virtue of Constantine's grant, the legitimate exercise of imperial authority would thereafter depend upon the Church.
+
+Dante does not need to establish the date of the document in order to challenge that inference. He argues that the emperor's position does not confer the right to diminish the jurisdiction on which the position itself depends. This is a theory of office, not an account of the authenticity of a charter.
+
+His argument at III.10.12 adds a particularly interesting consequence. If the power to alienate a portion of imperial jurisdiction belonged to one emperor, it would also belong to his successors. Repeated exercise of that supposed power could eventually extinguish the institution from which it was derived.
+
+For Dante, this outcome would contradict the purpose of a universal monarchy. That premise belongs to his own political philosophy; it should not be confused with a neutral description of Roman constitutional practice. His argument does, however, raise a question that survives outside that philosophical framework: whether the occupant of an office is also the proprietor of the authority attached to it.
+
+Dante distinguishes the assignment of possessions for ecclesiastical use from the permanent surrender of imperial jurisdiction (III.10.15–17). A ruler might support an institution without making that institution the source of the ruler's own authority. The legal character of the transfer matters as much as the property being transferred.
+
+Placing Dante beside Valla helps separate two forms of criticism. Dante challenges the legal and political possibility of the alleged act. Valla challenges, among other things, the historical credibility of the document that purports to record it. Neither argument can substitute for the other. An authentic document can record an act beyond the competence of its issuer; a false document can describe an act that would have been lawful had it actually occurred.
+
+The medieval reception of the Donation was therefore already a history of competing interpretations before Renaissance philology established the impossibility of its fourth-century attribution. Dante's intervention reminds us that the authority of a document can be contested without first denying its antiquity.
 
 ## Lorenzo Valla and the language of historical time
 
@@ -164,6 +192,9 @@ The enduring question is not whether a false document can become true through ce
 - Lorenzo Valla, *The Treatise on the Donation of Constantine*, Latin text and English translation by Christopher B. Coleman, Yale University Press, 1922. [Full text and historical introduction](https://www.gutenberg.org/files/70092/70092-h/70092-h.htm).
 - C. Matzukis, [The Donation of Constantine: History and Forgery](https://doi.org/10.1080/10226486.2007.11879085), *Acta Patristica et Byzantina*, 18 (2007), 120–127.
 - [The Limits of Philology: Antonio Agustín and Textual Criticism of Canon Law in Tridentine Europe](https://doi.org/10.1017/rqx.2023.545), *Renaissance Quarterly*, for the reception of Valla's criticism and the modern debate over the Donation's origins.
+- Dante Alighieri, [*Monarchia*, III.10.1–17](https://dante.princeton.edu/cgi-bin/dante/DispMinorWork.pl?REF=III+x+1-17&TITLE=Mon), Latin and English text, Princeton Dante Project.
+- Caroline J. Goodson and Janet L. Nelson, [The Roman contexts of the ‘Donation of Constantine’](https://doi.org/10.1111/j.1468-0254.2010.00306.x), *Early Medieval Europe* 18 (2010), 446–467, especially pp. 447–451.
+- Jan Nelis, [Review of Fried's Donation of Constantine and Constitutum Constantini](https://bmcr.brynmawr.edu/2008/2008.02.21/), *Bryn Mawr Classical Review*, 2008.02.21.
 - Johannes Fried, *Donation of Constantine and Constitutum Constantini: The Misinterpretation of a Fiction and Its Original Meaning*, 2007. [Bibliographic record and summary](https://search.worldcat.org/title/donation-of-constantine-and-constitutum-constantini-the-misinterpretation-of-a-fiction-and-its-original-meaning/oclc/149575337).
 
 Related reading: [Constantine and the eastern empire](/blog/constantine-and-the-eastern-empire/) and [Anna Komnene and imperial authority](/blog/anna-komnene-historian/).
