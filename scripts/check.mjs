@@ -52,3 +52,6 @@ for(const doc of catalog.filter(d=>d.images?.length)){
 }
 assert(!existsSync('dist/_editorial'),'internal editorial material is not published');
 console.log('Historical photograph attribution and editorial output exclusion verified');
+
+for(const doc of catalog){const html=readFileSync('dist'+new URL(doc.url).pathname+'index.html','utf8');assert(!html.includes('class="brand-mention"'),doc.id+' no automatic trademark decoration');}
+console.log('Public prose and labels are free of automatic third-party logo injection');

@@ -1,6 +1,5 @@
 ---
 import SectionIcon from '../components/SectionIcon.astro';
-import {brandMarkup} from '../lib/brands.js';
 import {papers,page} from '../lib/content.js';
 import Site from '../layouts/Site.astro';
 import ProjectFlow from '../components/ProjectFlow.jsx';
@@ -15,13 +14,13 @@ const recent=papers().filter(p=>p.category!=='personal').slice(0,6);
    <h1>{home.title}</h1>
    <div><p>{home.intro}</p><a href="#projects"><SectionIcon label={home.projectsLabel}/> ↓</a><a href="#research"><SectionIcon label={home.researchLabel}/> ↓</a></div>
   </section>
-  <aside class="home-news"><p class="editorial-category">{home.news.label}</p><h2>{home.news.title}</h2><p set:html={brandMarkup(home.news.description)}/><a href={home.news.href}>{home.news.action} ↗</a></aside>
+  <aside class="home-news"><p class="editorial-category">{home.news.label}</p><h2>{home.news.title}</h2><p>{home.news.description}</p><a href={home.news.href}>{home.news.action} ↗</a></aside>
   <section id="projects" class="editorial-projects" aria-label={home.projectsLabel}>
    <h2 class="editorial-section-title"><SectionIcon label={home.projectsLabel}/></h2>
    {home.projects.map((project,i)=><article class={i===0?'editorial-project editorial-feature':'editorial-project'}>
     <div><p class="editorial-category">{project.category}</p><h3><a href={project.href}>{project.name} ↗</a></h3><p>{project.description}</p>
-    {project.detail && <p class="editorial-detail" set:html={brandMarkup(project.detail)}/>}
-    {project.integrations && <div class="editorial-integrations" set:html={brandMarkup(project.integrations.join(' · '))}/>}</div>
+    {project.detail && <p class="editorial-detail">{project.detail}</p>}
+    {project.integrations && <div class="editorial-integrations"><span>Integration references: </span>{project.integrations.join(' · ')}</div>}</div>
     {project.steps && <div><p class="editorial-category">{home.exampleLabel}</p><ProjectFlow client:load steps={project.steps} label={home.exampleLabel}/></div>}
    </article>)}
   </section>

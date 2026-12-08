@@ -1,3 +1,2 @@
-import {brandMarkup} from './brands.js';
 import {rawPapers} from './raw-content.js';
-import fs from 'node:fs';import matter from 'gray-matter';import {marked} from 'marked';export function papers(){return rawPapers().map(p=>({...p,html:brandMarkup(marked.parse(p.body))}));} export function page(path){const {data,content}=matter(fs.readFileSync(path,'utf8'));return {...data,html:brandMarkup(marked.parse(content.replace(/\{%[\s\S]*?\{% endfor %\}/g,'')))}}
+import fs from 'node:fs';import matter from 'gray-matter';import {marked} from 'marked';export function papers(){return rawPapers().map(p=>({...p,html:marked.parse(p.body)}));} export function page(path){const {data,content}=matter(fs.readFileSync(path,'utf8'));return {...data,html:marked.parse(content.replace(/\{%[\s\S]*?\{% endfor %\}/g,''))}}

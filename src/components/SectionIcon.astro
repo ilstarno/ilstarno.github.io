@@ -1,10 +1,8 @@
 ---
-import {brandMarkup} from '../lib/brands.js';
 import {FolderKanban, BookOpen, Code2, FlaskConical, FileText, Briefcase, UserRound, House, ArrowUpRight, Rss} from 'lucide-react';
 const {label}=Astro.props;
 const key=label.toLowerCase();
 const icons={projects:FolderKanban,examples:Code2,example:Code2,research:FlaskConical,'research and technical notes':FlaskConical,'all research':BookOpen,articles:FileText,writing:BookOpen,blog:BookOpen,work:Briefcase,about:UserRound,home:House,rss:Rss,github:ArrowUpRight};
 const Icon=icons[key];
-const branded=brandMarkup(label);
 ---
-{branded!==label ? <span set:html={branded}/> : <span class="section-icon">{Icon && <Icon size={16} aria-hidden="true" focusable="false"/>}<span>{label}</span></span>}
+{<span class="section-icon">{Icon && <Icon size={16} aria-hidden="true" focusable="false"/>}<span>{label}</span></span>}
