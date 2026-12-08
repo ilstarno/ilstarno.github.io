@@ -1,11 +1,11 @@
 ---
-import media from '../../content/article-images.json';
+import {articleImages} from '../lib/article-images.js';
 import {socialKey,socialContext} from '../lib/social.js';
 import {BookOpen,Landmark,FlaskConical,Cpu,Terminal,Database,Network,Code2,Globe,Scale,Heart,ChartNoAxesCombined} from 'lucide-react';
 const {article:p,compact=false}=Astro.props;
 const topic=socialContext('/blog/'+p.slug+'/',p);
 const Icon=p.slug.includes('compiler')?Code2:p.slug.includes('linux')?Terminal:p.slug.includes('oracle')||p.slug.includes('database')?Database:p.slug.includes('kafka')?Network:({History:Landmark,Science:FlaskConical,Technology:Cpu,Europe:Globe,Politics:Scale,Life:Heart,Economics:ChartNoAxesCombined}[topic]||BookOpen);
-const photographs=media[p.slug]||[];
+const photographs=articleImages(p.slug).filter(p=>p.placement==='cover');
 const cover='/assets/social/'+socialKey('/blog/'+p.slug+'/')+'.png';
 ---
-{compact?<span class="article-topic-icon"><Icon size={20} aria-hidden="true"/></span>:<>{photographs.length?photographs.map(photo=><figure class="article-cover historical-photo"><a href={"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(photo.file.replaceAll(" ","_"))}><img src={"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(photo.file.replaceAll(" ","_"))+"?width=960"} alt={photo.caption} loading="lazy" decoding="async" referrerpolicy="no-referrer"/></a><figcaption>{photo.caption} <span>Photo: {photo.author} · <a href={photo.licenseUrl}>{photo.license}</a> · <a href={"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(photo.file.replaceAll(" ","_"))}>Wikimedia Commons</a></span></figcaption></figure>):<figure class="article-cover"><img src={cover} width="1200" height="630" alt="" decoding="async"/><figcaption><Icon size={18} aria-hidden="true"/> {topic}</figcaption></figure>}</>}
+{compact?<span class="article-topic-icon"><Icon size={20} aria-hidden="true"/></span>:<>{photographs.length?photographs.map(photo=><figure class="article-cover historical-photo"><a href={photo.sourceUrl}><img src={photo.imageUrl} width={photo.width} height={photo.height} alt={photo.caption} loading="lazy" decoding="async" referrerpolicy="no-referrer"/></a><figcaption>{photo.caption} <span>Photo: {photo.author} · <a href={photo.licenseUrl}>{photo.license}</a> · <a href={photo.sourceUrl}>Wikimedia Commons</a> · {photo.presentation}</span></figcaption></figure>):<figure class="article-cover"><img src={cover} width="1200" height="630" alt="" decoding="async"/><figcaption><Icon size={18} aria-hidden="true"/> {topic}</figcaption></figure>}</>}

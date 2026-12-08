@@ -39,3 +39,16 @@ for(const p of redirects){
 }
 assert.match(readFileSync('dist/404.html','utf8'),/<meta name="robots" content="noindex,follow"/,'404 noindex');
 console.log('Validated '+redirects.length+' legacy redirects and error-page indexability');
+
+for(const doc of catalog.filter(d=>d.images?.length)){
+ const html=readFileSync('dist'+new URL(doc.url).pathname+'index.html','utf8');
+ const md=readFileSync('dist'+new URL(doc.markdown).pathname,'utf8');
+ for(const photo of doc.images){
+  for(const value of [photo.author,photo.license,photo.sourceUrl,photo.licenseUrl,photo.presentation]){
+   assert(html.includes(value),doc.id+' HTML credit '+value);
+   assert(md.includes(value),doc.id+' Markdown credit '+value);
+  }
+ }
+}
+assert(!existsSync('dist/_editorial'),'internal editorial material is not published');
+console.log('Historical photograph attribution and editorial output exclusion verified');

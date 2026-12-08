@@ -114,8 +114,8 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 
 | File | Review status |
 | --- | --- |
-| `content/article-images.json` | Partial rights review: replaced Justinian photograph after Commons attribution conflicted with originating publisher license; Carole Raddato replacement has Flickr-reviewed CC BY-SA 2.0. Durrës image and actual rendering remain to check. |
-| `content/article-media.json` | Removed duplicate Justinian mosaic with conflicting licensing metadata; empty registry now; ArticleVisual supplies the single credited cover. Live rendering pending. |
+| `content/article-images.json` | Both historical photograph file records and CC deeds rechecked: Meros Feldmaus, own work 9 April 2001, CC BY-SA 3.0; Carole Raddato, Flickr-reviewed 5 February 2017, CC BY-SA 2.0. Retained contextual captions, added rendition dimensions and presentation notes. Shared source and license metadata now exported to HTML, Markdown and JSON; new CI/live rendering outstanding. |
+| `content/article-media.json` | Empty registry confirmed at pinned main; duplicate photograph removed in earlier revision. Shared attribution renderer/export now covers future entries; no imported inline media currently. New CI/live verification outstanding. |
 | `content/brands.json` | Pending accuracy, rights and public-copy review |
 | `content/cube.json` | Pending accuracy, rights and public-copy review |
 | `content/editorial-home.json` | Substantive visitor-facing review against actual Astro consumer; clarified project purposes, marked local model milestone as a development update, removed financial figures from illustrative document workflow, scoped optimization and memory examples. Owner-reported engineering claims preserved; integration evidence, brand rights and interactive rendering outstanding. |
@@ -123,7 +123,7 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 | `content/home.json` | Pending accuracy, rights and public-copy review |
 | `content/project-imagery.json` | Pending accuracy, rights and public-copy review |
 | `content/sculpture.json` | Pending accuracy, rights and public-copy review |
-| `content/site.json` | Public navigation and footer inspected against Site layout; narrowed cookie statement to site behavior and disclosed optional remote browser speech/model downloads and external services. CI/browser/live verification pending; third-party privacy policies not audited. |
+| `content/site.json` | Previous privacy disclosure passed CI (48002309764). Added explicit automatic Wikimedia image loading disclosure for historical essays after source inspection; network trace not audited. New CI/live pending. |
 
 ## Astro public-copy candidates (47)
 
@@ -132,14 +132,14 @@ These files are candidates, not all independent pages; classify visitor-facing c
 | File | Review status |
 | --- | --- |
 | `src/components/AgentDialog.jsx` | Reviewed clipboard implementation and links; clarified that copying a prompt does not send it to an assistant and that interpretations require source checking. New CI/browser verification pending. |
-| `src/components/ArticleMedia.astro` | Pending copy classification and review |
-| `src/components/ArticleVisual.astro` | Pending copy classification and review |
+| `src/components/ArticleMedia.astro` | Reviewed empty-registry rendering and aligned future inline photograph credits with shared provenance helper. No new media imported. New CI/live rendering outstanding. |
+| `src/components/ArticleVisual.astro` | Reviewed both cover paths, contextual captions and attribution links against Commons records. Shared image provenance helper, rendition dimensions and display notes added; no change to generated topic covers. New CI and actual external image loading outstanding. |
 | `src/components/ConstraintSketch.jsx` | Pending copy classification and review |
 | `src/components/EngineeringAtlas.jsx` | Pending copy classification and review |
 | `src/components/ListenDialog.jsx` | Reviewed voice selection and status copy against both narration hooks and MDN SpeechSynthesisVoice.localService; disclose remote browser voice possibility and model download before playback. New CI/browser and device-specific narration verification pending. |
 | `src/components/ProjectFlow.jsx` | Inspected tab interaction and example rendering; homepage explicitly labels workflow illustrative. Existing browser test covers exact output; new CI pending. |
 | `src/components/ProjectIdentity.astro` | Inspected link, image and alt rendering; diagram provenance and full visual verification remain outstanding. |
-| `src/components/ReaderDialog.jsx` | Pending copy classification and review |
+| `src/components/ReaderDialog.jsx` | Inspected dialog title, content slot and close control; no independent narrative copy. Keyboard and assistive-technology verification outstanding. |
 | `src/components/SectionIcon.astro` | Pending copy classification and review |
 | `src/components/Share.jsx` | Inspected platform link construction, native share and manual clipboard paths; no automatic social posting found. Platform-specific behavior and icon rights remain outstanding. |
 | `src/components/ThemeSelect.jsx` | Pending copy classification and review |
@@ -161,17 +161,17 @@ These files are candidates, not all independent pages; classify visitor-facing c
 | `src/layouts/Site.astro` | Inspected public footer, navigation, metadata, sharing, narration and discovery links. Footer disclosure revised in site.json; social asset rights and new browser/live verification pending. |
 | `src/lib/brands.js` | Pending copy classification and review |
 | `src/lib/content.js` | Rendering helper inspected: no independent visitor-facing narrative; uses trusted repository Markdown, marked and brand markup. Security review of raw HTML trust boundary and dependency audit remain separate outstanding work. |
-| `src/lib/export-content.js` | Reviewed generated page and article sources; retained illustrative workflow label before examples and labeled integration mentions in exported homepage. New agent contract test; CI and live parity pending. |
-| `src/lib/narration-text.js` | Pending copy classification and review |
-| `src/lib/seo.js` | Pending copy classification and review |
+| `src/lib/export-content.js` | Previous homepage illustrative-context correction passed CI (48002309764). Added shared photograph credits to full Markdown and full-text export, retaining canonical body and URL. New CI/live parity pending. |
+| `src/lib/narration-text.js` | Inspected heading/paragraph/list selection and sentence chunking; no independent factual copy. Table and code narration coverage and device behavior remain outstanding. |
+| `src/lib/seo.js` | Inspected page, article and software structured data, canonical breadcrumb and supplied date fields; no new dates or metadata changes. External profile verification and full schema validation outstanding. |
 | `src/lib/social.js` | Pending copy classification and review |
 | `src/pages/404.astro` | Reviewed actual error-page content; added recovery choices for both archives, projects and home; existing SEO function supplies noindex. New built and browser checks added; CI/live pending. |
 | `src/pages/[...export].md.js` | Inspected static paths and shared Markdown formatter; excludes article routes and private records. New CI/live parity pending. |
 | `src/pages/[...path].astro` | Route and rendering source inspected: eight Markdown-backed pages use shared Site metadata and ProjectIdentity; no independent narrative copy. Current Markdown content reviews recorded separately; live rendering outstanding. |
-| `src/pages/agent-catalog.json.js` | Pending copy classification and review |
+| `src/pages/agent-catalog.json.js` | Reviewed public catalog mapping; added structured contextual photograph credits and source/license URLs without altering article text, headings or canonical URLs. New CI/live parity pending. |
 | `src/pages/agent-profile.json.js` | Inspected public profile mapping; examplesAreIllustrative already explicit. Underlying product claim evidence remains separate; new CI/live parity pending. |
-| `src/pages/blog/[slug].astro` | Pending copy classification and review |
-| `src/pages/blog/[slug].md.js` | Inspected standalone article Markdown route; title and source body retained, canonical URL available in catalog. New CI/live parity pending. |
+| `src/pages/blog/[slug].astro` | Reviewed breadcrumb, description, source body, cover/media, related-reading and Markdown navigation. Shared photograph components corrected; no independent narrative copy altered. New CI/live rendering outstanding. |
+| `src/pages/blog/[slug].md.js` | Replaced separate formatter with shared canonical Markdown formatter; source URL and photograph attribution now retained without changing article body or metadata. New parity tests; CI/live pending. |
 | `src/pages/blog/index.astro` | Visitor-facing copy and navigation reviewed against actual article collection filter and Markdown export; distinguishes research and personal archives, adds project, RSS and Markdown links while preserving metadata and article order. New browser parity test; CI/live pending. |
 | `src/pages/feed.xml.js` | Inspected RSS source: includes personal and technical articles; corrected channel description. Existing titles and URLs preserved; new CI/live validation pending. |
 | `src/pages/index.astro` | Reviewed actual homepage template; preserved original front-matter metadata description, limited personal essay preview to six with existing archive link. Source-level navigation inspected; build, responsive/accessibility and live rendering outstanding. |
@@ -271,3 +271,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 - Archive/recovery/redirect workflow 47978657316 succeeded. Reconciled main bdebf3e: all 153 tracked paths present, 77 posts, no untracked posts. pgShield and ZarkWAF public project descriptions revised against authoritative protocol and database documentation, not an implementation audit; preceding repository lookups unavailable. No owner-exempt engineering collections changed. New CI/live verification outstanding.
 
 - Security project workflow 47994103697 completed successfully. Reconciled pinned main ea03c86: 153 tracked paths, 0 missing, 77 articles. Reviewed generated public copy, narration/agent disclosures and homepage export context. MDN localService reference and Kokoro model documentation consulted; no device or privacy-network audit claimed. Existing URLs, article metadata and owner-exempt collections preserved. New CI and live verification outstanding.
+
+- Public-copy workflow 48002309764 completed successfully on 77a0049. Pinned tree inventory: 153 tracked paths, no missing paths, 77 posts, no untracked posts. Both existing historical photograph source records and Creative Commons deeds checked (https://commons.wikimedia.org/wiki/File:Mosaic_Durres-Ampitheater.jpg and https://commons.wikimedia.org/wiki/File:The_mosaic_of_Emperor_Justinian_and_his_retinue.jpg). Added shared provenance helper, canonical Markdown source links and consistent photo credits across rendered pages, Markdown, full text and JSON; explicit remote image disclosure and build assertions. No historical article prose, front matter, URLs or owner-exempt engineering collections changed. New CI and external image rendering outstanding.

@@ -69,3 +69,28 @@ test('homepage exports preserve the illustrative status of workflows',async()=>{
  assert.equal(doc.body.split(home.exampleLabel).length-1,expected);
  for(const p of home.projects.filter(p=>p.integrations?.length))assert.ok(doc.body.includes('Integration mentions: '+p.integrations.join(', ')));
 });
+
+test('historical photographs retain source, author, license and context across public exports',async()=>{
+ const {markdown}=await import('../src/lib/export-content.js');
+ const {GET:articleMarkdown,getStaticPaths}=await import('../src/pages/blog/[slug].md.js');
+ const docs=documents();
+ const items=await catalog().json();
+ const expected={'justinian-law-and-empire':['Carole Raddato','CC BY-SA 2.0'],'anna-komnene-dyrrhachium':['Meros Feldmaus','CC BY-SA 3.0']};
+ assert.equal(items.filter(d=>d.images.length).length,Object.keys(expected).length);
+ for(const [slug,[author,license]] of Object.entries(expected)){
+  const d=docs.find(d=>d.slug==='blog/'+slug);
+  const [photo]=d.images;
+  assert.equal(photo.author,author);
+  assert.equal(photo.license,license);
+  assert.equal(photo.placement,'cover');
+  assert.ok(photo.width>0&&photo.height>0);
+  assert.match(photo.sourceUrl,/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+  assert.match(photo.licenseUrl,/^https:\/\/creativecommons\.org\/licenses\/by-sa\//);
+  assert.deepEqual(items.find(x=>x.id===d.slug).images,d.images);
+  const entry=getStaticPaths().find(x=>x.params.slug===slug);
+  const body=await articleMarkdown(entry).text();
+  assert.equal(body,markdown(d));
+  for(const value of [d.url,photo.caption,photo.author,photo.license,photo.sourceUrl,photo.licenseUrl,photo.presentation])assert.ok(body.includes(value),value);
+  if(slug.includes('dyrrhachium'))assert.match(photo.caption,/not a depiction of the 1081 battle/);
+ }
+});

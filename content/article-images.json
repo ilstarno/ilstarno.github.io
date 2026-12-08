@@ -5,7 +5,10 @@
       "author": "Carole Raddato",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "caption": "Justinian and his retinue at San Vitale, Ravenna; sixth-century mosaic in a church consecrated in 547."
+      "caption": "Justinian and his retinue at San Vitale, Ravenna; sixth-century mosaic in a church consecrated in 547.",
+      "width": 960,
+      "height": 654,
+      "presentation": "Displayed as a resized photograph; no editorial alteration to the source image."
     }
   ],
   "anna-komnene-dyrrhachium": [
@@ -14,7 +17,10 @@
       "author": "Meros Feldmaus",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "caption": "Medieval mosaic inside the Roman amphitheatre at Durrës, photographed in 2001. This is archaeological context, not a depiction of the 1081 battle."
+      "caption": "Medieval mosaic inside the Roman amphitheatre at Durrës, photographed in 2001. This is archaeological context, not a depiction of the 1081 battle.",
+      "width": 480,
+      "height": 640,
+      "presentation": "Displayed at its original image proportions; no editorial alteration to the source image."
     }
   ]
 }
