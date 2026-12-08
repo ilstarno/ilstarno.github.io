@@ -141,7 +141,7 @@ What matters for the constitutional argument is the distinction between the numb
 
 A grant of citizenship could therefore be extensive in demographic terms while its immediate electoral consequences remained constrained.
 
-This was not an incidental administrative detail. It was a dispute about the future distribution of political power. The question of enrollment continued into the political struggles associated with Sulpicius and Cinna.
+This was not an incidental administrative detail. It was a dispute about the future distribution of political power. The question of enrollment continued into the political struggles associated with Sulpicius and Cinna. Appian's [account of Cinna's consulship in 87 BCE, 1.64–66](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html#64), is particularly revealing. He links the proposal to distribute new citizens throughout the existing tribes to the campaign for the return of Marius and other exiles. An institutional reform could therefore be both a demand for greater participation and a means of building a political coalition. The two explanations operate at different levels: the interests of recently enfranchised citizens need not have been identical to the purposes of the magistrates supporting them. Appian's retrospective account cannot establish the motives of every participant, but it makes clear that the dispute did not end with the passage of the citizenship laws.
 
 ## The geography of political participation
 
@@ -194,7 +194,7 @@ That connection is the enduring intellectual interest of Roman citizenship. The 
 - Cicero, *In Verrem*, second action, 2.5.160–170. [English text](https://www.attalus.org/cicero/verres25_3.html).
 - Decree of Pompeius Strabo, CIL I² 709 (89 BCE). [Latin text and translation](https://droitromain.univ-grenoble-alpes.fr/Anglica/pompei_johnson.html).
 - British Museum, [Silver denarii of the Roman Social War](https://artsandculture.google.com/asset/silver-denarii-of-the-roman-social-war/aQF2m6ERYb-KzQ?hl=en), collection display.
-- Appian, *Civil Wars*, Book I, sections 21, 23, 34–36, 49, 53 and 55. [Text](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html).
+- Appian, *Civil Wars*, Book I, sections 21, 23, 34–36, 49, 53, 55 and 64–66. [Text](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html).
 - Velleius Paterculus, *Roman History*, 2.20.2. [Text](https://penelope.uchicago.edu/thayer/e/roman/texts/velleius_paterculus/2a%2A.html).
 - Federico Santangelo (ed. and trans.), *Late Republican Rome, 88–31 BC*, Cambridge University Press, section A10. [Source collection excerpt](https://assets.cambridge.org/97810093/83356/excerpt/9781009383356_excerpt.pdf).
 - Seth Kendall, *The Struggle for Roman Citizenship: Romans, Allies, and the Wars of 91–77 BCE*, 2013. [Review by Andrea Raggi, *Bryn Mawr Classical Review* (2014)](https://bmcr.brynmawr.edu/2014/2014.09.13/).
