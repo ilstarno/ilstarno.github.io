@@ -38,3 +38,20 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Verify public sitemap delivery
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://ilstarno.github.io
+          for attempt in {1..12}; do
+            if curl --fail --silent --show-error --max-time 30 "$base/sitemap.xml" -o /tmp/live-sitemap.xml && curl --fail --silent --show-error --max-time 30 "$base/robots.txt" -o /tmp/live-robots.txt && python3 -c 'import xml.etree.ElementTree as E; r=E.parse("/tmp/live-sitemap.xml").getroot(); assert r.tag=="{http://www.sitemaps.org/schemas/sitemap/0.9}urlset"; assert len(r)>0; assert all(x.text.startswith("https://ilstarno.github.io/") for x in r.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")); assert "Sitemap: https://ilstarno.github.io/sitemap.xml" in open("/tmp/live-robots.txt").read()'; then
+              break
+            fi
+            if [ "$attempt" -eq 12 ]; then exit 1; fi
+            sleep 15
+          done
+          for path in sitemap.xml sitemap.txt sitemap-index.xml robots.txt; do
+            curl --fail --silent --show-error --max-time 30 --user-agent 'Googlebot' --dump-header "/tmp/$path.headers" "$base/$path" -o "/tmp/$path.body"
+            cat "/tmp/$path.headers"
+          done
+          python3 -c 'import xml.etree.ElementTree as E; a=E.parse("/tmp/sitemap.xml.body").getroot(); ns="{http://www.sitemaps.org/schemas/sitemap/0.9}"; urls=[x.text for x in a.iter(ns+"loc")]; assert urls and sorted(urls)==sorted(open("/tmp/sitemap.txt.body").read().splitlines()); assert E.parse("/tmp/sitemap-index.xml.body").getroot().tag==ns+"sitemapindex"'
