@@ -14,3 +14,18 @@ test('every canonical public document is discoverable',async()=>{
  assert.ok(items.some(d=>d.id==='blog'));
  for(const d of items){assert.ok(d.url.startsWith('https://ilstarno.github.io/'));assert.ok(xml.includes('<loc>'+d.url+'</loc>'));assert.equal(typeof d.text,'string');assert.ok(!d.url.includes('_editorial'));}
 });
+
+test('XML and plain-text sitemaps have identical canonical URLs',async()=>{
+ const {GET: textSitemap}=await import('../src/pages/sitemap.txt.js');
+ const urls=documents().map(d=>d.url).sort();
+ const text=await textSitemap().text();
+ const xml=await sitemap().text();
+ assert.equal(text,urls.join('\n')+'\n');
+ assert.equal(xml,'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(url=>'  <url><loc>'+url+'</loc></url>').join('\n')+'\n</urlset>\n');
+ for(const url of urls){
+  assert.match(url,/^https:\/\/ilstarno\.github\.io\/(?:[a-z0-9-]+\/)*$/);
+  assert.equal(new URL(url).href,url);
+ }
+ assert.ok(urls.length<=50000);
+ assert.ok(Buffer.byteLength(xml)<=50*1024*1024);
+});

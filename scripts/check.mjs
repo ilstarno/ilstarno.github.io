@@ -17,3 +17,8 @@ for(const doc of catalog){
 }
 assert.ok(readFileSync('dist/robots.txt','utf8').includes('Sitemap: https://ilstarno.github.io/sitemap.xml'));
 console.log('Built sitemap, canonical pages and agent exports verified');
+
+const textSitemap=readFileSync('dist/sitemap.txt','utf8');
+assert.equal(textSitemap,locations.slice().sort().join('\n')+'\n','published XML and text sitemap parity');
+assert.ok(readFileSync('dist/robots.txt','utf8').includes('Sitemap: https://ilstarno.github.io/sitemap.txt'));
+console.log('Plain-text sitemap matches all canonical XML locations');

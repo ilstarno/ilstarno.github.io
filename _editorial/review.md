@@ -259,3 +259,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 ## Agent-native infrastructure
 
 - Added explicit canonical XML sitemap, agent manifest, full-text catalog, archive Markdown exports, reference and outline tools, and build-time content consistency tests. Existing WebMCP tools retained. Source-level review only; CI, browser registration and live sitemap retrieval pending. New endpoints are public and read-only; private editorial material is excluded. Remote MCP is not deployed.
+
+- Sitemap diagnostics: publication workflow 47968177604 succeeded; owner confirmed browser XML retrieval and Google live URL inspection succeeds, but Search Console reports zero discovered URLs and sitemap read failure. Added Google-supported plain-text sitemap and exact XML/text parity validation without removing existing URLs. Google processing and independent live response headers remain unverified.
