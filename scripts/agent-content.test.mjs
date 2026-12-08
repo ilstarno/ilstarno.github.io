@@ -94,3 +94,16 @@ test('historical photographs retain source, author, license and context across p
   if(slug.includes('dyrrhachium'))assert.match(photo.caption,/not a depiction of the 1081 battle/);
  }
 });
+
+test('lightweight index, section fragments and Markdown integrity',async()=>{
+ const {indexEntries,digest,sections}=await import('../src/lib/agent-index.js');
+ const {markdown}=await import('../src/lib/export-content.js');
+ const {papers}=await import('../src/lib/content.js');
+ const {GET,getStaticPaths}=await import('../src/pages/agent-sections/[slug].json.js');
+ const entries=indexEntries(), docs=documents(), rendered=papers();
+ assert.equal(entries.length,docs.length);
+ for(const d of docs){const e=entries.find(x=>x.id===d.slug);assert.equal(e.sha256,digest(markdown(d)));assert.equal(e.bytes,Buffer.byteLength(markdown(d)));assert(!Object.hasOwn(e,'text'));}
+ for(const path of getStaticPaths()){const doc=await GET(path).json();const html=rendered.find(p=>'blog/'+p.slug===doc.id).html;for(const s of doc.sections){assert(html.includes('id="'+s.id+'"'),s.url);assert.equal(s.sha256,digest(s.text));}assert.equal(new Set(doc.sections.map(s=>s.id)).size,doc.sections.length);}
+ assert.deepEqual(sections('## Same\n\n## Same\n').map(s=>s.id),['section-same','section-same-2']);
+ assert.equal((await manifest().json()).interfaces.index,'https://ilstarno.github.io/agent-index.json');
+});
