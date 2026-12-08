@@ -103,12 +103,12 @@ Owner-directed scope adjustment: Commodo AI and pdfShield engineering work is re
 | `blog/index.html` | Pending content or redirect validation |
 | `index.md` | Reviewed legacy Markdown used for homepage metadata and possible exports; aligned body with current project and writing navigation, preserved front matter. No uncorroborated specific delivery anecdotes retained. Export and live verification outstanding. |
 | `projects/commodo-ai/index.md` | Pending content or redirect validation |
-| `projects/index.md` | Pending content or redirect validation |
+| `projects/index.md` | Substantive directory review; replaced raw HTML cards with semantic Markdown and project descriptions, linked six historical repositories to their source-reviewed essays, retained project years and front matter. Existing historical evidence records and article sources inspected; no new engineering capability claims or experiments. Build/export/live validation outstanding. |
 | `projects/orchestrata/index.md` | CI passed (47830012758); substantive content review against pinned engine source; result contracts and input responsibilities clarified, metadata retained, no unsupported scale or production claims. External project site and live rendering not verified; CI pending. |
 | `projects/pdfshield/index.md` | Pending content or redirect validation |
 | `projects/pgshield/index.md` | Pending content or redirect validation |
 | `projects/zarkwaf/index.md` | Pending content or redirect validation |
-| `work/index.md` | Pending content or redirect validation |
+| `work/index.md` | Substantive visitor-facing rewrite across five operational domains, grounded in existing source-reviewed constraint, recovery, persistence, peripheral protocol and architecture essays; removed uncorroborated client deployment and team-size claims, distinguished representative scenarios from client evidence, retained front matter and section identifiers. Source and internal article targets inspected; CI and independent live rendering outstanding. |
 
 ## Structured public content and media (10)
 
@@ -160,14 +160,14 @@ These files are candidates, not all independent pages; classify visitor-facing c
 | `src/hooks/useNarration.js` | Pending copy classification and review |
 | `src/layouts/Site.astro` | Pending copy classification and review |
 | `src/lib/brands.js` | Pending copy classification and review |
-| `src/lib/content.js` | Pending copy classification and review |
+| `src/lib/content.js` | Rendering helper inspected: no independent visitor-facing narrative; uses trusted repository Markdown, marked and brand markup. Security review of raw HTML trust boundary and dependency audit remain separate outstanding work. |
 | `src/lib/export-content.js` | Pending copy classification and review |
 | `src/lib/narration-text.js` | Pending copy classification and review |
 | `src/lib/seo.js` | Pending copy classification and review |
 | `src/lib/social.js` | Pending copy classification and review |
 | `src/pages/404.astro` | Pending copy classification and review |
 | `src/pages/[...export].md.js` | Pending copy classification and review |
-| `src/pages/[...path].astro` | Pending copy classification and review |
+| `src/pages/[...path].astro` | Route and rendering source inspected: eight Markdown-backed pages use shared Site metadata and ProjectIdentity; no independent narrative copy. Current Markdown content reviews recorded separately; live rendering outstanding. |
 | `src/pages/agent-catalog.json.js` | Pending copy classification and review |
 | `src/pages/agent-profile.json.js` | Pending copy classification and review |
 | `src/pages/blog/[slug].astro` | Pending copy classification and review |
@@ -261,3 +261,5 @@ These files are candidates, not all independent pages; classify visitor-facing c
 - Added explicit canonical XML sitemap, agent manifest, full-text catalog, archive Markdown exports, reference and outline tools, and build-time content consistency tests. Existing WebMCP tools retained. Source-level review only; CI, browser registration and live sitemap retrieval pending. New endpoints are public and read-only; private editorial material is excluded. Remote MCP is not deployed.
 
 - Sitemap diagnostics: publication workflow 47968177604 succeeded; owner confirmed browser XML retrieval and Google live URL inspection succeeds, but Search Console reports zero discovered URLs and sitemap read failure. Added Google-supported plain-text sitemap and exact XML/text parity validation without removing existing URLs. Google processing and independent live response headers remain unverified.
+
+- Plain-text sitemap workflow 47969977935 completed successfully on 87b6501, including XML/TXT parity assertions and deployment. Owner's last screenshot shows Google report unresolved; acceptance of text sitemap not yet independently verified. Work and project directory batch removes unsupported deployment details, preserves all existing front matter and links historical repository evidence to public analyses. No owner-exempt technical collections changed. New CI and live checks outstanding.
