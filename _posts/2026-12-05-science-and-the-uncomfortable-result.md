@@ -43,6 +43,10 @@ In November 2011 a specially structured beam provided a check on the association
 
 In March the ICARUS experiment, using independent timing, reported a result compatible with the speed of light. In June CERN announced the agreement of four experiments on a result consistent with that limit. The later [OPERA analysis of the dedicated 2012 measurements](https://arxiv.org/abs/1212.1276) reported an arrival-time difference for muon neutrinos of 0.6 nanoseconds, with statistical uncertainty of 0.4 nanoseconds and systematic uncertainty of 3.0 nanoseconds.
 
+The [first version of the collaboration's paper](https://arxiv.org/pdf/1109.4897v1), submitted on 22 September 2011, is important in its own right. It reported an early arrival of 60.7 nanoseconds, with statistical and systematic uncertainties of 6.9 and 7.4 nanoseconds respectively. The conclusion on page 22 explicitly left open the possibility of unidentified systematic effects rather than advancing a new physical theory. The [version history](https://arxiv.org/abs/1109.4897) preserves the distinction between that original report and the revision of July 2012.
+
+The reported six-sigma discrepancy was conditional on the measurement model and its uncertainty budget. Combining the two stated uncertainties in quadrature gives approximately 10.1 nanoseconds; dividing 60.7 by that quantity gives about six. The arithmetic was not the problem. An error omitted from the measurement model is not necessarily represented by the uncertainties assigned to the components already in it. A very small probability under the specified model cannot by itself identify the physical or instrumental assumption that has failed.
+
 This history illustrates the distinction between precision and validity. A persistent timing offset will remain in the average of many observations. Collecting more events improves the estimate of the biased quantity. A second instrument, with a different error structure, can be much more informative than another million observations made with the first.
 
 A negative result therefore need not belong to the original theory. It can belong to the theory of the instrument. The original anomaly deserved examination because the measurement appeared to be incompatible with established physics. The subsequent work deserved equal attention because it tested the possibility that the apparent incompatibility had arisen in the measurement chain.
@@ -96,6 +100,29 @@ Even after correctness is established, the unit of repetition matters. A thousan
 One possible design alternates implementation order across independent sessions, randomizes the input order within each session, distinguishes warmed and newly initialized state, and records both output equivalence and resource consumption. In a storage-backed workload, a cold process alone does not guarantee cold filesystem caches. The condition must be described in terms of what was actually controlled.
 
 There is also a practical limit to the precision worth pursuing. If a migration requires a minimum improvement of twenty percent to justify the disruption, the experiment need not resolve a difference of a tenth of a percent. It needs enough precision to distinguish the viable decision from the nonviable one. This is a better allocation of engineering effort than collecting repetitions until a preferred statistic crosses a threshold.
+
+## Where another repetition is worth having
+
+The question of experimental independence has consequences for how engineering time is spent. Kalibera and Jones distinguish the cessation of obvious initialization effects from statistical independence in their [accepted manuscript of the 2013 benchmarking paper](https://kar.kent.ac.uk/33611/45/p63-kaliber.pdf), especially sections 6 and 11. A program may have finished loading its libraries and compiling its frequently executed methods while still exhibiting dependence between consecutive measurements. Their investigation of different benchmark sizes and platforms is a useful corrective to the idea that a universal warm-up count can settle this matter.
+
+A simple model makes the practical distinction clearer. Imagine that an operation is repeated within independent process sessions. Each measurement contains a session-wide random offset and an additional variation specific to that invocation. Assume these two sources of variation are independent, have zero mean, and have standard deviations of eight and two milliseconds respectively. These are chosen parameters, not observed timings. For equally sized sessions, the variance of the overall mean is:
+
+`64 / S + 4 / (S × R)`
+
+Here S denotes the number of independent sessions and R the number of invocations in each. This follows because every invocation within a session shares the same session offset; averaging those invocations does not remove that offset.
+
+| Sessions | Invocations per session | Total invocations | Standard error of the mean |
+| --- | --- | --- | --- |
+| 1 | 100 | 100 | 8.00 ms |
+| 4 | 25 | 100 | 4.00 ms |
+| 10 | 10 | 100 | 2.54 ms |
+| 20 | 5 | 100 | 1.80 ms |
+
+The total work counted as invocations is identical, but the information acquired is not. If the experiment instead treated all one hundred observations as independent, it would assign a standard error of about 0.82 milliseconds to every row. In the first case it would understate the model's uncertainty almost tenfold. Furthermore, a single session offers no direct estimate of the variation between sessions; the value in the table is calculated from the assumed population parameters.
+
+Independent sessions are not free. Starting a fresh process may incur considerable initialization cost, and an experiment that studies interactive steady-state behavior should not quietly replace its target with startup latency. Conversely, discarding startup measurements would be inappropriate for a command-line utility whose typical use consists of a single short invocation. The experiment must first identify what its result is intended to describe, then allocate repetitions to the relevant sources of uncertainty.
+
+The same reasoning extends to deployment environments. Repeating a test in twenty processes on one machine tells us more about process-level variation than one process does. It does not establish how the implementation behaves across processor generations, kernel versions or independently built binaries. To investigate those differences, they must become part of the experimental design. The merit of a benchmark is not the sheer number of observations it accumulates, but the range of plausible explanations those observations can distinguish.
 
 ## The median can hide the user
 
