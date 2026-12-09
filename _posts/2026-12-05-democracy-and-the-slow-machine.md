@@ -108,6 +108,31 @@ There is also a distributive question. A requirement to visit an office during o
 
 Digital administration intensifies this tension. Reusing an authoritative record can eliminate unnecessary requests for evidence. It can also propagate an incorrect record through many decisions, especially if the affected person has no straightforward correction mechanism. The same integration that removes repetition can concentrate the consequences of a mistake. An efficient digital institution must therefore preserve a route by which the evidence and its interpretation can be disputed.
 
+## The decisions that disappear from the statistics
+
+The politics of administrative burden becomes particularly interesting when the rules of eligibility remain unchanged but the procedure for retaining an entitlement changes. On page 62 of their study, Moynihan, Herd and Harvey describe an administrative renewal policy introduced in Wisconsin in May 2011. Selected cases considered unlikely to lose eligibility could be renewed using information already held by the state. The stated purpose was to concentrate eligibility workers' attention on cases presenting a greater risk. The authors discuss this initiative alongside other measures of the same period that increased the burdens on certain applicants. The contrast is instructive: a policy directed toward programme integrity need not impose additional work on everyone.
+
+This is a historical case study, not an evaluation of the present Wisconsin system or proof of the effectiveness of any particular selection method. Its significance lies in the distinction between verifying a condition and requiring a person to verify it repeatedly. The state has an interest in establishing that an entitlement is legitimate; a citizen has an interest in not losing it merely because information the state already possesses has not been communicated between its offices.
+
+The question becomes more difficult when the distribution of work is determined by an automated classification. Imagine that an authority receives one hundred renewal cases. Eighty can be resolved using adequate existing evidence; twenty require further examination. A procedure that sends all one hundred cases to individual review is not necessarily more rigorous than a procedure that resolves the eighty and directs attention to the twenty. But the second procedure depends on the quality of the classification, including its treatment of cases for which evidence is absent or contradictory.
+
+Now suppose that ten of the twenty unresolved cases disappear from the active queue after applicants fail to respond to a request. An internal report might record ninety decisions from ninety remaining cases and describe the service as having completed its work. The experience of the original population is different.
+
+| Observation in the hypothetical cohort | Number of cases |
+| --- | ---: |
+| Renewed using existing evidence | 80 |
+| Resolved after further examination | 10 |
+| Closed without a determination of substantive eligibility | 10 |
+| Original cohort | 100 |
+
+Closure is an administrative event; it does not establish whether a person met the substantive conditions. The example says nothing about how many of the ten unresolved applicants would ultimately have qualified. That is precisely the information lost when the measure of performance excludes people who never reach an adjudicated outcome. A meaningful evaluation would examine the original cohort, the reasons for closure, the reliability of the evidence used to renew cases and the availability of a remedy for an incorrect classification.
+
+This distinction also bears on the legal certainty of digital administration. In its updated checklist, the Venice Commission treats oversight of public-sector AI and the predictability of its effects as matters of the rule of law (sections II.A.9 and II.B.5, particularly paragraphs 46 and 62–63). Reliability and transparency are institutional concerns here, not simply attributes of a software product.
+
+An independent reviewer may need to establish which eligibility rules were in force when a decision was made, what information was available at that time and whether a later correction reached every affected case. Merely rerunning an improved system against today's records cannot establish that yesterday's decision was lawful. The objective is neither unlimited preservation of personal information nor the publication of confidential records, but an appropriate evidential record sufficient to examine the contested act.
+
+An administration that makes its most troublesome cases disappear may look faster than one that continues working on them. The latter may nevertheless be the more competent institution. The difference cannot be established by timing completed transactions alone.
+
 ## When urgency is genuine
 
 Emergencies pose the hardest challenge to an account of institutional friction. The benefits of deliberation do not erase the consequences of failing to act. During a serious public emergency, postponing a necessary decision may cause damage that cannot subsequently be repaired.
@@ -155,7 +180,7 @@ A democracy should be capable of doing ordinary things quickly and consequential
 - Jeremy Waldron, [The Core of the Case Against Judicial Review](https://openyls.law.yale.edu/bitstream/20.500.13051/9638/2/54_115YaleLJ1346_April2006_.pdf), Yale Law Journal 115 (2006), 1346–1406. See also the [journal's discussion of the essay](https://yalelawjournal.org/news/judicial-review-and-health-care-reform-applying-jeremy-waldrons-ylj-article-the-core-of-the-case-against-judicial-review-in-health-care-debate-).
 - European Court of Human Rights, [HUDOC judgment, paragraph 56, reasonable-time criteria](https://hudoc.echr.coe.int/app/conversion/docx/html/body?id=001-220892&library=ECHR).
 - European Union, [Charter of Fundamental Rights, Article 41](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12016P041), also reproduced by the [Fundamental Rights Agency](https://fra.europa.eu/en/eu-charter/charter/article/41-right-good-administration).
-- Donald Moynihan, Pamela Herd and Hope Harvey, [Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions](https://doi.org/10.1093/jopart/muu009), Journal of Public Administration Research and Theory 25 (2015), 43–69.
+- Donald Moynihan, Pamela Herd and Hope Harvey, [Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions](https://doi.org/10.1093/jopart/muu009), Journal of Public Administration Research and Theory 25 (2015), 43–69; [full paper](https://digitalgovernmenthub.org/wp-content/uploads/2022/07/muu009.pdf), particularly pp. 46 and 62.
 - OECD, [Fixing frictions: 'sludge audits' around the world](https://doi.org/10.1787/5e9bb35c-en), 2024.
 - Parliamentary Assembly of the Council of Europe, [Document 15157](https://pace.coe.int/en/files/28747/html), 2020, paragraphs 30–34.
-- Venice Commission, [Rule of Law Checklist and December 2025 update](https://www.coe.int/en/web/venice-commission/rule-of-law-checklist).
+- Venice Commission, [Rule of Law Checklist and December 2025 update](https://www.coe.int/en/web/venice-commission/rule-of-law-checklist); [CDL-AD(2025)002, full text hosted by the Maltese Ombudsman](https://ombudsman.org.mt/media/dohdg4zu/rule-of-law-checklist-council-of-europe.pdf), sections II.A.9 and II.B.5.
