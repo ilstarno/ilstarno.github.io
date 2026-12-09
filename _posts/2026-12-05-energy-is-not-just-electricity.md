@@ -52,6 +52,28 @@ Now imagine the workstation already exists and would be powered on for unrelated
 
 There is also a cost to making an idle machine sleep. Waking it takes time, and state may have to be reconstructed. A machine that unloads a large model after every request may consume more energy when users return frequently. A machine that keeps the model resident for hours may waste energy when requests rarely arrive. An inactivity timeout is therefore an engineering policy about the uncertain future, not merely a configuration preference.
 
+## The shape of idle time
+
+A daily average can conceal the very intervals in which an energy-saving policy has to operate. The [full 2007 paper by Barroso and Hölzle](https://www.gstatic.com/gumdrop/sustainability/33387.pdf), particularly pages 34–35, explains why spare capacity in a distributed service can be intentional. Replicated or partitioned data must remain accessible, and capacity must survive changes in demand and failures. Their utilization observations describe a historical fleet, not a representative sample of present-day inference installations.
+
+Two years later, Meisner, Gold and Wenisch approached the problem from a different direction in [PowerNap: Eliminating Server Idle Power](https://users.ece.cmu.edu/~bgold/papers/meisner-asplos09.pdf). Their fine-grained traces (section 2.1, table 2) revealed short idle intervals that coarse utilization averages concealed. They investigated rapid transitions of the entire system into a low-power state. Their comparison with frequency scaling in section 3.2 depends on assumed transition times, component power behaviour and a queueing model. The trace-based energy estimates were simulations, not measurements of a fully implemented PowerNap server.
+
+The two approaches invite a useful distinction. A machine whose power varies with the amount of work being done need not repeatedly suspend its service to save energy. A machine with an inexpensive low-power state may achieve a similar aggregate benefit, but only if it has opportunities to enter that state. The duration and distribution of inactivity matter independently of the proportion of time spent idle.
+
+Consider a hypothetical service that does ten seconds of active work and has ten seconds of inactivity during an observation interval. It consumes 60 watts while waiting in readiness and 10 watts while asleep. Entering and leaving the sleep state together take two seconds, consuming an average of 100 watts during those transitions. Assume that a scheduler knows future release times exactly, can complete both transitions within a sufficiently long gap and never delays active work. For a gap of length t seconds, keeping the machine ready requires 60t joules. Sleeping requires 200 + 10(t − 2) joules, provided t is at least two seconds. The latter becomes preferable only when t exceeds 3.6 seconds.
+
+| Distribution of ten idle seconds | Optimal sleep cycles under these assumptions | Energy spent outside active work |
+| --- | ---: | ---: |
+| One gap of ten seconds | 1 | 280 J |
+| Two gaps of five seconds each | 2 | 460 J |
+| Ten gaps of one second each | 0 | 600 J |
+
+The service performs the same amount of active work in each arrangement, and its active energy is excluded from all three totals. The differences arise entirely from the number and length of the gaps. These are constructed schedules and calculated quantities, not historical measurements or predictions for a particular machine.
+
+Exact knowledge of the next arrival is an optimistic assumption. A reactive service may discover that work is available only after the machine has fallen asleep. In that case, the wake-up interval enters the response time, even if the transition saves energy. A timeout can protect against repeatedly sleeping during very short gaps, but it also consumes some of the longer gap before any saving begins. The appropriate comparison includes delayed requests as well as energy.
+
+This gives application designers a responsibility that cannot be delegated entirely to hardware. Deferrable maintenance can sometimes be grouped into fewer intervals, while essential health checks and recovery duties must retain their guarantees. It would be a mistake to remove a required check merely to increase sleep duration. The interesting objective is to preserve the service's obligations while arranging discretionary work so that the equipment can actually exploit periods of inactivity.
+
 ## Computation is not only arithmetic
 
 The number of operations required by an algorithm is valuable information, yet it does not establish how much electrical energy the machine will consume. Data has to move between storage, main memory, caches and processing units. Synchronization can keep one component waiting for another. A program can expend considerable time preparing a calculation that the arithmetic units themselves complete quickly.
