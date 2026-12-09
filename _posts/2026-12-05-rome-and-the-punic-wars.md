@@ -152,6 +152,22 @@ The issue was not simply whether a treaty clause had been violated. It was wheth
 
 By 149 BCE, Carthage faced demands that threatened the continued existence of the city itself. Its destruction in 146 BCE was not a necessary consequence of the first war a century earlier. It was the outcome of subsequent choices made within a profoundly unequal political relationship.
 
+## The authority to leave a dispute undecided
+
+The territorial provisions of the peace deserve closer examination. In [Polybius XV.18](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html#18), Carthage retained its pre-war African possessions and its own laws, without a Roman garrison. Yet the same settlement provided for the restoration of property formerly belonging to Masinissa or his ancestors within boundaries still to be assigned. The recognition of existing possessions and the recognition of an earlier title could therefore point in different directions. Determining the relationship between them was part of the unfinished business of the peace.
+
+Livy's account of the dispute over the Emporia in 193 BCE brings this difficulty into focus. According to [XXXIV.62](https://thelatinlibrary.com/livy/liv.34.shtml#62), the Carthaginian delegation relied on the boundary attributed to Scipio and on an earlier occasion when Masinissa had requested permission to cross the contested territory. The Numidian representatives challenged the Carthaginian account of the delimitation and invoked a longer history of contested possession. Livy reports that the Roman commissioners investigated the matter but left it unresolved. He distinguishes the possible instructions they received from his own judgment about the political convenience of postponement.
+
+The earlier request for passage appears again in [Polybius XXXI.21](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/31%2A.html#21). Its recurrence is significant, but not necessarily independent confirmation: the relationship between the literary traditions must be considered before treating repeated details as separate witnesses.
+
+By 172 BCE the problem was formulated even more explicitly. In [Livy XLII.23–24](https://thelatinlibrary.com/livy/liv.42.shtml#23), the Carthaginian representatives request one of three outcomes: an equitable determination of ownership, authorization to defend their claims by force, or a definitive assignment of disputed land to the king. Masinissa's son Gulussa responds that he lacks instructions to answer the particular allegations. The Senate declares its intention to respect established boundaries and calls for further proceedings with both parties represented. Livy's narrative establishes neither a completed adjudication on that occasion nor the implementation of a territorial award.
+
+These passages also complicate the familiar picture of an unchanging Roman policy. Polybius XXXI.21 attributes adverse decisions concerning the Emporia to Roman calculations of interest. Colin Bailey, in his 2018 study of relations among the three states, challenges the extension of that judgment across the entire period between the wars and argues that some Roman decisions favored Carthage. Dexter Hoyos's 2018 account likewise distinguishes earlier resistance to Numidian expansion from subsequent Roman acquiescence. Their interpretations make it necessary to separate a structural imbalance established in 201 BCE from the intentions of successive Roman governments.
+
+Even an authority sincerely committed to preserving an existing boundary could fail to protect the party most dependent on its decision. A hearing does not necessarily settle a claim; a decision does not necessarily restore possession. If the facts on the ground continue to change during deliberation, the consequences of postponement may resemble those of an adverse judgment without requiring the same intention on the part of the adjudicator. Nor did every North African community necessarily share the interests of the Carthaginian government or of the Numidian king.
+
+This is why the diplomatic history matters independently of the eventual destruction of Carthage. The settlement made Roman judgment essential to a category of disputes while leaving important questions about title and enforcement unresolved. Whether particular Roman decisions were favorable or hostile is a historical question; the concentration of discretion in Rome was already a feature of the settlement itself.
+
 ## Three settlements, three different political consequences
 
 The following chronology distinguishes the consequences of the wars from the battles through which they were decided.
@@ -186,6 +202,10 @@ The Republic prevailed through institutions capable of mobilizing and renewing r
 ## Sources and further reading
 
 - Polybius, *Histories*, [Book I](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html), especially 59–63 and 65–88; [Book II](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html), 23–24; [Book III](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html), 22–28; [Book XV](https://www.gutenberg.org/files/44126/44126-h/44126-h.htm), 18–19.
+- Polybius, [*Histories*, Book XV](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html#18), 18; [Book XXXI](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/31%2A.html#21), 21.
+- Livy, *Ab Urbe Condita*, [XXXIV.62](https://thelatinlibrary.com/livy/liv.34.shtml#62) and [XLII.23–24](https://thelatinlibrary.com/livy/liv.42.shtml#23), Latin text.
+- Colin Bailey, [“Rome, Carthage, and Numidia: Diplomatic Favouritism before the Third Punic War”](https://doi.org/10.1017/ann.2018.4), *Antichthon* 52 (2018), 43–71 (argument as summarized in the published abstract).
+- Dexter Hoyos, [“Third Punic War (149–146 BCE)”](https://doi.org/10.1002/9781118885154.dipl0273), *The Encyclopedia of Diplomacy* (2018), abstract.
 - Aristotle, [*Politics*, Book II](https://classics.mit.edu/Aristotle/politics.2.two.html), chapter 11, 1272b–1273b.
 - Appian, [*Punic Wars*](https://www.livius.org/sources/content/appian/appian-the-punic-wars), sections 67–93.
 - I.Sicily, Jonathan Prag (ed.), [ISic004367, Egadi 6: Latin inscription on a Roman bronze ship's ram](https://sicily.classics.ox.ac.uk/inscription/ISic004367); [versioned EpiDoc edition and commentary](https://github.com/ISicily/ISicily/blob/5eb03dc9f7e712853b8539ad0f0b37c4fd37f788/inscriptions/ISic004367.xml), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
