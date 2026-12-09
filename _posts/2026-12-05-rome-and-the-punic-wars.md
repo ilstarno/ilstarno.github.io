@@ -65,6 +65,29 @@ The archaeological survey published by Sebastiano Tusa and Jeffrey Royal in 2012
 
 The original [I.Sicily catalogue entry](https://sicily.classics.ox.ac.uk/inscription/ISic004367) allows the construction inscription to be examined as an object in its own right. Its value is precisely that it was not composed to celebrate the subsequent Roman conquest.
 
+## The difference between making an object and possessing it
+
+The inscriptions become more informative when read together rather than as isolated objects. In his 2014 edition, Prag distinguishes three groups. Egadi 4, 6 and 11 name the same pair of officials; another group uses a formula naming a single quaestor. The repetition permits an interpretation that would be less secure if only one example survived. In the [I.Sicily edition of Egadi 6](https://github.com/ISicily/ISicily/blob/5eb03dc9f7e712853b8539ad0f0b37c4fd37f788/inscriptions/ISic004367.xml), the abbreviated Q and P are expanded as *quaestores probaverunt*, drawing in part on the fuller wording found on related objects. The names are identified as Gaius Papirius and Marcus Publicius.
+
+The act of approval is easier to establish than the institutional structure behind it. Prag (§5) cautions against treating the titles as evidence of a specialized naval magistracy. They identify the officials as quaestors but do not establish their particular jurisdiction. Nor does the inscription supply the terms of the contract. Approval of the component itself is a more economical interpretation than certification of the entire vessel.
+
+The distinction bears directly on the history of the Republic. Public contracting implies the existence of arrangements for assigning work and accepting its results, but it need not imply that the state employed all the people involved or owned all their workshops. A historian interested in the growth of administrative capacity should therefore ask separately what the Republic could commission, what it could inspect and what it could produce directly. Those capacities can develop at different rates.
+
+A further complication arises from the movement of property between political communities. Tusa and Royal, in the concluding discussion of their 2012 survey, proposed that some of the Roman-made objects could have been in Carthaginian possession in 241. Earlier Roman losses, recorded by Polybius in I.51 and I.53, provide a historical context for that possibility. Prag's catalogue commentary also considers the implications of this hypothesis for dating the inscriptions and identifying the officials. An object approved under Roman authority does not, merely by virtue of its inscription, establish who possessed it at the end of its working life.
+
+This gives the evidence a series of different chronological meanings:
+
+| Question | Evidence that helps answer it | What remains open |
+| --- | --- | --- |
+| Who authorized the object? | Official formula and names on the inscription | The division of responsibility among magistrates and contractors |
+| When was it produced? | Letter forms, names, archaeological context | The particular year and production programme |
+| Who subsequently possessed it? | Associated finds and historical evidence of transfers | The ownership history of the individual object |
+| How did it enter the archaeological record? | Survey context and associations | The complete history of deposition and disturbance |
+
+The last distinction is especially important because the surviving material is itself a selection. In their account of the 2011 amphora survey, Tusa and Royal estimated that only part of the area they were discussing had been searched; they also described the displacement of material by fishing nets. These are conditions of observation, not properties of the ancient political order. Counting recovered objects by cultural origin cannot directly establish the proportions in the original assemblage, still less the relative productive capacities of Rome and Carthage.
+
+There is a larger lesson here about the institutional history of war. A political community's ability to obtain and use equipment is not identical to its capacity to manufacture it. Objects travel across the very boundaries that treaties attempt to regulate. The evidence of public approval on Egadi 6 is valuable because it illuminates a specific Roman administrative act even when the object's later history remains uncertain. The institutional argument does not depend on resolving that uncertainty in favor of either state.
+
 ## A treaty ends a war without ending its costs
 
 Peace in 241 BCE did not restore the two states to their previous material circumstances. The treaty required Carthaginian evacuation of Sicily and imposed an indemnity; its revised terms increased the burden of the settlement. Rome acquired an overseas sphere of government whose management would itself create new obligations.
@@ -165,6 +188,6 @@ The Republic prevailed through institutions capable of mobilizing and renewing r
 - Polybius, *Histories*, [Book I](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html), especially 59–63 and 65–88; [Book II](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html), 23–24; [Book III](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html), 22–28; [Book XV](https://www.gutenberg.org/files/44126/44126-h/44126-h.htm), 18–19.
 - Aristotle, [*Politics*, Book II](https://classics.mit.edu/Aristotle/politics.2.two.html), chapter 11, 1272b–1273b.
 - Appian, [*Punic Wars*](https://www.livius.org/sources/content/appian/appian-the-punic-wars), sections 67–93.
-- I.Sicily, [ISic004367, Egadi 6: Latin inscription on a Roman bronze ship's ram](https://sicily.classics.ox.ac.uk/inscription/ISic004367).
-- Jonathan R. W. Prag, [“Bronze rostra from the Egadi Islands off NW Sicily: the Latin inscriptions”](https://doi.org/10.1017/S1047759414001159), *Journal of Roman Archaeology* 27 (2014), 33–59.
-- Sebastiano Tusa and Jeffrey Royal, [“The landscape of the naval battle at the Egadi Islands (241 B.C.)”](https://doi.org/10.1017/S1047759400001124), *Journal of Roman Archaeology* 25 (2012), 7–48.
+- I.Sicily, Jonathan Prag (ed.), [ISic004367, Egadi 6: Latin inscription on a Roman bronze ship's ram](https://sicily.classics.ox.ac.uk/inscription/ISic004367); [versioned EpiDoc edition and commentary](https://github.com/ISicily/ISicily/blob/5eb03dc9f7e712853b8539ad0f0b37c4fd37f788/inscriptions/ISic004367.xml), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Jonathan R. W. Prag, [“Bronze rostra from the Egadi Islands off NW Sicily: the Latin inscriptions”](https://doi.org/10.1017/S1047759414001159), *Journal of Roman Archaeology* 27 (2014), 33–59, especially §§3.2 and 5; [author-hosted text](https://www.academia.edu/9532428/).
+- Sebastiano Tusa and Jeffrey Royal, [“The landscape of the naval battle at the Egadi Islands (241 B.C.)”](https://doi.org/10.1017/S1047759400001124), *Journal of Roman Archaeology* 25 (2012), 7–48, especially the amphora survey and concluding discussion; [accessible article text](https://www.academia.edu/2163457/).
