@@ -91,6 +91,20 @@ The revolt and the subsequent administrative differentiation of the northern and
 
 The term Illyricum subsequently acquired further administrative meanings. It cannot be projected back onto Agron's kingdom or employed as if every person living within a later Roman jurisdiction spoke a common language. An administrative designation answers a question about the organization of power; an ethnonym may answer a different question about the way a population was described.
 
+### A name that outlived a kingdom
+
+The geographical writers of the early Roman Empire provide a particularly useful test of the distinction between population and jurisdiction. Pomponius Mela, describing the Adriatic coast in the first century CE (De Chorographia II.55–57), names the Taulantii and several other peoples before reaching those whom he says are called Illyrians in the proper sense. His description nevertheless applies the name Illyricum to a much longer stretch of coast, extending to Tergeste. The narrow designation and the broad geographical one coexist within a few sentences. It would be difficult to account for this usage if the two were necessarily intended to identify the same population.
+
+Pliny the Elder's account of the region (Natural History III.144–145) likewise places a qualified reference to Illyrians among the names of particular communities. His description distinguishes places possessing Roman citizenship from other settlements and locates the beginning of the province of Macedonia at Lissus. The categories are not mutually exclusive: a place can be described by its location, its civic status and the history of its inhabitants. Neither Pliny nor Mela presents a systematic survey of languages.
+
+Dzino (2014, pp. 46–47) discusses two interpretations of the qualified ethnonym. One seeks an original people whose name was extended to other groups; another understands the narrower designation as a recollection of the geographical heart of the former Illyrian kingdom. The second has the advantage of connecting the terminology with an attested political formation rather than requiring a separately documented eponymous tribe. The geographical texts alone do not establish which people first used the name, much less the language in which it originated.
+
+Appian offers yet another meaning in the opening of his Illyrian Wars. In section 6 he explicitly recognizes a difference between the peoples' separate names and a Roman collective designation, which he associates with a tax administered across the Danubian region. He acknowledges that he does not know the origin of that arrangement. This passage describes an imperial practice familiar to a second-century author; it cannot establish how Greeks of the fifth century BCE first classified their neighbours.
+
+The historical consequence is easily missed. A fiscal category can remain useful to the authority collecting revenue even when it encompasses settlements with dissimilar political histories. Conversely, a kingdom can disappear while its name remains in geographical literature. A Roman writer could draw on an older vocabulary for the inhabitants of the coast while referring to a contemporary jurisdiction extending far beyond it. None of these processes requires the populations involved to have changed language at the moment when their designation changed.
+
+When reconstructing the geography of ancient Illyria, the most important question to ask of a boundary is therefore not merely where it was drawn, but what it bounded. A map of Mela's coastal description, a reconstruction of Gentius's kingdom and a map of Roman fiscal administration need not agree to be individually useful. Their disagreement can itself be historical evidence: it tells us how the purpose of a geographical category changed as political authority changed.
+
 ## What a road changes
 
 Strabo's Geography VII.7.4 describes the Egnatian route and the convergence of roads originating near Apollonia and Epidamnus. His account makes clear why control of the eastern Adriatic involved more than protection of shipping. The landward route connected these ports with Macedonia and the wider eastern Mediterranean.
@@ -182,7 +196,9 @@ The same attention to the actual mechanisms of change should govern the study of
 ## Sources and further reading
 
 - Polybius, [Histories, Book II](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html), especially 6–12. W. R. Paton translation, Loeb Classical Library.
-- Appian, [Illyrian Wars](https://www.livius.org/sources/content/appian/appian-the-illyrian-wars/), especially 7–8. Horace White translation.
+- Appian, [Illyrian Wars](https://www.livius.org/sources/content/appian/appian-the-illyrian-wars/), especially 7–8; [chapter I, sections 1–6](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0551.tlg012.perseus-eng2%3A1/). Horace White translation.
+- Pomponius Mela, [De Chorographia II.55–57](https://latin.packhum.org/loc/929/1/1/30842-30846), Latin text, Packard Humanities Institute.
+- Pliny the Elder, [Natural History III.144–145](https://penelope.uchicago.edu/Thayer/l/roman/texts/pliny_the_elder/3%2A.html), Latin text.
 - Livy, [Ab urbe condita, Book XLV](https://www.thelatinlibrary.com/livy/liv.45.shtml), section 26, Latin text.
 - Strabo, [Geography VII.7](https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/7g%2A.html), especially section 4. H. L. Jones translation.
 - Catherine Romiopoulou, [Un nouveau milliaire de la Via Egnatia](https://doi.org/10.3406/bch.1974.4838), Bulletin de correspondance hellénique 98.2 (1974), 813–816; [Archaeological Museum of Thessaloniki, milestone from Sindos](https://www.amth.gr/en/exhibitions/exhibit-of-the-month/1809), inventory 6932.
@@ -191,7 +207,7 @@ The same attention to the actual mechanisms of change should govern the study of
 - Caesar, [Civil Wars III.1–30](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Civil_Wars/3A%2A.html), especially III.11. A. G. Peskett translation.
 - Velleius Paterculus, [Roman History II.94–131](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Velleius_Paterculus/2D%2A.html), especially 110–116.
 - Danijel Dzino, [Illyricum in Roman Politics, 229 BC–AD 68](https://doi.org/10.1017/CBO9780511675942), Cambridge University Press, 2010. See chapters 2–6 and 8–9.
-- Danijel Dzino, [‘Illyrians’ in ancient ethnographic discourse](https://doi.org/10.3917/dha.402.0045), Dialogues d'histoire ancienne 40.2 (2014), 45–65.
+- Danijel Dzino, [‘Illyrians’ in ancient ethnographic discourse](https://doi.org/10.3917/dha.402.0045), Dialogues d'histoire ancienne 40.2 (2014), 45–65, especially pp. 46–47 ([journal archive](https://www.persee.fr/doc/dha_0755-7256_2014_num_40_2_3944)).
 - Jean-Luc Lamboley et al., [Apollonia d’Illyrie : nouvelles données sur l’urbanisme et l’histoire de la ville antique](https://doi.org/10.3406/dha.2010.3239), Dialogues d'histoire ancienne 36.2 (2010), 165–178.
 - Marin Haxhimihali, [Nouvelles données sur le déclin de la cité d’Apollonia](https://www.persee.fr/doc/imea_1000-1000_2011_act_5_2_1072), L'Illyrie méridionale et l’Épire dans l’Antiquité V.2 (2011), 493–496.
 - Etleva Nallbani, [Early Medieval North Albania: New Discoveries, Remodeling Connections — The Case of Medieval Komani](https://doi.org/10.14277/6969-115-7/SR-4-9), in Adriatico altomedievale (VI–XI secolo), 2017, 311–346. See especially pp. 314–318, 325 and 338–340 ([publisher's chapter PDF](https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-114-0/978-88-6969-114-0-ch-10_fBoYPJI.pdf)).
