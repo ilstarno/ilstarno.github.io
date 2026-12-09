@@ -76,6 +76,31 @@ This should not be confused with a prohibition on the second pattern. It means t
 
 The value of the framework lies in its method: institutions have identified a recurring difficulty and established a procedure for handling a defined class of cases. The underlying systems and their different benefit structures continue to exist. Cooperation has reduced a specific source of friction without requiring their merger.
 
+## The calendar is part of the institution
+
+The distinction between ordinary coordination and an agreed exception became clearer with the Court of Justice's judgment of 4 September 2025 in [Hakamp, C-203/24](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELLAR%3A6da54201-896e-11f0-9af8-01aa75ed71a1). The case concerned the interpretation of Article 14 of [Regulation 987/2009](https://eur-lex.europa.eu/eli/reg/2009/987/oj/eng), which implements the European coordination rules. In paragraphs 56–63 and the operative ruling, the Court identified a threshold of 25 percent of working time or remuneration, or both, for assessing substantial employment activity in the residence state. It also held that the assessment concerns the anticipated pattern over the ensuing twelve months.
+
+The twelve-month horizon matters. A calendar is not merely a convenient record of where someone has worked. It is evidence of the arrangement on the basis of which an institution determines its responsibilities. An unusually busy week in the office and an unusually quiet week at home may tell us little about the employment relationship taken as a whole.
+
+The 2023 [framework agreement and its explanatory memorandum](https://content.eranova.fgov.be/smals/ONSS_RSZ/Working_in_Belgium/Framework_Agreement_Telework_%26_Explanatory_memo_DEFINITIVE.pdf) address an important subset of these cases through an agreed exception. Articles 2–4 retain limits on the nature of the activity, the states involved and the proportion of home telework. The ordinary coordination rules continue to operate in the absence of an exception. Article 6 also preserves a route for individually negotiated exceptions outside the framework's scope; it does not promise their approval.
+
+Consider the following projected working patterns over a year. Each assumes 200 equal-length working days, uniform remuneration, one employer and two participating states, with no other professional activity. The comparison isolates the effect of the home-working proportion.
+
+| Days at home | Days in employer's country | Home share | Significance under these assumptions |
+| ---: | ---: | ---: | --- |
+| 40 | 160 | 20% | Ordinary coordination; no framework exception needed on this basis |
+| 50 | 150 | 25% | Substantial residence-state activity; framework may be relevant |
+| 99 | 101 | 49.5% | Within the framework's time limit, subject to other conditions and a request |
+| 100 | 100 | 50% | Outside that time limit |
+
+Nothing in the last two rows establishes a meaningful difference in the worker's productive contribution. The threshold nevertheless makes a difference to the administrative procedure. Rules of this kind exchange some sensitivity to individual circumstances for a more predictable allocation of institutional responsibility. That is a defensible trade-off, provided that the boundaries and routes for exceptional cases are intelligible.
+
+In her [2024 study of cross-border workers](https://doi.org/10.1177/20319525241239288), Fenicia Aceto points to another tension: an employer may permit domestic employees to work from home more frequently than colleagues who live across a border. She also questions whether retaining coverage in the employer's state is always what the worker would prefer. These are distinct objections. The first concerns access to working arrangements; the second concerns whose interests determine the choice of arrangement. Simplification is not necessarily beneficial if one party gains predictability while the other loses practical access to appropriate coverage.
+
+An alternative institutional design might grant greater weight to the stable location of the employment relationship rather than small variations in physical attendance. But an employer-based rule could weaken the relationship between residence and the institutions providing protection. A residence-based rule could make coverage more predictable for workers while increasing the number of systems a geographically dispersed employer must administer. No percentage alone resolves that distribution of responsibility.
+
+The practical test of reform is therefore not whether a person can spend an extra day working from home. It is whether both sides can establish the consequences of the proposed pattern, make an informed choice and revise the arrangement when circumstances change. A predictable procedure should make a genuine change in residence or work visible without turning every minor variation in attendance into a new administrative event.
+
 ## The commercial meaning of a home office
 
 A separate question arises when an organization carries on activities through a person located in another country. The possibility of a taxable business presence can affect an employer's willingness to approve a location, especially when it does not already operate there.
@@ -150,6 +175,10 @@ A person's participation in an international project may benefit a region even i
 But this process is not automatic. The worker may occupy a narrow role with little opportunity to acquire transferable responsibility. Short contracts may provide irregular access to work. A locally based professional may have few institutions through which to share knowledge, while a successful worker may eventually decide to move away.
 
 The [World Bank's 2023 report on online gig work](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099071923114025720) examines this tension between the accessibility of digitally mediated work and the insecurity that can accompany it. Online gigs should not be equated with long-term professional employment, but the distinction points toward a common question: does international access create a durable improvement in the worker's position, or merely a succession of transactions?
+
+There is also a measurement problem. Chapter 2 of the World Bank's [Working Without Borders](https://thedocs.worldbank.org/en/doc/072814bbbb56aebd4db387154c3df3a5-0460012023/original/Working-Without-Boarders-Online-Gig-Work-OVERVIEW.pdf) (2023, pp. 49 and 56) approaches the size of online gig work through two different methods: estimating platform participation from registration and traffic data, and extrapolating from an online survey conducted in seventeen low- and middle-income countries. The methods do not observe the same thing. A platform account can exist without current paid work; a survey respondent can report occasional work without having a continuous professional relationship. The survey also depends on internet access, voluntary response and the assumptions required to generalize from the participating countries.
+
+This distinction matters when evaluating a policy intended to expand employment. A region could record more registrations on international platforms while seeing little change in the number of workers able to secure sustained assignments. Counting participation alone might conceal precisely the difference the policy is trying to make. A useful evaluation would follow several outcomes separately: entry into international work, continuation over time, opportunities to acquire more demanding responsibilities, and access to social protection. None can be inferred reliably from the number of accounts created.
 
 For a smaller economy, a sensible institutional objective is to make lasting professional relationships possible. Reliable infrastructure helps, but so do predictable business registration, usable public guidance, accessible training, institutions able to resolve disputes and systems that make qualifications intelligible abroad. Local enterprises also need opportunities to benefit from the experience acquired in international projects.
 
