@@ -66,6 +66,32 @@ The choice between parliamentary supremacy and strong constitutional review cann
 
 The democratic test is not that everyone accepts the substance of every decision. It is that a person who loses a political dispute retains a meaningful place in the next one. That principle requires more than the formal existence of elections; the opportunities to organize, speak, challenge and persuade must remain available when they are inconvenient to the incumbent majority.
 
+## A declaration is not yet a remedy
+
+The distinction between judicial scrutiny and judicial supremacy becomes clearer when we examine an arrangement that permits a court to identify a defect without giving it the power to disapply the offending Act on that ground alone. Waldron discusses the British model on page 1355 of his essay. His account of the conditions for his objection, on page 1360, also presupposes a functioning judiciary; the alternative he imagines is not a legislature operating without courts.
+
+The United Kingdom's [Human Rights Act 1998](https://www.legislation.gov.uk/ukpga/1998/42) distributes responsibility across several stages. Section 19 requires the minister responsible for a bill to state a view about compatibility before its second reading, while allowing the government to proceed even if the minister cannot certify compatibility. Section 3 establishes an interpretive obligation within the limits of what is possible. Under section 4, a designated court may declare an incompatibility, but the declaration itself neither invalidates the provision nor binds the parties. Section 10 supplies a conditional route to amend legislation by remedial order, subject to the procedure in Schedule 2.
+
+These provisions separate the identification of an objection from the authority to implement its resolution. The difference is not merely theoretical. The Ministry of Justice's [November 2026 report to Parliament](https://assets.publishing.service.gov.uk/media/6b0013087139d256bd5d5084/47.38_Responding_to_human_rights_judgments_2025-2026_FINAL_WEB.pdf#page=56) records 64 declarations between October 2000 and 31 July 2026. Its Annex A classifies their status as follows.
+
+| Status in the government's account | Declarations |
+| --- | ---: |
+| Reversed on appeal with no further appeal available | 20 |
+| Provision already amended when declaration was made | 5 |
+| Addressed through a remedial order | 11 |
+| Addressed through other legislation | 17 |
+| Addressed through other measures | 1 |
+| Still ongoing | 10 |
+| Total | 64 |
+
+These categories sum to the reported total. They do not constitute a measure of the number of people whose rights were restored. The government counts 54 declarations as fully addressed, but twenty of these were reversed by another court. Five concerned provisions already amended. Nor does the report establish whether the eventual legislative response provided adequate relief to the original claimant. An analysis of constitutional effectiveness would require the underlying judgments, the changes to the law and the consequences for those affected, rather than a single administrative closure rate.
+
+There is a further tension in the timetable for remedial orders. Under Schedule 2, the ordinary Westminster procedure contains two successive periods of sixty days for scrutiny, with the statutory exclusions for dissolution, prorogation and certain adjournments. An urgent order may instead take effect before parliamentary approval, but ordinarily ceases to operate if both Houses have not approved it within the prescribed 120-day period. Acts already performed under it are not thereby undone.
+
+Here the difference between the time taken to act and the time allowed for scrutiny is an explicit institutional choice. A rapid remedy may prevent an ongoing injustice; an immediate executive amendment of legislation also raises a question about who should determine its scope. The urgent procedure preserves subsequent scrutiny without promising that subsequent scrutiny can reverse every consequence. The ordinary procedure allows objections to influence the text before it takes effect, but makes those awaiting relief bear the cost of the interval.
+
+The British arrangement does not settle the general dispute between proponents of strong judicial review and its critics. It does demonstrate why the distribution of remedial power and the timing of its exercise deserve separate consideration. A system can give a court the authority to identify a legal failure while entrusting its general correction to another institution. Its success then depends in part on whether the second institution actually responds, and on what happens to the person whose case revealed the failure in the first place.
+
 ## Delay can also be a denial of justice
 
 Institutional restraint should not be romanticized. A right that can only be vindicated after its practical purpose has disappeared may be of little use to its holder.
@@ -178,6 +204,8 @@ A democracy should be capable of doing ordinary things quickly and consequential
 - James Madison, [Federalist No. 51](https://press-pubs.uchicago.edu/founders/print_documents/v1ch10s16.html), 6 February 1788.
 - George Tsebelis, [Decision Making in Political Systems: Veto Players in Presidentialism, Parliamentarism, Multicameralism and Multipartyism](https://doi.org/10.1017/S0007123400007225), British Journal of Political Science 25 (1995), 289–325.
 - Jeremy Waldron, [The Core of the Case Against Judicial Review](https://openyls.law.yale.edu/bitstream/20.500.13051/9638/2/54_115YaleLJ1346_April2006_.pdf), Yale Law Journal 115 (2006), 1346–1406. See also the [journal's discussion of the essay](https://yalelawjournal.org/news/judicial-review-and-health-care-reform-applying-jeremy-waldrons-ylj-article-the-core-of-the-case-against-judicial-review-in-health-care-debate-).
+- United Kingdom, Human Rights Act 1998, [sections 3 and 4](https://www.legislation.gov.uk/ukpga/1998/42), [section 10](https://www.legislation.gov.uk/ukpga/1998/42/section/10), [section 19](https://www.legislation.gov.uk/ukpga/1998/42/section/19) and [Schedule 2](https://www.legislation.gov.uk/ukpga/1998/42/schedule/2).
+- Ministry of Justice, [Responding to human rights judgments 2025–2026](https://assets.publishing.service.gov.uk/media/6b0013087139d256bd5d5084/47.38_Responding_to_human_rights_judgments_2025-2026_FINAL_WEB.pdf#page=56), CP 1714, November 2026, Annex A, p. 53.
 - European Court of Human Rights, [HUDOC judgment, paragraph 56, reasonable-time criteria](https://hudoc.echr.coe.int/app/conversion/docx/html/body?id=001-220892&library=ECHR).
 - European Union, [Charter of Fundamental Rights, Article 41](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12016P041), also reproduced by the [Fundamental Rights Agency](https://fra.europa.eu/en/eu-charter/charter/article/41-right-good-administration).
 - Donald Moynihan, Pamela Herd and Hope Harvey, [Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions](https://doi.org/10.1093/jopart/muu009), Journal of Public Administration Research and Theory 25 (2015), 43–69; [full paper](https://digitalgovernmenthub.org/wp-content/uploads/2022/07/muu009.pdf), particularly pp. 46 and 62.
