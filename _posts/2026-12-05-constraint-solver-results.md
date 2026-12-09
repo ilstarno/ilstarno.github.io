@@ -140,7 +140,7 @@ Local search follows a different principle. It inspects neighbouring assignments
 
 That stopping point is a property of the neighbourhood and search rule, not a proof that the feasible region contains nothing better. Changing the neighbourhood can help, but even a more powerful neighbourhood does not generally establish global optimality.
 
-Hybrid algorithms can combine complementary strengths. A heuristic may supply a feasible incumbent early, while an exact search improves a bound. Hooker's [2007 planning and scheduling study](https://doi.org/10.1287/opre.1060.0371) illustrates a different form of combination: allocation and scheduling are handled by complementary mathematical techniques linked through logic-based Benders decomposition. Its importance here is the demonstration that different subproblem structures can justify different methods. Results on the studied problems do not establish that a hybrid architecture will always outperform a simpler one.
+Hybrid algorithms can combine complementary strengths. A heuristic may supply a feasible incumbent early, while an exact search improves a bound. Hooker's [2007 planning and scheduling study](https://doi.org/10.1287/opre.1060.0371) illustrates a different form of combination: allocation and scheduling are handled by complementary mathematical techniques linked through logic-based Benders decomposition. The [author's October 2005 revised manuscript, section 1](https://johnhooker.tepper.cmu.edu/planning2.pdf), also makes the interface between the methods significant: deductions from a scheduling subproblem must justify restrictions or bounds that remain valid for other allocations. A scheduler's timeout cannot serve as a proof that an allocation is impossible. A conflict involving tasks on one facility might exclude many allocations if the same contradiction applies to them; an exclusion inferred merely from a failed heuristic would risk removing feasible solutions. Results on the studied problems do not establish that a hybrid architecture will always outperform a simpler one.
 
 ## Verifying an answer without trusting the search cache
 
@@ -153,6 +153,35 @@ A full recomputation using a separate path provides evidence against this failur
 Arithmetic needs the same care. Overflow in an integer penalty accumulator can invert the apparent ordering of solutions. Floating-point calculations require explicit error handling and tolerances. Lexicographic priorities require preserving the ordering of objective tuples. For instance, with objectives (shortage, preference penalty), the tuple (0, 100) is better than (1, 0) if shortage has absolute priority. A weighted sum with shortage weight 50 reverses that ordering. No such scalarization is safe without an adequate bound on the possible secondary variation.
 
 A feasible assignment can usually be checked by evaluating the model on that assignment. The assertion that no better assignment exists is a different kind of claim. Cheung, Gleixner and Steffy's [Verifying Integer Programming Results (2017)](https://doi.org/10.1007/978-3-319-59250-3_13) motivated the [VIPR certificate format and checker](https://github.com/scipopt/vipr), which permit arithmetic verification of recorded derivations. The [SCIP exact-solving documentation](https://scipopt.org/doc-10.0.0/html/EXACT.php) identifies requirements for exact computation and proof logging, including circumstances in which a certificate must be completed before verification. A claim about an independently checked proof requires such evidence; checking the final assignment alone does not supply it.
+
+## The evidence that survives a solver
+
+There is a practical difference between saving a search log and saving a proof. A log may explain why a program chose a particular branch or when it stopped. A proof must justify the conclusion even to a reader who does not reproduce those decisions. In their [2017 conference paper, sections 2–5](https://desteffy.github.io/papers/VerifyingIPResults.pdf), Cheung, Gleixner and Steffy develop a certificate method based on exact arithmetic and successive mathematical deductions. The checker can establish whether the deductions support the result without having to implement the solver's search heuristics.
+
+Consider a maintenance organization with three optional crews. Crew A can cover sites 1 and 3, B can cover sites 1 and 2, and C can cover sites 2 and 3. Each site needs at least one available crew during a planning period; assume that within this simplified model a crew can cover both of its sites. The decision is how many crews to activate, not how to schedule their visits. Let a, b and c denote binary activation decisions and minimize their sum.
+
+```text
+a + b >= 1    site 1
+b + c >= 1    site 2
+c + a >= 1    site 3
+```
+
+Allowing fractional activation gives a feasible point (1/2, 1/2, 1/2). Adding half of each of the three inequalities gives a + b + c >= 3/2. These two observations establish the optimum of the continuous relaxation. In the original problem the sum is integral, so the lower bound can be rounded upwards to 2. Activating A and B covers all three sites and attains 2. We have therefore established the optimum without needing to know how a search algorithm arrived at its assignment.
+
+| Statement | Evidence required |
+| --- | --- |
+| Lower bound of 3/2 | Sum of three original inequalities with multiplier 1/2 |
+| Lower bound of 2 | Previous deduction and integrality of the sum |
+| Upper bound of 2 | Feasibility and objective of activation (1, 1, 0) |
+| Optimum of 2 | Agreement between the verified bounds |
+
+This proof is elementary, but its scope matters. If site 2 no longer requires coverage, A alone suffices. The old deduction may remain arithmetically flawless while being inapplicable to the amended model. If crews instead represent fractions of shared staffing capacity, rounding the sum is invalid. A certificate must identify its premises, including variable domains; storing just the final inequality strips away the very information needed for verification.
+
+When branching is necessary, assumptions introduce another boundary. Suppose a search fixes one binary decision to zero and proves an objective bound in that branch. The bound cannot be applied to the full problem unless the complementary branch has been accounted for as well. The authors' certificate method explicitly tracks the conditions under which conclusions were obtained and removes branch assumptions through valid case analysis. This offers a useful principle for software design: a mathematical conclusion should carry its scope until a justified operation enlarges it.
+
+The authors' computational study also makes clear that producing and storing evidence has a cost. Their comparison involves differences in the bounding algorithms as well as the work of recording deductions; the reported overhead cannot be assigned solely to file output. Proof reduction and compression address storage and checking costs, but neither an ordinary execution log nor a smaller compressed file is by itself evidence of a correct optimum. A service which promises checkable results must budget for proof generation, retention and checking separately from the time allowed to find an incumbent.
+
+There is no requirement that every operational decision wait for this degree of mathematical assurance. A verified feasible maintenance plan can be executed before the proof of optimality is ready, if the responsible institution accepts that uncertainty. Conversely, when a result is used to justify a change in required resources, the difference between a claimed bound and an independently supported bound can be decisive. The important architectural choice is to preserve the distinction so that an application cannot silently promote one form of evidence into another.
 
 ## Infeasibility is information, not an empty schedule
 
