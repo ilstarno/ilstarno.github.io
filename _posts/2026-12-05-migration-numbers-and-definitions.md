@@ -15,15 +15,38 @@ There is a useful way of approaching these disagreements: start with the event t
 
 ## The residence boundary
 
-European migration statistics have a geographical and temporal definition. Article 2 of [Regulation (EC) No 862/2007, consolidated on 1 July 2021](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02007R0862-20210701) defines immigration through a change in usual residence lasting, or expected to last, at least twelve months. Emigration is defined in the opposite direction. The expectation matters: a statistical office need not wait a full year before recognising every long-term move.
+The European migration statistics used for the 2024 flow figures below have a geographical and temporal definition. Article 2 of [Regulation (EC) No 862/2007, consolidated on 1 July 2021](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02007R0862-20210701) defines immigration through a change in usual residence lasting, or expected to last, at least twelve months. Emigration is defined in the opposite direction. The expectation matters: a statistical office need not wait a full year before recognising every long-term move.
 
 A person who lives in one country and commutes into another may cross an international frontier hundreds of times without changing their usual residence. A person moving permanently to another country may cross only once. A citizen returning after years abroad is an immigrant under this demographic definition, although they have not acquired a foreign nationality or needed an immigration permit from their own country.
 
-The twelve-month boundary is a convention, not a claim that shorter stays are irrelevant. A six-month seasonal worker uses accommodation and transport. A visiting researcher may need medical services. A student on a short exchange contributes to the host institution. They can have substantial local effects without meeting the conventional long-term migration threshold. The [United Nations statistical division's 2025 recommendations](https://unstats.un.org/unsd/demographic/sconcerns/migration/) address international migration and temporary mobility together, reflecting the need to distinguish the two.
+That twelve-month boundary is a convention, not a claim that shorter stays are irrelevant. A six-month seasonal worker uses accommodation and transport. A visiting researcher may need medical services. A student on a short exchange contributes to the host institution. They can have substantial local effects without meeting the conventional long-term migration threshold. The [United Nations statistical division's 2025 recommendations](https://unstats.un.org/unsd/demographic/sconcerns/migration/) address international migration and temporary mobility together, reflecting the need to distinguish the two.
 
 Consider a hypothetical household with two adults who move from one country to another for three years. One obtains a work permit in advance, the other holds citizenship of the destination country. The household accounts for two immigrants in a residence-based series. Only one needs the work-related residence authorisation in this scenario. The date of issue of the permit may precede the actual move. Their child, born after the relocation, is a resident of the destination but does not constitute another international arrival.
 
 The distinction is important in both directions. Counting all border entries would exaggerate long-term movements; counting only work permits would omit some real changes of residence. A migration measure can be accurate for its stated purpose while being incomplete for another.
+
+## When a definition changes but the population does not
+
+The twelve-month rule used for the historical European series should not be understood as an immutable international standard. Paragraphs 16–22 of the United Nations' [2025 Recommendations on Statistics of International Migration and Temporary Mobility](https://unstats.un.org/unsd/demographic-social/sconcerns/migration/docs/Recommendations%20on%20Statistics%20of%20International%20Migration%20and%20Temporary%20Mobility.pdf) (pp. 7–8) allow two residence-duration conventions and identify the possibility of omissions and duplicate counts when national definitions differ. They also emphasise consistency between national migration flows and population stocks.
+
+Consider two countries that are compiling figures on the same reference date. We will assume that 100 people established a home in country B nine months earlier, coming from country A, where they had previously lived. In this example there are no temporary absences; everyone intends to return to A after eleven months in total. All other residents are unchanged. We apply simple duration criteria without any exceptional registration or fallback rules.
+
+| Classification convention | These people counted in A | These people counted in B | Combined count |
+| --- | ---: | ---: | ---: |
+| Both require a twelve-month move | 100 | 0 | 100 |
+| Both use a majority-of-year criterion | 0 | 100 | 100 |
+| A uses twelve months; B uses a majority of the year | 100 | 100 | 200 |
+| A uses a majority of the year; B requires twelve months | 0 | 0 | 0 |
+
+In the first row we assume A retains the previous residence for a move below its duration threshold. In the last row neither country's simplified classification accepts the people at the observation date. This is an accounting thought experiment, not a description of the statistical practices of particular countries. It illustrates why a consistent national definition does not guarantee a consistent international aggregate.
+
+Europe is preparing an important change of its own. [Regulation (EU) 2025/2458](https://eur-lex.europa.eu/eli/reg/2025/2458/oj/eng), adopted on 26 November 2025, establishes a common framework for population and housing statistics. Under Article 21 it applies from 1 January 2028. Article 2 defines usual residence by predominant presence over a twelve-month observation window, or predominant expected presence during the twelve months following arrival. Article 19 transfers the demographic migration statistics out of the older regulation, which continues in amended form for asylum and related administrative and judicial statistics. The figures for 2024 discussed here belong to the earlier framework.
+
+The change matters when readers compare a later observation with an older one. The difference between two published counts may contain a real demographic change, a change in classification and a correction of earlier coverage. If a statistical office can produce estimates for the same reference population under both methods, the overlap offers a way to separate some of those effects. Without such an overlap, a precise estimate of the contribution of each change may not be possible.
+
+There is a second difficulty: residence is not always directly observable. Article 3 of the new regulation allows documented statistical estimation to establish the population base. The UN recommendations discuss the difficulty of measuring departures when people fail to deregister (paragraph 155, p. 45). A person can continue paying a domestic tax or maintaining a property after establishing a home abroad; another can be genuinely resident while leaving little evidence in a particular administrative system. More records are not necessarily more independent observations.
+
+The institutional challenge is to combine evidence without confusing administrative presence with physical residence. Estimators should be assessed for omissions as well as erroneous inclusions, and their methodology should be available for scrutiny. A coherent population count need not require that individual lives become comprehensively visible to every public authority. Statistical accuracy and the legitimate limits of data collection are distinct considerations, and a responsible system must address both.
 
 ## Reading the European figures together
 
