@@ -93,6 +93,28 @@ Adequacy at the level of a bidding zone is also different from the reliability o
 
 The 2025 European assessment warns of a possible loss of economically viable thermal capacity and the risk of insufficient replacement resources. Its conclusion concerns the combination of assumed future demand, investment decisions and technical availability. It is not a forecast of inevitable interruptions. The authors specifically caution that assumptions and modelling methods change between editions. A comparison of headline results without examining these changes can confuse a change in methodology with a change in the physical system.
 
+## What the battery is instructed to protect
+
+A further complication arises when an electricity system has enough stored energy to mitigate a shortage but not enough to eliminate it. An adequacy estimate then depends not only on the capacity of the equipment but on the assumed instructions given to its operator. The uncertainty is about the operation of the system as well as the availability of its components.
+
+Section 11 of the [methodological annex to the 2025 European Resource Adequacy Assessment](https://www.acer.europa.eu/sites/default/files/documents/Individual%20Decisions_annex/ACER-Decision-06-2026-ERAA-2025-Annex-Ic-Methodology.pdf) explains how the assessment combines internally consistent weather scenarios with simulated equipment outages. Its discussion of storage dispatch on printed page 64 is particularly revealing: the method seeks to reduce peaks in residual demand during scarcity without increasing the overall quantity of electricity left unserved. The distinction matters because minimizing the total shortage does not uniquely determine its distribution in time.
+
+Consider four consecutive one-hour periods in which conventional supply and available imports together fall 3 MW short of demand. A lossless battery initially contains 6 MWh, has a 3 MW discharge limit and cannot recharge during the event. The following are three feasible ways of using the same equipment. The entries are the remaining deficits in each hour after battery discharge.
+
+| Discharge strategy | Hour 1 (MW) | Hour 2 (MW) | Hour 3 (MW) | Hour 4 (MW) | Deficit hours | Unserved energy (MWh) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Eliminate the first two shortages | 0 | 0 | 3 | 3 | 2 | 6 |
+| Distribute the discharge equally | 1.5 | 1.5 | 1.5 | 1.5 | 4 | 6 |
+| Eliminate one shortage and reduce the next two | 0 | 1.5 | 1.5 | 3 | 3 | 6 |
+
+The original example assumes perfect knowledge of the four-hour event. In each row the battery supplies the same energy and respects its power limit. All three achieve the minimum possible unserved energy, since the original deficit is 12 MWh and only 6 MWh can be recovered from storage. Yet the first strategy minimizes the number of affected hours, whereas the second minimizes the largest hourly deficit. The third lies between them. These are properties of the assumed dispatch, not changes in installed infrastructure.
+
+This is not merely a theoretical ambiguity. Sebastian Gonzato, Kenneth Bruninx and Erik Delarue examine it in their 2023 paper [The effect of short term storage operation on resource adequacy](https://doi.org/10.1016/j.segan.2023.101005). In their Belgium-like model, differing storage policies produce estimated shortage durations of approximately two to six hours per year without altering expected unserved energy. The study also cautions that its isolated test system omits the international exchange available to actual Belgian operators. The quantitative results are not a forecast for Belgium, but the mechanism is relevant wherever storage operation changes the chronology of scarcity.
+
+Neither dispatch objective is inherently appropriate for every consumer. A water pumping station with sufficient downstream reserves may tolerate a period of reduced service; a continuous industrial process might be unable to operate below a technical threshold. Conversely, concentrating a deficit into fewer hours can demand more emergency power at once and expose the network operator to a deeper shortfall. A dispatch that is preferable from the perspective of one process may be worse for the wider system.
+
+This is where engineering and institutional design meet. Procurement of storage capacity establishes one kind of capability; contractual dispatch rights and operating rules determine when that capability can actually be used. A battery may enter a scarcity period with less energy than assumed because it has already served another purpose. A reliability calculation must therefore distinguish the capacity purchased, the energy available at the moment of need and the strategy under which it is allocated. If an assessment is used to justify new infrastructure, those assumptions deserve scrutiny alongside its headline reliability figures.
+
 ## The geographical value of interconnection
 
 An integrated electricity market can reduce the need for each country to maintain resources against every contingency independently. When production and demand differ across regions, trade allows a surplus in one region to support a deficit elsewhere. But access to that surplus depends on physical transmission capability and on the operating constraints of the wider system.
