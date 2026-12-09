@@ -135,7 +135,7 @@ There is a serious case for public intervention in narrowly defined circumstance
 
 This is an argument for identifying a neglected capability, not for insulating every established industry from competition. Domestic production can itself be exposed to local disasters, energy constraints, failures of administration or the loss of imported equipment. A policy that removes external alternatives while creating a single domestic source can worsen the outcome of some disruptions.
 
-The [OECD Supply Chain Resilience Review](https://doi.org/10.1787/94e3a8ea-en), published in 2025, models broad supply-chain relocalization and finds that the resulting economies are not consistently more stable. Its scenarios are conditional on model assumptions; they are not estimates of the effect of a particular targeted intervention. The distinction is fundamental. A finding about broad economic separation is not sufficient to reject a specific measure addressing a demonstrated industrial bottleneck.
+The [OECD Supply Chain Resilience Review](https://doi.org/10.1787/94e3a8ea-en), published in 2025, presents a comparison of broadly integrated and more nationally oriented economies (pp. 69, 76). Its results come from an earlier modelling exercise, rather than a measurement of the consequences of an observed worldwide relocation of industry. The distinction is fundamental. A finding about broad economic separation is not sufficient to reject a specific measure addressing a demonstrated industrial bottleneck.
 
 Similarly, the [World Trade Report 2023](https://www.wto.org/english/res_e/publications_e/wtr23_e.htm) argues for cooperation and renewed integration as a response to fragmentation. Its institutional perspective is worth setting beside the network-power argument: international rules may reduce some sources of uncertainty, while concentrations of authority can create others. These are compatible observations about different properties of the same system.
 
@@ -144,6 +144,31 @@ One weakness of a debate conducted at the level of globalization versus national
 This approach also requires confronting distributional choices. Maintaining backup capacity consumes resources that could improve everyday public services. Shifting extraction or manufacturing to another country does not remove its environmental or labor consequences. A subsidy that survives long after the risk it addressed has changed may protect incumbents rather than public capabilities. The opportunity cost is part of the policy, even if no interruption ever occurs.
 
 The evaluation should therefore be renewed as technologies and markets change. A once-essential input may become replaceable through redesign. A supplier that initially appeared independent may acquire the same upstream dependencies as its competitors. A reserve may become obsolete. Neither the existence of a strategic program nor the initial justification for it is evidence of continuing usefulness.
+
+## What kind of interruption are we preparing for?
+
+The original study behind that comparison, [Arriola and colleagues (2020), *Efficiency and risks in global value chains in the context of COVID-19*](https://doi.org/10.1787/3e4b7ecf-en), is particularly revealing when read beyond its headline conclusion. The researchers represented localization through changes to import duties, support for domestic producers and a reduction in the ease with which firms could change sources of supply. Their trade disturbances were simulated separately for each of 22 economies or regions, affecting commerce in both directions. The study compares economic equilibria rather than tracing the course of a shortage over successive days or months (pp. 20–21, 28–29).
+
+The assumption about flexibility deserves particular attention. On p. 29, note 37, the authors report a sensitivity exercise in which they retained the original trade elasticities. In that comparison, localization no longer reduced the stability of real GDP, although consumption still became somewhat less stable and the efficiency penalty remained. The distinction matters: making supply relationships less flexible accounts for much of the increased instability in the principal simulation. Moving production and making it difficult to change suppliers are not necessarily the same policy.
+
+The research makes a serious argument against indiscriminate protection. It does not establish the probability of a deliberate interruption of a particular product, or the number of days a hospital could remain functional without it. Those questions require evidence on the technology, the institution and the kind of disruption under consideration.
+
+Imagine an essential service requiring 80 units of an input per period. One procurement arrangement combines 60 units of domestic output with 60 units of foreign output. Another provides 120 units domestically. Both have surplus productive capacity in ordinary circumstances. Assume for the moment that there is no reserve, that unused output is available immediately, and that a disruption either removes a source completely or leaves it intact.
+
+| Hypothetical interruption | Available units with mixed sourcing | Available units with domestic sourcing | Unmet essential demand, mixed / domestic |
+| --- | ---: | ---: | ---: |
+| Neither source interrupted | 120 | 120 | 0 / 0 |
+| Domestic source interrupted | 60 | 0 | 20 / 80 |
+| Foreign source interrupted | 60 | 120 | 20 / 0 |
+| Both sources interrupted | 0 | 0 | 80 / 80 |
+
+This example deliberately holds ordinary capacity constant. Its purpose is not to represent a real market, but to separate the location of an interruption from the severity of its effects. If the only possible disturbance were a foreign restriction, the wholly domestic arrangement would be preferable. If the domestic source were the only one at risk, the mixed arrangement would be preferable. If both were lost, neither arrangement would suffice.
+
+Under an illustrative distribution of these four outcomes, the mixed arrangement has a lower expected shortfall whenever the probability of a domestic-only interruption exceeds one third of the probability of a foreign-only interruption. The joint interruption has the same consequence in both cases and therefore does not affect that comparison. This is an arithmetic threshold, not an estimated probability. Moreover, a government concerned with the worst plausible loss rather than the average would need to evaluate the consequences of the joint interruption separately.
+
+In actual industrial policy, the four outcomes may not even be independent of the policy. A new domestic manufacturer could still require foreign maintenance equipment. A supplier abroad could rely on the same electricity or transport infrastructure as another supplier. And a government that changes its trade policy may provoke a response that alters the very distribution of interruptions it had originally assumed.
+
+Economic resilience and security of supply thus require related but distinct evidence. An economy-wide model can identify some of the resources sacrificed by pursuing greater independence. A service-level assessment can reveal which interruptions are intolerable even when their effect on aggregate output is small. The two assessments ought to inform each other, rather than allowing either to stand in for the other. Otherwise, a national strategy can be judged successful by an economic average while the function it was intended to protect remains exposed.
 
 ## What should remain possible?
 
