@@ -31,6 +31,30 @@ Nothing in this example requires prediction, machine learning or a geographical 
 
 The capacity version of this problem is represented in the public engine by the capacity-matching module. That narrower structure deserves its own algorithm rather than treating every possible assignment as a candidate for general-purpose enumeration. The distinction between a specialized solver and a reusable modelling interface is not a contradiction: a useful interface can expose the structure that makes a specialized method applicable.
 
+## When the delivery date is a decision
+
+The final section of Dantzig and Ramser's [original paper, page 91](https://fenix.iseg.ulisboa.pt/downloadFile/281608120768830/DAntzig_Ramser%20MS%281959%29%20The%20Truck%20Dispaching%20Problem.pdf#page=13), contains a departure from the problem they had just solved. Rather than treating every requested quantity as an indivisible order, they consider varying delivery quantities and using the avoidance of stock depletion as the operating requirement. They also recognize that irregular consumption and the burden of additional unloading complicate such an arrangement. The later literature on inventory routing, surveyed by [Coelho, Cordeau and Laporte in 2014](https://doi.org/10.1287/trsc.2013.0472), treats replenishment, visit timing and routing as coupled decisions.
+
+The distinction changes the meaning of a request. A quantity required for consumption on Thursday is not necessarily a quantity that must be transported on Thursday. To bring the delivery forward, however, the supplier needs to know that the recipient has enough storage and has authorized early receipt. A route planner given only a list of daily orders has neither the information nor the authority to make that change.
+
+Consider two stations on the same straight road, six and ten kilometres from the depot. Each starts with no stock, consumes three units per day and can hold six units. Deliveries precede consumption. One truck can carry ten units per trip and make one round trip per day. Over two days, twelve units must be delivered in total; no stock is required beyond the second day.
+
+| Delivery policy | Day 1: near, far | Day 2: near, far | Total distance |
+| --- | --- | --- | ---: |
+| Deliver exactly daily consumption | 3, 3 | 3, 3 | 40 km |
+| Replenish the nearer station early | 6, 3 | 0, 3 | 40 km |
+| Replenish the farther station early | 3, 6 | 3, 0 | 32 km |
+
+Every plan in the table satisfies the same consumption, truck capacity and storage conditions. The third carries three units of the second day's demand on the first journey. Since the truck must pass the nearer station to reach the farther one, the subsequent journey can be shorter. Both locations must be visited on the first day, requiring at least twenty kilometres, and the truck cannot carry the whole two-day demand in that trip. The shortest possible second journey is twelve kilometres. The third plan attains this lower bound.
+
+The eight-kilometre difference is a consequence of changing the permitted delivery dates, not improving a route through a fixed set of stops. These distances are calculated for the stated example; they are not field observations or estimates of typical savings.
+
+A model that allows early replenishment must also account for the inventory remaining after each day's consumption. It must distinguish between space available when the truck arrives and space expected to become available later. If the farther station consumes more than anticipated, its six units may no longer suffice for two days. A new visit might be required. Repeatedly solving a deterministic two-day model does not, by itself, provide protection against that uncertainty.
+
+There is an institutional question beneath the mathematics. Early delivery transfers part of the responsibility for holding goods from the transport operation to the recipient. The route may be shorter while storage pressure, handling requirements or exposure to spoilage increases elsewhere. A model that measures only travel distance cannot settle whether the transfer is desirable. Nor should a solver silently infer that an order can be rescheduled just because doing so yields a better numerical result.
+
+This example describes a broader problem than the bounded pickup-and-delivery constructor discussed later in this essay. It does not establish inventory-routing support in the current engine. Rather, it shows why deciding which variables belong in a model can be more consequential than choosing the algorithm that searches it.
+
 ## Two different meanings of serving as much demand as possible
 
 The three-job example above asks how many jobs can be assigned. That is an important question when a service has more requests than available capacity. But maximizing the number of assignments and minimizing the consequences of leaving requests unserved are not necessarily the same problem.
