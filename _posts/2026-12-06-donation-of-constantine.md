@@ -51,7 +51,7 @@ The Donation makes these distinct claims appear to follow from a single imperial
 
 The ceremonial details deserve attention in their own right. Imperial clothing, insignia and gestures were not merely decorative features of medieval government. They expressed relationships of rank and recognition. A narrative in which the emperor performs a subordinate ceremonial service for the pope communicates a hierarchy without requiring a separate abstract theory of political authority.
 
-The territorial provisions then extend that hierarchy into the government of land and cities. The document attempts to connect the visible language of authority with its institutional consequences.
+The territorial provisions connect that hierarchy to the government of land and cities. Whether the earliest wording implies the transfer of imperial authority itself, rather than the transfer of territories to an ecclesiastical authority, is a separate question of textual interpretation.
 
 ## Why the eighth century matters
 
@@ -101,7 +101,7 @@ The document's treatment of ecclesiastical geography is consequently important b
 
 A forged document does not become politically important merely because somebody writes it. It requires transmission, readers and institutions prepared to treat it as relevant.
 
-The Donation circulated within medieval canonical collections, including the Pseudo-Isidorian tradition. Its inclusion in the wider transmission of canon law, including supplements associated with Gratian's *Decretum*, gave later readers access to it in a context where documents were consulted as authorities.
+The Donation circulated in the Pseudo-Isidorian tradition and later canonical collections. The surviving forms are not uniform: excerpts associated with the received *Decretum* of Gratian gave readers access to a selection of the supposed charter in a context where documents were consulted as legal authorities.
 
 This changes the character of the historical problem. A reader encountering the text within a recognized collection need not possess the original imperial charter. The authority of the collection can influence the reception of its individual contents.
 
@@ -110,6 +110,20 @@ The distinction between textual authenticity and institutional reception is esse
 Nor did acceptance necessarily entail agreement about every legal consequence. Medieval arguments over the Donation could concern whether Constantine possessed the authority to make such a grant, what the grant meant, or how its provisions should be applied. The dispute over authenticity was only one possible form of criticism.
 
 This is why the history of the document cannot be reconstructed as a simple sequence of universal credulity followed by Renaissance enlightenment. Different readers asked different questions of the text.
+
+## Which Donation did Valla read?
+
+The distinction between the original medieval forgery and its subsequent legal reception is more than a question of terminology. The text that Valla examined was an extract incorporated into the received version of Gratian's *Decretum*, not the entire *Constitutum*. Christopher B. Coleman's edition identifies this distinction explicitly in its introduction and prints the relevant canons from Distinction 96 (cc. 13–14). Both are marked as *paleae*, additions to the transmitted collection rather than material that can simply be attributed to Gratian himself.
+
+Consider the position of a reader coming to the subject through those canons. The first summarizes the alleged concession in terms of the imperial crown and royal dignity; the second presents the privilege beginning after the supposed baptism. The longer account of Constantine's conversion is absent. A religious narrative has become an extract suited to legal argument. The reader receives both a proposition about authority and a selection of evidence intended to support it.
+
+Johannes Fried goes further in chapter III of his 2007 study (especially pp. 17–20 and 29–30). In his interpretation of the earlier wording, the reference to handing over particular places to the pontiff's authority is not identical to a grant of authority itself. The distinction becomes clearer in the variant associated with Leo IX and Humbert, where the grant is expressed differently. Fried sees the subsequent canonical tradition as strengthening the latter reading; he does not establish a precise date for every alteration.
+
+An institutional analogy helps explain the stakes without deciding the medieval controversy. Suppose a ruler assigns a town to a body that already possesses jurisdiction over a class of affairs. The extent of that body's power depends on what the jurisdiction includes. If the ruler instead transfers the office from which jurisdiction derives, the question becomes who may exercise that office thereafter, including in territories never named in the grant. A description of the property transferred cannot by itself answer the second question. Nor can the recipient's acquisition of a particular entitlement establish that the donor's successors derive their own powers from the recipient.
+
+This is why the evidence of later canonical interpretation must be kept separate from the evidence of the forger's intentions. Fried's narrower reading is a scholarly interpretation of the earlier text, not an uncontested finding that territorial government was absent from it. The language concerning cities, provinces and the relocation of imperial government still demands explanation. But arguments about universal jurisdiction cannot safely be projected backward merely because later readers made them in Constantine's name.
+
+The distinction also changes how we appreciate Valla. His criticism of the undefined geographical extent of the supposed western grant (Coleman, pp. 125–127) attacks the document as an implausible instrument of government: a transaction of such scope ought to identify what is being surrendered. He was addressing the text that had become authoritative in his own intellectual environment. His historical criticism does not become less significant because it addressed a later recension. It does, however, leave a different task to the historian: reconstructing the sequence by which the medieval forgery acquired the meaning that Valla confronted.
 
 ## Dante and the limits of an imperial gift
 
@@ -195,6 +209,6 @@ The enduring question is not whether a false document can become true through ce
 - Dante Alighieri, [*Monarchia*, III.10.1–17](https://dante.princeton.edu/cgi-bin/dante/DispMinorWork.pl?REF=III+x+1-17&TITLE=Mon), Latin and English text, Princeton Dante Project.
 - Caroline J. Goodson and Janet L. Nelson, [The Roman contexts of the ‘Donation of Constantine’](https://doi.org/10.1111/j.1468-0254.2010.00306.x), *Early Medieval Europe* 18 (2010), 446–467, especially pp. 447–451.
 - Jan Nelis, [Review of Fried's Donation of Constantine and Constitutum Constantini](https://bmcr.brynmawr.edu/2008/2008.02.21/), *Bryn Mawr Classical Review*, 2008.02.21.
-- Johannes Fried, *Donation of Constantine and Constitutum Constantini: The Misinterpretation of a Fiction and Its Original Meaning*, 2007. [Bibliographic record and summary](https://search.worldcat.org/title/donation-of-constantine-and-constitutum-constantini-the-misinterpretation-of-a-fiction-and-its-original-meaning/oclc/149575337).
+- Johannes Fried, *Donation of Constantine and Constitutum Constantini: The Misinterpretation of a Fiction and Its Original Meaning*, 2007. [Chapter III, pp. 11–30, especially pp. 17–20 and 29–30](https://doi.org/10.1515/9783110902235.11); [bibliographic record and summary](https://search.worldcat.org/title/donation-of-constantine-and-constitutum-constantini-the-misinterpretation-of-a-fiction-and-its-original-meaning/oclc/149575337).
 
 Related reading: [Constantine and the eastern empire](/blog/constantine-and-the-eastern-empire/) and [Anna Komnene and imperial authority](/blog/anna-komnene-historian/).
