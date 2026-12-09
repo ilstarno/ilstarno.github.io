@@ -43,6 +43,25 @@ An alternative messaging system, for instance, could preserve the ability of two
 
 There is a political implication that reaches beyond finance. An international service can be technically efficient and governed by institutions whose decisions are nevertheless open to legitimate disagreement. A response to that disagreement need not begin with reproducing the entire infrastructure. Negotiating enforceable limits on access to information, distributing decision rights and preserving workable alternative channels may each address different aspects of the dependency. None guarantees the others. The enduring question is whether the rules and alternatives remain credible when the participants' interests diverge.
 
+## Who can verify the exercise of authority?
+
+A negotiated division of authority is only part of the institutional arrangement. The parties also need some means of establishing whether it is respected. In June 2010 the European Data Protection Supervisor, in an [opinion on the proposed agreement](https://www.edps.europa.eu/sites/default/files/publication/10-06-22_opinion_tftp_en.pdf), paragraphs 24–26, identified a tension in Europol's proposed role: the agency would have responsibilities for examining requests for data while also having an operational interest in obtaining intelligence through the programme. The objection concerns the institutional independence of verification, not an allegation that Europol had improperly approved a particular request.
+
+The seventh joint review provides a later perspective. The European Commission's [staff working document SWD(2024) 252](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52024SC0252), published on 13 November 2024, examines the period from December 2021 through November 2023. Its conclusion is broadly favourable to the implementation of the agreement. Yet recommendation 6 identifies a limitation: the review team received log extracts for its sample of twenty searches, rather than the original records, in a context where some material was classified. The document distinguishes the team's access from that of the designated overseers, who had examined the sampled searches. It recommends improving access to the original evidence for future reviews. Section 3.9.1 also explains that the absence of individual access requests through European national data protection authorities prevented an assessment of how efficiently that procedure worked.
+
+These observations should not be collapsed into either a finding of unlawful conduct or a comprehensive demonstration that every protection works. They concern different forms of assurance.
+
+| Institutional question | Evidence that could address it |
+| --- | --- |
+| Is the initial transfer authorized within an agreed scope? | The request and the independent decision on its admissibility |
+| Is subsequent use consistent with the permitted purpose? | The record of the individual operation, its justification and the oversight decision |
+| Can an external reviewer assess those decisions? | Access to sufficiently complete, attributable evidence of the original proceedings |
+| Can an affected person exercise a right in practice? | Evidence of accessible procedures and their operation in individual cases |
+
+The distinction is not peculiar to intelligence cooperation. A participant in any shared infrastructure may be entitled to inspect another party's compliance without being entitled to disclose its confidential records publicly. Confidentiality can be a legitimate condition of cooperation. It need not imply that scrutiny should depend solely on the assurances of the institution being scrutinized. Carefully limited access for an authorized reviewer, separation of operational and review responsibilities, and a means of contesting disputed decisions can preserve both interests.
+
+This suggests a dimension of autonomy that a conventional supply-chain diagram cannot express: the ability to obtain credible evidence about how a dependency is governed. An institution that cannot independently reproduce a service may nevertheless have substantial influence over its rules if it can participate in their formulation, examine their application and contest departures from them. Conversely, a nominal right to review may confer little practical influence if relevant evidence or remedies remain inaccessible. The degree of autonomy depends on how these arrangements work, not merely on their presence in an agreement.
+
 ## A dependency has a duration
 
 The annual quantity of imported material is a poor guide to the urgency of replacing it. A frequently purchased input may have an extensive market and require little adaptation. Another input, representing a negligible share of expenditure, may be essential to the operation of a machine and have no approved substitute.
