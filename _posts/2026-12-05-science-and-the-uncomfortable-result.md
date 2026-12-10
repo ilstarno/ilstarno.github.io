@@ -53,6 +53,22 @@ A negative result therefore need not belong to the original theory. It can belon
 
 There is a danger in both directions. Treating every anomaly as revolutionary is not justified; dismissing every anomaly because established theory is successful is equally unsatisfactory. The useful response is to identify measurements that would behave differently under the competing explanations.
 
+## The evidence that survives a repair
+
+Repairing an apparatus changes its future behavior. It does not automatically tell us how the apparatus behaved before the repair. This was a particularly difficult part of the OPERA investigation: the neutrino observations used in the original analysis spanned several years, whereas the faulty connection was examined after that period.
+
+The [July 2012 revision of the original paper](https://arxiv.org/pdf/1109.4897v4), section 6.1, reports that the measured delay in the underground optical timing link exceeded its earlier calibration by 73.2 nanoseconds. The collaboration also found a frequency offset in the local clock, whose influence depended on the position of an event within the acquisition cycle. Its corrected analysis of the 2009–2011 observations gave an arrival-time difference of 6.5 nanoseconds, with a statistical uncertainty of 7.4 and asymmetric systematic uncertainties of +8.3 and −8.0 nanoseconds.
+
+An ingenious check was possible because the nearby LVD detector had recorded some of the same cosmic-ray muons as OPERA. The [joint LVD–OPERA study](https://arxiv.org/abs/1206.2488) found a change of roughly 73 nanoseconds in the relative timing between the detectors across the period of interest. This evidence did not depend on the neutrino beam's flight time. It was valuable not as a new measurement of neutrino velocity but as a record of the historical behavior of the measuring system.
+
+The later [dedicated measurement report](https://arxiv.org/pdf/1212.1276), sections 4–6, also distinguishes four analysis methods that shared some instrumentation and event data. The most precise combination relied principally on two methods with different timing arrangements, while retaining an allowance for their remaining common systematic uncertainty. Its 2012 measurements constrained the fractional departure of the muon neutrino velocity from light speed to between −1.8 and +2.3 parts per million at 90% confidence.
+
+This distinction can be expressed without reproducing the physics experiment. Imagine two thermometers measuring the same stable temperature. Each has independent random uncertainty of four degrees and a shared calibration uncertainty of three degrees. Assume the uncertainty components are independent except for that common calibration term. A single reading then has a standard uncertainty of five degrees. Averaging two readings reduces it to approximately 4.12 degrees, not 3.54 degrees as a calculation treating the readings as entirely independent would suggest.
+
+With one hundred such readings the uncertainty of the mean would still be approximately 3.03 degrees. Better repetition cannot remove a calibration term common to every reading. An independently calibrated thermometer might address that limitation, but only if its calibration really were independent. Agreement between displays does not establish independence between their instruments.
+
+The same problem arises when two programs validate a document through a shared decoding library. Agreement between their outputs may be strong evidence about their differing application logic, but weak evidence about the correctness of the decoder. A useful comparison identifies which assumptions the two implementations share, rather than simply counting the number of implementations that agree.
+
 ## Three quantities which must not be confused
 
 Suppose an engineering experiment estimates the reduction in processing time introduced by a new implementation. There are at least three different questions. Is the measured change distinguishable from ordinary variability? Is it large enough to matter? Is the improvement attributable to the mechanism proposed by the author?
