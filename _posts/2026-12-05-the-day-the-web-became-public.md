@@ -108,6 +108,30 @@ There is a tension here. A standard that attempts to accommodate every existing 
 
 A useful criterion is whether a change preserves an achievable path to participation for an organization that does not control the dominant implementations. This requires more than access to documentation. It requires enough clarity to implement the specification, practical means to test the result and a realistic opportunity to distribute the implementation to users.
 
+## Compatibility with a future that does not yet exist
+
+The distinction between a common interface and a common product becomes clearer in the history of image formats. On 1 October 1996, the W3C published version 1.0 of the [Portable Network Graphics specification](https://www.w3.org/TR/REC-png-961001). The accompanying [announcement of 7 October](https://www.w3.org/press-releases/1996/png/) emphasized the practical needs of publishers working across different computer platforms. The more interesting institutional decision, however, can be found inside the format itself.
+
+A file format faces a problem that a specification written for a single application can avoid. Its authors must anticipate that files will outlive some of the software that produces them, and that new software will introduce features older applications do not recognize. A new capability that makes every existing reader obsolete imposes a cost even on people who have no need of that capability. On the other hand, an old application that silently disregards information essential to interpreting a file may present an incorrect result as though it were valid.
+
+Sections 3.3 and 7 of the 1996 specification address this problem through properties encoded in chunk identifiers. The obligations differ according to whether the application is displaying the image or modifying the file. An unknown optional chunk can be ignored by a reader. A reader must signal that it cannot safely interpret an unknown critical chunk. An editor preserving ancillary information has an additional responsibility: it must distinguish optional information that can survive a change to critical chunks from information that might thereby become invalid.
+
+The following comparison applies those rules to an otherwise valid hypothetical image. The optional chunks are unrecognized by the application; the editor is assumed to preserve information wherever the specification permits it, and to respect the applicable ordering rules.
+
+| Information encountered | Reader displaying the image | Editor changing critical chunks |
+| --- | --- | --- |
+| Unknown critical chunk | Signal inability to interpret safely | Refuse to edit |
+| Unknown ancillary chunk marked safe to copy | May ignore | May preserve |
+| Unknown ancillary chunk marked unsafe to copy | May ignore | Must omit that chunk from the modified output |
+
+This distinction is more useful than a general promise of backward compatibility. An image may remain readable while its subsequent modification ceases to preserve all of the original information. Equally, an application may be unable to edit a file responsibly despite being able to copy its bytes. These are different degrees of participation, and the specification makes their boundaries explicit. The table is a reading of the normative rules, not a test of any particular image library.
+
+Michael Katz and Carl Shapiro's later paper, [Systems Competition and Network Effects](https://doi.org/10.1257/jep.8.2.93) (1994, pp. 94, 109–110), provides a useful economic counterpart. They examine interoperability between rival products as well as continuity across generations, acknowledging that common standards and translation mechanisms have different drawbacks. An adapter can introduce imperfections; a uniform standard can constrain useful differentiation. Compatibility may also change the basis on which firms compete, without necessarily increasing competition in every market.
+
+The PNG example illustrates an alternative to making every innovation either mandatory or proprietary. A developer can introduce optional information without demanding that every reader immediately understand it. But the freedom to extend a system is constrained by the obligation not to misrepresent what another implementation can interpret. That obligation is especially important for institutions that preserve scientific observations, public documents or cultural collections long after the original software disappears.
+
+In such environments, the freedom to write an alternative implementation is inseparable from the freedom to decline a feature safely. A standard which specifies only successful interactions leaves precisely this question unanswered. It may allow a new participant to join today without establishing whether that participant can continue to participate when the system changes tomorrow.
+
 ## Where competition moves
 
 An open protocol does not prevent concentration in adjacent markets. A user may be technically capable of reaching millions of independent publishers and nevertheless find almost all of those publishers through one discovery service. A website may use standard interfaces and still depend on a particular hosting service, identity provider or advertising arrangement.
@@ -153,4 +177,6 @@ The Web is thus not a completed solution to the question of technological autono
 - CERN, [Licensing the Web](https://home.cern/science/computing/the-birth-of-the-web/licensing-web/); contemporary announcements of [7 May 1993](https://lists.w3.org/Archives/Public/www-talk/1993May/0047.html) and [15 November 1994](https://lists.w3.org/Archives/Public/www-talk/1994Nov/0168.html).
 - IETF, [RFC 1945: HTTP/1.0](https://www.rfc-editor.org/info/rfc1945/), May 1996; [RFC 3986: URI Generic Syntax](https://www.rfc-editor.org/rfc/rfc3986), January 2005.
 - W3C, [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/), December 2004; [Patent Policy history](https://www.w3.org/Consortium/Patent/).
-- Michael L. Katz and Carl Shapiro, [Network Externalities, Competition, and Compatibility](https://ideas.repec.org/a/aea/aecrev/v75y1985i3p424-40.html), American Economic Review 75(3), 1985, pp. 424–440.
+- W3C, [PNG (Portable Network Graphics) Specification, version 1.0](https://www.w3.org/TR/REC-png-961001), 1 October 1996, §§3.3, 7; [announcement](https://www.w3.org/press-releases/1996/png/), 7 October 1996.
+- Michael L. Katz and Carl Shapiro, [Systems Competition and Network Effects](https://doi.org/10.1257/jep.8.2.93), Journal of Economic Perspectives 8(2), 1994, pp. 93–115; [author-hosted published text](https://faculty.haas.berkeley.edu/shapiro/systems.pdf), particularly pp. 94, 109–110.
+- Michael L. Katz and Carl Shapiro, [Network Externalities, Competition, and Compatibility](https://ideas.repec.org/a/aea/aecrev/v75y1985i3p424-40.html), American Economic Review 75(3), 1985, pp. 424–440 (bibliographic record).
