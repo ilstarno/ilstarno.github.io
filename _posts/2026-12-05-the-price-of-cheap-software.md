@@ -72,6 +72,35 @@ The appropriate concern is whether the dependence is understood and proportionat
 
 The strongest architecture often divides the problem. An organization can purchase infrastructure, identity services or a standard accounting capability while maintaining control of the information model, decision rules and integration boundaries specific to its operation. The boundary need not be permanent, but it should be explicit enough that a future change can be considered independently rather than requiring replacement of everything at once.
 
+## The cost of changing different things
+
+In section 6.1 of [*Software Aging* (1994), pp. 281–282](https://www.cs.kent.edu/~jmaletic/cs63902/Papers/Parnas94.pdf), Parnas makes a more demanding argument than the familiar recommendation to keep a program modular. The design should reflect the kinds of change that are expected during its useful life. A division into successive processing stages may be a poor division for maintenance if the same decision is embedded in every stage. A rule governing eligibility, for instance, may affect input validation, routing, approval and notification even though those activities are performed at different times.
+
+This suggests a different way to assess the additional effort involved in separating decisions from the rest of an application. Imagine two implementations of the same service. In A, eligibility decisions are embedded in a workflow supplied by a provider whose interface is easy to replace. In B, eligibility is expressed independently of that workflow, but the connection to the provider is more elaborate. Assume that B requires 36 additional staff-hours at installation and that the two implementations have otherwise identical routine operating effort.
+
+| Change during service life | A: embedded policy | B: separate policy |
+| --- | ---: | ---: |
+| One change to eligibility policy | 18 hours | 6 hours |
+| One change of provider interface | 12 hours | 30 hours |
+
+These are assumptions for a comparison, not estimates obtained from a real installation. Each entry includes all necessary modification, verification and deployment effort for the specified change. For the arithmetic, suppose that repeated changes require the same effort, and that their effects do not overlap.
+
+| Policy changes | Interface changes | A: additional effort | B: additional effort, including installation |
+| ---: | ---: | ---: | ---: |
+| 2 | 1 | 48 hours | 78 hours |
+| 4 | 1 | 84 hours | 90 hours |
+| 5 | 1 | 102 hours | 96 hours |
+| 5 | 2 | 114 hours | 126 hours |
+| 6 | 2 | 132 hours | 132 hours |
+
+With one interface change, five policy changes suffice to justify the additional design effort in B on this dimension. With two interface changes, six policy changes are needed merely to reach parity. More generally, if P is the number of policy changes and I the number of interface changes, B requires less effort only when 12P exceeds 36 + 18I. The comparison is about the composition of change, not simply its frequency. A procurement exercise that asks only how many releases a team can produce would fail to distinguish these cases.
+
+In practice, the estimates would need to account for changes that affect policy and interfaces together. A provider might begin requiring additional evidence for every approval, making a new business rule inseparable from a revised communication protocol. A modular boundary that appeared sensible in the first evaluation might then prove insufficient. Maintaining the boundary may itself require work. Parnas's discussion of recovery from accumulated structural deterioration, on p. 284, is useful here: it directs attention to the work of discovering and reconciling divergent versions, not merely to the cost of adding another feature.
+
+There is a contractual counterpart to this architectural problem. In sections III.A–B of [Williamson's revised prize lecture, published in the *American Economic Review* in 2010, pp. 679–680](https://doi.org/10.1257/aer.100.3.673) ([full paper](https://web.pdx.edu/~nwallace/EHP/TCEProgression.pdf)), he distinguishes adjustments that parties can make independently from those that require coordinated action, and relates the latter problem to the specificity of investments and unexpected disturbances. An organization may own a policy module yet still be unable to deploy a changed policy without a supplier's cooperation. Conversely, a managed product may permit that change without any supplier intervention. Ownership of the source is not a reliable proxy for the authority to make an operational change.
+
+A useful acquisition exercise is therefore to take two different changes through the entire release process, rather than two examples of the same kind of customization. For each, establish which specification must change, whose authorization is required, which existing decisions must remain reproducible and whether deployment can proceed without a synchronized release elsewhere. The answer helps establish where the design and the contract should place the boundary. It also reveals a legitimate reason for accepting dependence: when a change genuinely requires several parties to act together, a well-defined arrangement for coordinating their work may be more valuable than nominal independence.
+
 ## The value of a credible exit
 
 It is easy to mistake a data export for a migration plan. A collection of records may contain the current state of a process without retaining the decisions that produced it. A set of document references may point to files that are not included in the archive. An identifier that is unique inside one installation may collide with another identifier when two datasets are combined.
