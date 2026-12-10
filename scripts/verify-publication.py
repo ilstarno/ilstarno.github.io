@@ -13,7 +13,8 @@ ORIGIN = "https://ilstarno.github.io"
 ENDPOINTS = (
     "sitemap.xml", "sitemap.txt", "sitemap-index.xml", "robots.txt",
     "agent-manifest.json", "agent-catalog.json", "llms.txt", "llms-full.txt",
-    "feed.xml",
+    "feed.xml", "agent-profile.json", "agent-index.json", "agent-graph.json",
+    "openapi.json", "agent-client.mjs", "webmcp.js",
 )
 
 
@@ -48,6 +49,11 @@ def build_manifest(root):
             assert "_editorial" not in parsed.path and ".." not in parsed.path.split("/")
         add(url, page.path.lstrip("/") + "index.html")
         add(doc["markdown"], md.path.lstrip("/"))
+        if doc["id"].startswith("blog/"):
+            slug = doc["id"][len("blog/"):]
+            assert slug and "/" not in slug and slug not in (".", ".."), slug
+            relative = "agent-sections/" + slug + ".json"
+            add(ORIGIN + "/" + quote(relative, safe="/"), relative)
     assert seen, "Empty catalog"
     # Include non-catalog HTML as well, particularly legacy redirects.
     for path in sorted(root.rglob("*.html")):
