@@ -114,6 +114,29 @@ The underlying architectural problem is not solved by declaring portability a ri
 
 A legal provision can change incentives and establish obligations; engineering determines whether the implementation preserves the promised capabilities. Both are necessary in circumstances where independent operation is a meaningful objective.
 
+## The difference between transferring a decision and transferring a rule
+
+The Data Act makes a distinction that deserves more attention than the general promise of cloud portability. Article 30(1) concerns infrastructure services and requires reasonable efforts towards functional equivalence when moving to another service of the same type. Recital 86 limits the comparison to capabilities that the two services independently share. Article 30(2), by contrast, requires open interfaces for other data processing services. Neither arrangement amounts to a requirement that every destination application reproduce its predecessor. Article 31 also provides exceptions for certain bespoke and temporary evaluation services. These boundaries are visible in the [original Official Journal text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj), pp. 23 and 57–58.
+
+A useful distinction in Klemperer's account of switching costs (1995, section 2, pp. 517–518) is that some costs consume real resources, while others arise from the contractual allocation of benefits. The difference matters for software. Removing a charge for obtaining an archive does not remove the labour of reconstructing a business process. Equally, the existence of that labour does not justify an unnecessary restriction on obtaining the archive. The two obstacles require different responses.
+
+Consider the association described earlier. Its approval procedure has changed. Under its first rule, one ordinary approval sufficed; under its replacement, two approvals by distinct authorized people are needed. Suppose the transition applies prospectively to newly submitted requests, with earlier requests remaining subject to the first rule. A replacement system obtains every request, approval and timestamp, but interprets all pending requests using only its current rule. The following constructed cases isolate the resulting error.
+
+| Request's applicable rule | Distinct valid approvals | Expected outcome | Applying only the current rule |
+| --- | ---: | --- | --- |
+| Original | 0 | Pending | Pending |
+| Original | 1 | Approved | Pending |
+| Original | 2 | Approved | Approved |
+| Replacement | 0 | Pending | Pending |
+| Replacement | 1 | Pending | Pending |
+| Replacement | 2 | Approved | Approved |
+
+The destination disagrees in one of these six cases, despite receiving every approval. This is not an estimate of migration failures: the table is a complete enumeration of the stated approval counts and two rule versions. If a different migration exercise included only requests with zero or two approvals, every tested outcome would agree and the defect would remain undiscovered.
+
+The error also illuminates an ambiguity in the term historical record. The association might want to recover the outcome that its former system recorded, in which case an authoritative decision record may suffice. It might instead want to resume an unresolved request, assess a disputed decision or correct an improperly attributed approval. Those operations require information about the applicable rule, its effective scope and the authority of the people involved. A historical outcome is not an adequate substitute for all the conditions under which it was reached.
+
+It would be unreasonable to insist that a supplier surrender its entire implementation simply because a customer needs to preserve these facts. A documented representation of rules, their versions and applicable dates may permit independent interpretation without exposing proprietary source code. Conversely, a technically elegant export that excludes these relationships can leave a customer with records that are difficult to use for their intended purpose. The boundary between a supplier's implementation and an institution's own decision-making history deserves to be negotiated when the system is acquired, rather than discovered when it is withdrawn.
+
 ## Local artificial intelligence and the ownership of computation
 
 Artificial intelligence makes these questions more visible because it separates several artifacts that are easily conflated. A model's parameters, the software executing it, the instructions and data supplied to it, the records created through its use and the tools it can operate are distinct. Possession of the runtime does not imply possession of the model. Possession of a model does not imply unrestricted permission to use or modify it. Retaining generated text does not necessarily preserve the process that produced it.
