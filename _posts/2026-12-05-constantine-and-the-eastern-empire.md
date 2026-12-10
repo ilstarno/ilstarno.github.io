@@ -97,6 +97,18 @@ The writings of Eusebius and the later historian Zosimus offer an additional dif
 
 The material evidence offers a way to ask more precise questions. Coins can establish that a design circulated within an imperial system; buildings and inscriptions can establish the presence of particular forms of representation. They do not provide a complete account of the intentions of every person who commissioned or encountered them.
 
+## Who could alter the founder's monument?
+
+The emperor's burial place exposes a difficulty that the surviving coin cannot resolve. In [*Life of Constantine*, IV.58–60](https://www.newadvent.org/fathers/25024.htm), Eusebius describes a richly endowed building commemorating the apostles. Its arrangement placed twelve commemorative receptacles around the intended resting place of Constantine. Eusebius interprets the design as an expression of the emperor's hope of participating in the devotional life of the institution after his death. The account supplies evidence for the spatial arrangement as well as the religious interpretation favoured by the biographer.
+
+Albrecht Berger, in his study of the early capital (2020, pp. 13, 22–23), proposes a more difficult reading of the building's history. He distinguishes Constantine's mausoleum and its distinctive imperial cult from the later church of the Apostles, which he dates to 370. In that reconstruction, the later ecclesiastical use of the complex obscures the nature of the founder's original programme. This is an interpretation of the successive forms of the monument, not a surviving architectural plan from Constantine's reign.
+
+A particularly revealing episode occurred under Constantius II. According to [Socrates Scholasticus, *Ecclesiastical History*, II.38](https://www.newadvent.org/fathers/26012.htm), the bishop Macedonius arranged for Constantine's remains to be moved because the building was reported to be structurally unsafe. Some inhabitants regarded the removal as a desecration, while others accepted its necessity. The dispute became violent. Socrates reports that Constantius was angered both by the public disorder and by the bishop's failure to consult him before disturbing his father's burial.
+
+Socrates wrote in the fifth century and was hostile to Macedonius; his narrative is not an impartial report on the condition of the building. Nevertheless, its account of the dispute raises a useful question about the nature of the institution. Responsibility for maintaining a sacred building, authority over an imperial burial and the ability to define the acceptable religious use of the site were not necessarily vested in the same person.
+
+The arrangement Constantine had devised for himself could not settle those questions for his successors. His burial belonged to an imperial dynasty as well as to the devotional landscape of the city. Even an intervention presented as an act of preservation could expose the competing claims of the bishop, the imperial family and the people who worshipped there. This helps explain why the transformation of Constantinople cannot be inferred solely from the founder's religious commitments: institutions acquired histories of their own, sometimes through conflicts over the very monuments intended to perpetuate his memory.
+
 ## When did Constantinople become another Rome?
 
 The description of Constantinople as New Rome is usually treated as a direct consequence of its foundation. Yet the institutional relationships implied by the expression developed over time.
@@ -141,7 +153,13 @@ The connection should not be mistaken for a simple progression in which each cou
 
 Honor determines precedence; jurisdiction concerns the ability to make or enforce particular decisions. A change in the former does not necessarily settle the latter. Chalcedon's more specific provisions illustrate why the distinction continued to matter.
 
-The opposition of the Roman see to Canon 28 also demonstrates that changes in imperial geography did not produce an uncontested corresponding change in ecclesiastical organization.
+The difference is particularly clear when Canon 3 is read alongside [Canon 2 of the same council](https://www.newadvent.org/fathers/3808.htm), which limits unsolicited intervention beyond diocesan boundaries. Honor for the bishop of the capital could coexist with restrictions on his ability to exercise authority elsewhere. The text lends plausibility to McLynn's interpretation, although it does not by itself establish the intentions of every bishop who approved it.
+
+[Canon 28 of Chalcedon](https://www.newadvent.org/fathers/3811.htm) is more concrete: in the three named dioceses, provincial bishops were still to be ordained by their metropolitan and the bishops of the province, while the metropolitan's ordination was reserved to Constantinople following the customary election. The division of responsibilities matters. The capital was not given an unrestricted right to choose every bishop in those territories; it acquired an important place in a sequence of decisions that still involved provincial institutions.
+
+The Roman objection reveals a different conception of the grounds of ecclesiastical authority. In his [letter 104 to Marcian, dated 22 May 452, sections III–V](https://www.newadvent.org/fathers/3604104.htm), Leo distinguishes the political dignity of Constantinople from the privileges of apostolic sees and appeals to the authority of Nicaea. Yet his response also admits a practical distinction between opposing a claim of jurisdiction and undoing every act carried out under it: he objects to Anatolius's ordination of a bishop of Antioch but says that he has decided not to reverse it in the interests of peace. The case is not an application of Canon 28, which does not include Antioch among the three named dioceses. Its significance is that even a vigorous defence of jurisdictional boundaries could leave room for accommodation in an individual dispute.
+
+The opposition of the Roman see to Canon 28 thus concerned more than the relative prestige of two cities. It exposed rival ways of justifying authority, while actual decisions could be conditioned by circumstances not captured in either institutional account.
 
 The later Donation of Constantine offers a sharply different explanation of this relationship, attributing a comprehensive settlement of ecclesiastical and territorial authority to Constantine himself. The actual council texts belong to a much longer and more contested history.
 
@@ -184,16 +202,18 @@ What Constantine established was an additional center capable of accumulating im
 
 - Lactantius, *De mortibus persecutorum*, chapters 34 and 48. [English texts of the 311 and 313 measures](https://sourcebooks.fordham.edu/source/edict-milan.asp).
 - Eusebius, *Life of Constantine*, [Book II](https://www.newadvent.org/fathers/25022.htm), [Book III](https://www.newadvent.org/fathers/25023.htm) and [Book IV](https://www.newadvent.org/fathers/25024.htm).
+- Socrates Scholasticus, *Ecclesiastical History*, [II.38](https://www.newadvent.org/fathers/26012.htm), translated by A. C. Zenos in *Nicene and Post-Nicene Fathers*, second series, vol. 2.
 - Zosimus, *New History*, [II.30](https://www.livius.org/sources/content/zosimus/zosimus-new-history-2/zosimus-new-history-2.30/).
 - Walters Art Museum, [Coin with Representation of Constantinople, accession 59.680](https://art.thewalters.org/object/59.680/).
-- Albrecht Berger, [Constantine's City: the Early Days of a Christian Capital](https://doi.org/10.18778/2084-140X.10.01), *Studia Ceranea* 10 (2020), pp. 11–29.
+- Albrecht Berger, [Constantine's City: the Early Days of a Christian Capital](https://doi.org/10.18778/2084-140X.10.01), *Studia Ceranea* 10 (2020), pp. 11–29, especially pp. 13 and 22–23 (revised version dated 2 June 2021).
 - Lucy Grig and Gavin Kelly (eds.), *Two Romes: Rome and Constantinople in Late Antiquity*, Oxford University Press, 2012, [introduction](https://academic.oup.com/book/2453/chapter-abstract/142704179).
-- Neil McLynn, [Two Romes, Beacons of the Whole World: Canonizing Constantinople](https://doi.org/10.1093/acprof:oso/9780199739400.003.0015), in *Two Romes*, pp. 345–363.
+- Neil McLynn, [Two Romes, Beacons of the Whole World: Canonizing Constantinople](https://doi.org/10.1093/acprof:oso/9780199739400.003.0015), in *Two Romes*, pp. 345–363 (publisher abstract consulted).
 - Alexander Skinner, [The early development of the senate of Constantinople](https://www.cambridge.org/core/journals/byzantine-and-modern-greek-studies/article/early-development-of-the-senate-of-constantinople/FE76DF3636BA0743BE90719D6F2B44F7), *Byzantine and Modern Greek Studies* 32 (2008), pp. 128–148.
 - *Excerpta Valesiana*, [6.30, Latin text](https://penelope.uchicago.edu/thayer/l/roman/texts/Excerpta_Valesiana/1%2A.html) and [Rolfe's English translation](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Excerpta_Valesiana/1%2A.html).
 - Digest 1.9.11, [Mommsen–Krueger Latin edition](https://droitromain.univ-grenoble-alpes.fr/Corpus/d-01.htm); Theodosian Code 2.1.4, [Mommsen–Meyer Latin edition](https://droitromain.univ-grenoble-alpes.fr/Constitutiones/CTh02_mommsen.htm).
 - [Constantinople](https://www.cambridge.org/core/books/abs/cambridge-encyclopaedia-of-late-antique-art-and-archaeology/constantinople/44175C651929967EFA0E0BA9076D460C), in *The Cambridge Encyclopaedia of Late Antique Art and Archaeology*.
 - [Constantinople](https://academic.oup.com/edited-volume/61673/chapter-abstract/548753391), *Oxford Classical Dictionary*.
-- Council of Constantinople, Canon 3 (381); Council of Chalcedon, Canon 28 (451). [Texts](https://pages.uoregon.edu/sshoemak/324/texts/Constantinople.htm).
+- Council of Constantinople, [Canons 2–3 (381)](https://www.newadvent.org/fathers/3808.htm); Council of Chalcedon, [Canon 28 (451)](https://www.newadvent.org/fathers/3811.htm). [Comparative text](https://pages.uoregon.edu/sshoemak/324/texts/Constantinople.htm).
+- Leo of Rome, [Letter 104 to Marcian, III–V (22 May 452)](https://www.newadvent.org/fathers/3604104.htm), translated by Charles Lett Feltoe in *Nicene and Post-Nicene Fathers*, second series, vol. 12.
 
 Related reading: [The Donation of Constantine and the authority of an invented past](/blog/donation-of-constantine/).
