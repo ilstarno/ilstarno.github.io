@@ -72,3 +72,36 @@ test('wide technical tables can scroll with the keyboard without scrolling the p
   await expect.poll(() => table.evaluate(el => el.scrollLeft)).toBeGreaterThan(0);
   expect(await page.evaluate(() => window.scrollX)).toBe(0);
 });
+
+test('phone navigation opens below the masthead without covering the page', async ({ page }) => {
+  for (const width of [320, 360, 390, 430, 736]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto('/');
+    const heading = page.getByRole('heading', { level: 1 });
+    await expect(heading).toBeVisible();
+    const closed = await heading.boundingBox();
+    const trigger = page.getByLabel('Menu and reading preferences');
+    await trigger.click();
+    const panel = await page.locator('.menu-panel').boundingBox();
+    const opened = await heading.boundingBox();
+    expect(panel.x).toBeLessThan(40);
+    expect(panel.width).toBeGreaterThan(width * .85);
+    expect(opened.y).toBeGreaterThanOrEqual(panel.y + panel.height);
+    expect(opened.y).toBeGreaterThan(closed.y + 140);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width + 1);
+    await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Work' }).click();
+    await expect(page).toHaveURL(/\/work\/$/);
+    await expect(page.locator('details.site-menu')).not.toHaveAttribute('open', /.*/);
+  }
+});
+
+test('desktop navigation stays visible and preferences do not shift the page', async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 900 });
+  await page.goto('/');
+  const heading = page.getByRole('heading', { level: 1 });
+  const before = await heading.boundingBox();
+  await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Work' })).toBeVisible();
+  await page.getByLabel('Menu and reading preferences').click();
+  await expect(page.getByLabel('Theme')).toBeVisible();
+  expect((await heading.boundingBox()).y).toBe(before.y);
+});
