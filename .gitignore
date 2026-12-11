@@ -1,0 +1,8 @@
+node_modules/
+.astro/
+dist/
+test-results/
+playwright-report/
+/public/assets/
+/public/blog/
+/public/robots.txt

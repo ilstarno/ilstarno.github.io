@@ -38,7 +38,7 @@ test('WebMCP discovery, search, citations and Markdown retrieval against publish
  const context={registerTool(t){assert(!registered.has(t.name));registered.set(t.name,t);}};
  const fetch=async(input)=>{const url=new URL(input,origin);requests.push(url.href);assert.equal(url.origin,origin);if(url.pathname==='/agent-catalog.json')return Response.json(items);const d=items.find(x=>x.markdown===url.href);return d?new Response(d.text):new Response('',{status:404});};
  runInNewContext(await readFile('public/webmcp.js','utf8'),{document:{modelContext:context},navigator:{},location:{origin},fetch,URL});
- assert.equal(registered.size,22);
+ assert.equal(registered.size,23);
  for(const t of registered.values()){assert.equal(t.annotations.readOnlyHint,true);assert.equal(t.inputSchema.type,'object');assert.equal(t.inputSchema.additionalProperties,false);}
  const call=(name,args)=>registered.get(name).execute(args);
  const a=items.find(x=>x.id.startsWith('blog/'));

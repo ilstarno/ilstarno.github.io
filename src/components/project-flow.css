@@ -1,0 +1,11 @@
+.page-prose .project-example h2 { margin-block: 1.4rem .5rem; }
+.project-flow { border: 1px solid var(--line); background: var(--bg); font: .92rem/1.55 var(--text); }
+.flow-steps { display: flex; flex-wrap: wrap; border-block-end: 1px solid var(--line); }
+.flow-steps button { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; flex: 1; min-block-size: 44px; padding: .45rem; border: 0; background: none; color: var(--ink); font: inherit; cursor: pointer; }
+.flow-steps button svg { flex: none; }
+.flow-steps button[aria-pressed="true"] { background: var(--action); color: var(--action-ink); }
+.flow-steps button:focus-visible { outline-offset: -3px; }
+.flow-steps button[aria-pressed="true"]:focus-visible { outline-color: var(--action-ink); }
+.flow-output { padding: 1rem; }
+.flow-output p { margin-block: .25rem .75rem; }
+.flow-output pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }

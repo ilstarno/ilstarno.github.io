@@ -13,6 +13,8 @@ export function getStaticPaths() {
 }
 
 const { p } = Astro.props;
+const date = p.published ? new Date(p.published) : null;
+const dateLabel = date && Number.isFinite(date.getTime()) ? new Intl.DateTimeFormat('en', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date) : null;
 const topic=socialContext('/blog/'+p.slug+'/',p);
 const related=papers().filter(x=>x.slug!==p.slug&&x.category===p.category).sort((a,b)=>Number(socialContext('/blog/'+b.slug+'/',b)===topic)-Number(socialContext('/blog/'+a.slug+'/',a)===topic)).slice(0,4);
 ---
@@ -20,7 +22,11 @@ const related=papers().filter(x=>x.slug!==p.slug&&x.category===p.category).sort(
   <article class="reading">
     <nav class="article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href={p.category==='personal'?'/personal/':'/blog/'}>{p.category==='personal'?'Personal blog':'Research'}</a><span aria-hidden="true"> / </span><span>{topic}</span></nav>
     <h1>{p.title}</h1><p class="article-deck">{p.description}</p>
-    <div id="listen" class="article-listen reader-tools"><ListenDialog client:load /></div>
+    <div class="article-meta">
+      <span>Indrit Zeqiri</span>
+      {dateLabel && <time datetime={date.toISOString().slice(0, 10)}>{dateLabel}</time>}
+      <div id="listen" class="article-listen reader-tools"><ListenDialog client:load /></div>
+    </div>
     <ArticleVisual article={p}/><ArticleMedia slug={p.slug}/><ProjectIdentity slug={p.slug} />
     <div set:html={p.html}></div>
     <p><a href={'/blog/' + p.slug + '.md'}>Markdown source</a></p>

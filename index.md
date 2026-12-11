@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Indrit Zeqiri — Software Engineer and Architect
-description: Staff engineer and software architect with experience leading enterprise projects across Europe and the United States.
+title: Indrit Zeqiri | Software Architecture and Systems Engineering
+description: Application architecture, distributed systems, enterprise integration and VoIP/SIP. See Indrit Zeqiri’s work, discuss a software contract, or browse his writing.
 ---
 
 # Software and notes
