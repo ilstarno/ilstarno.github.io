@@ -26,13 +26,11 @@ Communications systems bring a distinctive set of architectural challenges. Call
 
 I am interested in the relationship between voice infrastructure, contact-centre workflows, service interfaces and operational software: how independent systems exchange events, maintain meaningful session state and recover when connectivity is interrupted.
 
-## Industry and operational domains
+## Working across industries
 
-My experience spans postal services and logistics, telecommunications, enterprise operations, digital identity and education. Postal services, in particular, are a broader engineering domain than document production alone: they bring together physical fulfilment, information exchange, operational coordination and service continuity.
+I work across industries, from logistics and telecommunications to digital identity and education. The details change. In one system, a retry could send a second physical delivery; in another, a browser disconnect tells you nothing about whether a call is still live. In both cases, the software needs to know what to check before it acts again.
 
-These domains provide different perspectives on a common architectural question: how software represents and coordinates work that takes place beyond the boundaries of the application itself.
-
-The [engineering work](/work/) section explores representative problems in these areas and the design decisions they require.
+The [engineering work](/work/) section shows how I approach those decisions.
 
 ## Independent engineering
 

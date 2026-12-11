@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Engineering work
-description: How Indrit Zeqiri approaches scalable applications, enterprise integration, postal and delivery operations, digital identity, and PBX or VoIP infrastructure.
+description: Examples of how Indrit Zeqiri designs distributed applications, integrates enterprise systems and keeps operations running through failures and migrations.
 ---
 
 # Problems and solutions

@@ -13,6 +13,7 @@ test('the introduction is visible without an overlay', async ({ page }) => {
   expect(unobstructed).toBe(true);
   await expect(page.locator('canvas')).toHaveCount(0);
   await expect(page.locator('main').getByRole('link', { name: 'Engineering work', exact: true })).toHaveAttribute('href', '/work/');
+  await expect(page.locator('main')).toContainText('I design applications and distributed systems across industries.');
   await expect(page.locator('main')).not.toContainText(/postal operations|discuss a contract|looking for work/i);
 });
 

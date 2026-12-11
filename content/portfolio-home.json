@@ -1,7 +1,7 @@
 {
   "role": "Software architect and hands-on staff engineer.",
-  "intro": "I design distributed applications, modernize systems people already rely on, and build communications infrastructure around SIP, VoIP and WebRTC.",
-  "approach": "The interesting part is where systems meet: what to retry, which system to trust, and what evidence to keep when they disagree.",
+  "intro": "I design applications and distributed systems across industries. Much of my work is connecting systems that weren’t built to talk to each other, or replacing software that can’t simply be switched off.",
+  "approach": "The question I keep coming back to: when two systems disagree, how does the next person know what actually happened?",
   "trace": {
     "title": "When the screen loses the call",
     "intro": "An operator’s browser drops offline, but the phone call continues. Follow how the application finds out what actually happened.",
