@@ -1,4 +1,7 @@
 ---
+import ProjectFlow from '../components/ProjectFlow.jsx';
+import home from '../../content/editorial-home.json';
+import '../components/project-flow.css';
 import ProjectIdentity from '../components/ProjectIdentity.astro';
 import { page } from '../lib/content.js';
 import Site from '../layouts/Site.astro';
@@ -12,8 +15,32 @@ export function getStaticPaths() {
 }
 
 const { p } = Astro.props;
+const path = Astro.params.path;
+const project = home.projects.find(item => item.href === '/' + path + '/');
+const headingEnd = p.html.indexOf('</h1>');
+const initial = headingEnd < 0 ? '' : p.html.slice(0, headingEnd + 5);
+const body = headingEnd < 0 ? p.html : p.html.slice(headingEnd + 5);
+const sections = [...body.matchAll(/<h2(?:\s[^>]*)?>/g)];
+const exampleAfter = sections[1]?.index ?? body.length;
+const copyBeforeExample = project?.steps ? body.slice(0, exampleAfter) : body;
+const copyAfterExample = project?.steps ? body.slice(exampleAfter) : '';
 ---
 <Site title={p.title} description={p.description}>
-  <ProjectIdentity project={Astro.params.path === 'projects/commodo-ai' ? 'commodo' : Astro.params.path === 'projects/orchestrata' ? 'orchestrata' : undefined} />
-  <div set:html={p.html}></div>
+  <div class:list={['reference-page', { 'reference-page-with-index': p.headings.length }]}>
+    <article class="page-prose">
+      <Fragment set:html={initial} />
+      {p.headings.length > 0 && <nav class="section-index" aria-label="On this page">
+        <h2>On this page</h2>
+        <ul>{p.headings.map(({ title, id }) => <li><a href={'#' + id}>{title}</a></li>)}</ul>
+      </nav>}
+    {project && <p class="page-deck">{p.description}</p>}
+    <ProjectIdentity project={path === 'projects/commodo-ai' ? 'commodo' : path === 'projects/orchestrata' ? 'orchestrata' : undefined} />
+    <div set:html={copyBeforeExample}></div>
+    {project?.steps && <section class="project-example" aria-labelledby="example-title">
+      <h2 id="example-title">{home.exampleLabel}</h2>
+      <ProjectFlow client:visible steps={project.steps} label={home.exampleLabel}/>
+    </section>}
+    {copyAfterExample && <div set:html={copyAfterExample}></div>}
+    </article>
+  </div>
 </Site>

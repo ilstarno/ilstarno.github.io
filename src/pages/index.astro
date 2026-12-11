@@ -1,34 +1,55 @@
 ---
-import {papers,page} from '../lib/content.js';
+import { papers, page } from '../lib/content.js';
 import Site from '../layouts/Site.astro';
 import home from '../../content/editorial-home.json';
+import site from '../../content/site.json';
 import '../components/editorial-home.css';
-const p=page('index.md');
-const recent=papers().filter(p=>p.category!=='personal').slice(0,5);
-const essays=papers().filter(p=>p.category==='personal').slice(0,3);
+
+const p = page('index.md');
+const all = papers();
+const groups = [
+  { title: 'Technical writing', href: '/blog/', browse: 'Browse technical writing', entries: all.filter(p => p.category !== 'personal').slice(0, 4) },
+  { title: 'Personal essays', href: '/personal/', browse: 'Browse personal essays', entries: all.filter(p => p.category === 'personal').slice(0, 3) },
+];
 ---
 <Site title={p.title} description={p.description}>
- <div class="editorial-home">
-  <section class="editorial-intro">
-   <div><h1>Indrit Zeqiri</h1><p class="editorial-role">Software engineer &amp; architect</p></div>
-   <div><p>{home.intro}</p><a href="/about/">About my work</a></div>
-  </section>
-  <section id="projects" class="editorial-projects" aria-labelledby="projects-heading">
-   <h2 id="projects-heading" class="editorial-section-title">Selected projects</h2>
-   <div class="project-index">
-    {home.projects.map(project=><article class="editorial-project">
-     <p class="editorial-category">{project.category}</p>
-     <h3><a href={project.href}>{project.name}</a></h3>
-     <p>{project.description}</p>
-    </article>)}
-    <p><a href="/projects/">All projects</a></p>
-   </div>
-  </section>
-  <aside class="home-news"><p class="editorial-category">Development notes</p><div><h2><a href={home.news.href}>{home.news.title}</a></h2><p>{home.news.description}</p></div></aside>
-  <section id="research" class="editorial-research" aria-labelledby="research-heading">
-   <h2 id="research-heading" class="editorial-section-title">Technical writing</h2>
-   <div>{recent.map(paper=><article><h3><a href={'/blog/'+paper.slug+'/'}>{paper.title}</a></h3><p>{paper.description}</p></article>)}<p><a href="/blog/">All technical writing</a></p></div>
-  </section>
-  <section class="editorial-research" aria-labelledby="essays-heading"><h2 id="essays-heading" class="editorial-section-title">Personal essays</h2><div>{essays.map(p=><article><h3><a href={'/blog/'+p.slug+'/'}>{p.title}</a></h3><p>{p.description}</p></article>)}<p><a href="/personal/">All personal essays</a></p></div></section>
- </div>
+  <div class="editorial-home">
+    <section class="editorial-intro" aria-labelledby="home-title">
+      <div class="intro-body">
+        <h1 id="home-title">Indrit Zeqiri</h1>
+        <p class="intro-lead">I design applications that have to keep working as they grow.</p>
+        <p>I work on application architecture, distributed systems and enterprise integrations, from postal operations to the software that connects calls over PBX, VoIP and SIP. I also build independent tools and write about engineering, history and public life.</p>
+        <div class="intro-actions">
+          <a href="/work/">See my engineering work</a>
+          <a href={site.footer.contactUrl}>Discuss a contract on LinkedIn</a>
+        </div>
+      </div>
+      <aside class="field-note" aria-labelledby="field-note-title">
+        <p class="field-note-label">From the workbench</p>
+        <h2 id="field-note-title"><a href={home.news.href}>{home.news.title}</a></h2>
+        <p>{home.news.description}</p>
+      </aside>
+    </section>
+
+    <section id="projects" class="project-index" aria-labelledby="projects-heading">
+      <div class="index-intro"><h2 id="projects-heading">Selected projects</h2><a href="/projects/">All projects</a></div>
+      <ul class="project-list">
+        {home.projects.map(project => <li class="editorial-project">
+          <h3><a href={project.href}>{project.name}</a></h3>
+          <div><p class="project-field">{project.category}</p><p>{project.description}</p></div>
+        </li>)}
+      </ul>
+    </section>
+
+    <div id="research" class="home-writing">
+      {groups.map(group => <section>
+        <h2>{group.title}</h2>
+        <ul>{group.entries.map(entry => <li>
+          {entry.topic && <span>{entry.topic}</span>}
+          <a href={'/blog/' + entry.slug + '/'}>{entry.title}</a>
+        </li>)}</ul>
+        <a href={group.href}>{group.browse}</a>
+      </section>)}
+    </div>
+  </div>
 </Site>

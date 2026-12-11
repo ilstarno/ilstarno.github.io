@@ -2,6 +2,7 @@
 import Site from '../layouts/Site.astro';
 ---
 <Site title="Page not found" description="Page not found">
+  <article class="page-prose">
   <h1>Page not found</h1>
   <p>The address you followed does not match a published page. If you arrived through an older link, the article or project may still be available in one of the directories below.</p>
   <nav aria-label="Find a published page">
@@ -12,4 +13,5 @@ import Site from '../layouts/Site.astro';
       <li><a href="/">Return home</a></li>
     </ul>
   </nav>
+  </article>
 </Site>

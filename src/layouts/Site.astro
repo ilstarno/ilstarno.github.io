@@ -3,9 +3,9 @@ import {seo} from '../lib/seo.js';
 import {socialKey,socialContext} from '../lib/social.js';
 import ListenDialog from '../components/ListenDialog.jsx';
 import '../components/tools.css';
+import '../components/publication.css';
 import Share from '../components/Share.jsx';
 import '../components/share.css';
-import SectionIcon from '../components/SectionIcon.astro';
 import Tools from '../components/Tools.jsx';
 import site from '../../content/site.json';
 
@@ -18,6 +18,8 @@ const identity = Object.values(identities).find(item =>
   (item.prefix && slug?.startsWith(item.prefix)));
 const image = new URL('/assets/social/'+socialKey(Astro.url.pathname)+'-v3.jpg', Astro.site);
 const context=socialContext(Astro.url.pathname,article);
+const path = Astro.url.pathname;
+const active = href => href === '/blog/' ? path === href || (path.startsWith(href) && article?.category !== 'personal') : path.startsWith(href) || (href === '/personal/' && article?.category === 'personal');
 const summary=description||'Engineering, independent software products, technical research and personal essays.';
 const metadata=seo({title,description:summary,url,image,article,context,paper});
 ---
@@ -75,29 +77,63 @@ const metadata=seo({title,description:summary,url,image,article,context,paper});
   </head>
   <body class={experience ? 'experience-page' : undefined}>
     <a class="skip" href="#content">Skip to content</a>
-    <header>
-      <a class="brand" href="/">{site.brand}</a>
-      <div class="header-actions"><ListenDialog client:load /><Share client:load title={title} url={url.href} description={summary} image={new URL('/assets/social/'+socialKey(Astro.url.pathname)+'.png',Astro.site).href} context={context}/><details class="experience-menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Main">{site.navigation.map(([label,href])=><a href={href}><SectionIcon label={label}/></a>)}<Tools client:load paper={paper} title={title}/></nav></details></div>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="brand" href="/" aria-label="Indrit Zeqiri, home">Indrit Zeqiri</a>
+        <nav class="primary-nav" aria-label="Main">
+          {site.navigation.map(([label, href]) => <a href={href} aria-current={active(href) ? 'page' : undefined}>{label === 'Personal blog' ? 'Essays' : label}</a>)}
+        </nav>
+        <div class="header-actions">
+          <ListenDialog client:load />
+          <Share client:load title={title} url={url.href} description={summary} image={new URL('/assets/social/'+socialKey(path)+'.png',Astro.site).href} context={context}/>
+          <details class="site-menu">
+            <summary aria-label="Menu and reading preferences">
+              <svg class="menu-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+              <svg class="preferences-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h7m4 0h7M3 17h11m4 0h3"/><circle cx="12" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></svg>
+            </summary>
+            <div class="menu-panel">
+              <nav class="compact-nav" aria-label="Main">
+                {site.navigation.map(([label, href]) => <a href={href} aria-current={active(href) ? 'page' : undefined}>{label === 'Personal blog' ? 'Essays' : label}</a>)}
+              </nav>
+              <Tools client:load paper={paper} title={title}/>
+            </div>
+          </details>
+        </div>
+      </div>
     </header>
-    <main id="content"><slot /><div class="page-share"><Share client:load title={title} url={url.href} description={summary} image={new URL('/assets/social/'+socialKey(Astro.url.pathname)+'.png',Astro.site).href} context={context}/></div></main>
+    <main id="content" tabindex="-1"><slot /><div class="page-share"><Share client:visible title={title} url={url.href} description={summary} image={new URL('/assets/social/'+socialKey(path)+'.png',Astro.site).href} context={context}/></div></main>
     <footer class="site-footer">
       <div class="footer-main">
         <section class="footer-contact">
           <h2>{site.footer.heading}</h2>
           <p>{site.footer.description}</p>
-          <a class="contact-link" href={site.footer.contactUrl}><SectionIcon label={site.footer.contact}/> ↗</a>
+          <a class="contact-link" href={site.footer.contactUrl}>{site.footer.contact}</a>
         </section>
         <nav aria-label="Footer">
           {site.footer.groups.map(group => (
             <section>
               <h2>{group.heading}</h2>
-              {group.links.map(([label, href]) => <a href={href}><SectionIcon label={label}/></a>)}
+              {group.links.map(([label, href]) => <a href={href}>{label}</a>)}
             </section>
           ))}
         </nav>
       </div>
       <p class="footer-privacy">{site.footer.privacy}</p>
-      <div class="footer-bottom"><a href="/about/" class="brand">Indrit Zeqiri</a><a href="#content">Back to content ↑</a></div>
+      <div class="footer-bottom"><a href="/about/" class="brand">Indrit Zeqiri</a><a href="#content">Back to content</a></div>
     </footer>
+    <script>
+      const menu = document.querySelector('details.site-menu');
+      if (menu instanceof HTMLDetailsElement) {
+        document.addEventListener('pointerdown', event => {
+          if (menu.open && event.target instanceof Node && !menu.contains(event.target) && !document.querySelector('[role="dialog"]')) menu.open = false;
+        });
+        document.addEventListener('keydown', event => {
+          if (event.key === 'Escape' && menu.open && !event.defaultPrevented && !document.querySelector('[role="dialog"]')) {
+            menu.open = false;
+            menu.querySelector('summary')?.focus();
+          }
+        });
+      }
+    </script>
   </body>
 </html>

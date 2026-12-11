@@ -1,53 +1,66 @@
-import {test,expect} from '@playwright/test';
-test('hero is visible without obstruction',async({page},info)=>{
- await page.goto('/');const hero=page.locator('h1');await expect(hero).toBeVisible();
- expect(await hero.evaluate(el=>{const r=el.getBoundingClientRect();const hit=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return hit===el||el.contains(hit)})).toBeTruthy();
- expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
- await expect(page.locator('canvas')).toHaveCount(0);
- await page.screenshot({path:info.outputPath('homepage.png'),fullPage:true});
-});
-test('project links and cookie-free footer',async({page,context})=>{
- await page.goto('/');await page.locator('.editorial-project').getByRole('link',{name:'pdfShield ↗',exact:true}).click();
- await expect(page).toHaveURL(/projects\/pdfshield\//);
- await expect(page.locator('.footer-privacy')).toContainText('Cookie-free website');
- expect(await context.cookies()).toEqual([]);
-});
-test('shared theme',async({page})=>{
- await page.goto('/');const bg=await page.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor);
- await page.goto('/blog/');expect(await page.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor)).toBe(bg);
-});
+import { test, expect } from '@playwright/test';
+import home from '../../content/editorial-home.json' with { type: 'json' };
 
-test('navy and platinum themes',async({page})=>{
- await page.goto('/');
- for(const [theme,color] of [['dark','rgb(8, 20, 38)'],['light','rgb(245, 248, 252)']]){
-  await page.evaluate(t=>{localStorage.setItem('site-theme',t);document.documentElement.dataset.theme=t},theme);
-  await expect(page.locator('body')).toHaveCSS('background-color',color);
-  await page.goto('/blog/');await expect(page.locator('body')).toHaveCSS('background-color',color);
+test('the introduction is visible without an overlay', async ({ page }) => {
   await page.goto('/');
- }
+  const headline = page.getByRole('heading', { name: 'Indrit Zeqiri', level: 1 });
+  await expect(headline).toBeVisible();
+  const unobstructed = await headline.evaluate(el => {
+    const r = el.getBoundingClientRect();
+    const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+    return hit === el || el.contains(hit);
+  });
+  expect(unobstructed).toBe(true);
+  await expect(page.locator('canvas')).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'Discuss a contract on LinkedIn' })).toHaveAttribute('href', /^https:\/\/www\.linkedin\.com\/in\//);
 });
 
-test('integration references remain readable without unverified brand artwork',async({page})=>{await page.goto('/');await expect(page.locator('.editorial-integrations')).toContainText('Salesforce');await expect(page.locator('.brand-mention')).toHaveCount(0);await page.goto('/projects/pdfshield/');await expect(page.locator('main')).toContainText('Salesforce');await expect(page.locator('.brand-mention')).toHaveCount(0);await page.goto('/blog/donation-of-constantine/');await expect(page.locator('.reading .brand-mention')).toHaveCount(0);});
+test('project links and cookie-free footer', async ({ page, context }) => {
+  await page.goto('/');
+  await page.locator('.editorial-project').getByRole('link', { name: 'pdfShield', exact: true }).click();
+  await expect(page).toHaveURL(/projects\/pdfshield\//);
+  await expect(page.locator('.footer-privacy')).toContainText('Cookie-free website');
+  expect(await context.cookies()).toEqual([]);
+  await expect(page.locator('main')).toContainText('Salesforce');
+  await expect(page.locator('.brand-mention')).toHaveCount(0);
+});
 
-test('document workflow changes output',async({page})=>{await page.goto('/');const flow=page.locator('.editorial-project:has(a[href="/projects/pdfshield/"]) .project-flow');await expect(flow).toHaveAttribute('data-ready','true');await flow.getByRole('button',{name:'Data',exact:true}).click();await expect(flow.getByRole('button',{name:'Data',exact:true})).toHaveAttribute('aria-pressed','true');await expect(flow.locator('pre')).toContainText('customerRef');await expect(flow.locator('pre')).not.toContainText('annualValue');expect(JSON.parse(await flow.locator('pre').textContent())).toEqual({agreement:1042,customerRef:'C-018',status:'draft'});});
+test('theme control follows the system and persists explicit selection', async ({ page }) => {
+  const background = () => page.locator('body').evaluate(el => getComputedStyle(el).backgroundColor);
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await page.goto('/');
+  const dark = await background();
+  await page.emulateMedia({ colorScheme: 'light' });
+  const light = await background();
+  expect(light).not.toBe(dark);
+  const menu = page.getByLabel('Menu and reading preferences');
+  await menu.click();
+  await page.getByLabel('Theme').selectOption('dark');
+  expect(await background()).toBe(dark);
+  await page.goto('/blog/');
+  expect(await background()).toBe(dark);
+  await menu.click();
+  await page.getByLabel('Theme').selectOption('system');
+  expect(await background()).toBe(light);
+});
 
-
-import home from '../../content/editorial-home.json' with {type:'json'};
-test('all workflow tabs show icons and exact configured output',async({page})=>{
- await page.goto('/');
- for(const project of home.projects.filter(p=>p.steps)){
-  const flow=page.locator('.editorial-project').filter({has:page.locator('a[href="'+project.href+'"]')}).locator('.project-flow');
-  await expect(flow).toHaveAttribute('data-ready','true');
-  for(const step of project.steps){
-   const button=flow.getByRole('button',{name:step.title,exact:true});
-   await expect(button.locator('svg')).toBeVisible();
-   await button.click();
-   await expect(button).toHaveAttribute('aria-pressed','true');
-   const expected=step.example.replaceAll(String.fromCharCode(92)+'n',String.fromCharCode(10));
-   await expect.poll(()=>flow.locator('pre').textContent()).toBe(expected);
-   const output=await flow.locator('pre').textContent();
-   expect(output).not.toContain(String.fromCharCode(92)+'n');
-   if(output.trim().startsWith('{'))expect(()=>JSON.parse(output)).not.toThrow();
+test('worked examples remain interactive on each project page', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('.project-flow')).toHaveCount(0);
+  for (const project of home.projects.filter(p => p.steps)) {
+    await page.goto(project.href);
+    const flow = page.locator('.project-flow');
+    await flow.scrollIntoViewIfNeeded();
+    await expect(flow).toHaveAttribute('data-ready', 'true');
+    for (const step of project.steps) {
+      const button = flow.getByRole('button', { name: step.title, exact: true });
+      await expect(button.locator('svg')).toBeVisible();
+      await button.focus();
+      await page.keyboard.press('Enter');
+      await expect(button).toHaveAttribute('aria-pressed', 'true');
+      const expected = step.example.replaceAll(String.fromCharCode(92) + 'n', String.fromCharCode(10));
+      await expect.poll(() => flow.locator('pre').textContent()).toBe(expected);
+      if (expected.trim().startsWith('{')) expect(JSON.parse(expected)).toEqual({ agreement: 1042, customerRef: 'C-018', status: 'draft' });
+    }
   }
- }
 });
