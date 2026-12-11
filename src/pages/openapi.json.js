@@ -12,7 +12,7 @@ export function GET(){
  '/agent-manifest.json':get('discover','Discover published agent interfaces.'),
  '/agent-index.json':get('indexDocuments','Metadata and SHA-256 hashes of standalone Markdown exports.'),
  '/agent-catalog.json':get('readCatalog','Complete public document catalog.','application/json',array),
- '/agent-profile.json':get('readProfile','Published professional profile.'),
+ '/agent-profile.json':get('readProfile','Published professional profile and contract brief with canonical evidence and human contact links. Read-only.'),
  '/agent-graph.json':get('readLinkGraph','Explicit links between documents and resources; not verified scholarly citations.'),
  '/agent-sections/{slug}.json':get('readSections','Retrieve article sections and canonical heading fragments.','application/json',json,[param]),
  '/llms.txt':get('readLlmIndex','Public text index.','text/plain',{type:'string'}),

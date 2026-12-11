@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Problems and solutions
-description: Practical engineering approaches to operational planning, enterprise workflows, digital identity and communications.
+title: Engineering work
+description: How Indrit Zeqiri approaches scalable applications, enterprise integration, postal and delivery operations, digital identity, and PBX or VoIP infrastructure.
 ---
 
 # Problems and solutions

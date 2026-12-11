@@ -5,6 +5,7 @@ const idSchema={type:'string',minLength:1,maxLength:200};
 const limitSchema={type:'integer',minimum:1,maximum:30};
 const schema=(properties,required=[])=>({type:'object',properties,required,additionalProperties:false});
 export const contracts=[
+ {name:'get_contract_brief',description:'Read public work areas, evidence, writing and the human contact link. Does not send messages or imply availability.',inputSchema:schema({})},
  {name:'search_knowledge',description:'Search public document titles, descriptions and topics. Returns metadata and canonical citations.',inputSchema:schema({query:{type:'string',minLength:1,maxLength:200},limit:limitSchema},['query'])},
  {name:'read_knowledge',description:'Read a published Markdown document and verify its SHA-256 hash.',inputSchema:schema({id:idSchema},['id'])},
  {name:'list_sections',description:'List article section identifiers and canonical citation URLs without downloading full article text in the result.',inputSchema:schema({id:idSchema},['id'])},
@@ -46,6 +47,11 @@ export function createKnowledgeClient({fetcher=globalThis.fetch,base=origin}={})
   if(Object.keys(args).some(k=>!Object.hasOwn(contract.inputSchema.properties,k)))throw Error('Unknown argument');
   if(contract.inputSchema.required.some(k=>!Object.hasOwn(args,k)))throw Error('Missing argument');
   switch(name){
+   case 'get_contract_brief':{
+    const {contractBrief}=await get('/agent-profile.json');
+    if(!contractBrief||typeof contractBrief.summary!=='string'||!Array.isArray(contractBrief.areas))throw Error('Invalid published contract brief');
+    return contractBrief;
+   }
    case 'search_knowledge':{
     const {query,limit=10}=args;
     if(typeof query!=='string'||!query.trim()||query.length>200||!Number.isInteger(limit)||limit<1||limit>30)throw Error('Invalid query or limit');

@@ -42,3 +42,19 @@ test('local MCP stdio negotiation and tool discovery',async()=>{
  const replies=output.trim().split('\n').map(JSON.parse);
  assert.equal(replies.length,3);assert.equal(replies[0].result.protocolVersion,'2025-06-18');assert.deepEqual(replies[1].result.tools,contracts);assert.equal(replies[2].error.code,-32602);
 });
+
+test('client retrieves the published contract brief without accepting destination overrides', async () => {
+ const {GET} = await import('../src/pages/agent-profile.json.js');
+ const requests = [];
+ const client = createKnowledgeClient({ fetcher: async url => {
+  requests.push(url);
+  return url.endsWith('/agent-profile.json') ? GET() : new Response(null, { status: 404 });
+ } });
+ const brief = await client.call('get_contract_brief');
+ assert.equal(brief.work, 'https://ilstarno.github.io/work/');
+ assert.equal(brief.areas.length, 4);
+ assert(brief.areas.every(area => new URL(area.evidence).origin === 'https://ilstarno.github.io'));
+ assert(brief.nextStep.includes('Availability and terms are not implied'));
+ await assert.rejects(client.call('get_contract_brief', { url: 'https://example.org' }), /Unknown argument/);
+ assert.deepEqual(requests, ['https://ilstarno.github.io/agent-profile.json']);
+});
