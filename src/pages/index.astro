@@ -1,15 +1,18 @@
 ---
 import { papers, page } from '../lib/content.js';
 import Site from '../layouts/Site.astro';
+import SystemTrace from '../components/SystemTrace.astro';
+import portfolio from '../../content/portfolio-home.json';
 import home from '../../content/editorial-home.json';
-import site from '../../content/site.json';
 import '../components/editorial-home.css';
 
 const p = page('index.md');
 const all = papers();
+const essays = all.filter(paper => paper.category === 'personal');
+const feature = essays.find(paper => paper.slug === 'donation-of-constantine') ?? essays[0];
 const groups = [
-  { title: 'Technical writing', href: '/blog/', browse: 'Browse technical writing', entries: all.filter(p => p.category !== 'personal').slice(0, 4) },
-  { title: 'Personal essays', href: '/personal/', browse: 'Browse personal essays', entries: all.filter(p => p.category === 'personal').slice(0, 3) },
+  { title: 'Technical writing', href: '/blog/', browse: 'Browse technical writing', entries: all.filter(paper => paper.category !== 'personal').slice(0, 4) },
+  { title: 'Personal essays', href: '/personal/', browse: 'Browse personal essays', entries: essays.filter(paper => paper.slug !== feature?.slug).slice(0, 3) },
 ];
 ---
 <Site title={p.title} description={p.description}>
@@ -17,26 +20,30 @@ const groups = [
     <section class="editorial-intro" aria-labelledby="home-title">
       <div class="intro-body">
         <h1 id="home-title">Indrit Zeqiri</h1>
-        <p class="intro-lead">I design applications that have to keep working as they grow.</p>
-        <p>I work on application architecture, distributed systems and enterprise integrations, from postal operations to the software that connects calls over PBX, VoIP and SIP. I also build independent tools and write about engineering, history and public life.</p>
+        <p class="intro-lead">{portfolio.role}</p>
+        <p>{portfolio.intro}</p>
+        <p>{portfolio.approach}</p>
         <div class="intro-actions">
-          <a href="/work/">See my engineering work</a>
-          <a href={site.footer.contactUrl}>Discuss a contract on LinkedIn</a>
+          <a href="/work/">Engineering work</a>
+          <a href="/about/">About me</a>
         </div>
       </div>
-      <aside class="field-note" aria-labelledby="field-note-title">
-        <p class="field-note-label">From the workbench</p>
-        <h2 id="field-note-title"><a href={home.news.href}>{home.news.title}</a></h2>
-        <p>{home.news.description}</p>
-      </aside>
     </section>
 
+    <SystemTrace trace={portfolio.trace} />
+
+    {feature && <aside class="front-essay" aria-labelledby="featured-essay">
+      <p>From the essays</p>
+      <h2 id="featured-essay"><a href={'/blog/' + feature.slug + '/'}>{feature.title}</a></h2>
+      <a href="/personal/">More essays</a>
+    </aside>}
+
     <section id="projects" class="project-index" aria-labelledby="projects-heading">
-      <div class="index-intro"><h2 id="projects-heading">Selected projects</h2><a href="/projects/">All projects</a></div>
+      <div class="index-intro"><h2 id="projects-heading">Independent projects</h2><a href="/projects/">All projects</a></div>
       <ul class="project-list">
-        {home.projects.map(project => <li class="editorial-project">
+        {portfolio.projects.map(project => <li class="editorial-project">
           <h3><a href={project.href}>{project.name}</a></h3>
-          <div><p class="project-field">{project.category}</p><p>{project.description}</p></div>
+          <p>{project.description}</p>
         </li>)}
       </ul>
     </section>
@@ -51,5 +58,6 @@ const groups = [
         <a href={group.href}>{group.browse}</a>
       </section>)}
     </div>
+    <p class="project-update"><a href={home.news.href}>Commodo development note: {home.news.title.toLowerCase()}</a></p>
   </div>
 </Site>

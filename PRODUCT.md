@@ -1,6 +1,6 @@
 # Engineering Notes
 
-Indrit Zeqiri's independent engineering portfolio and publication. Prospective clients should be able to judge his work and find a direct route to discuss a contract. Personal writing has its own space and is not a sales funnel.
+Indrit Zeqiri's independent engineering portfolio and publication. Visitors should understand his engineering judgment from the work. Personal writing has its own place. Contact is available without making the front page a pitch.
 
 ## Users
 

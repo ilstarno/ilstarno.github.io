@@ -12,7 +12,9 @@ test('the introduction is visible without an overlay', async ({ page }) => {
   });
   expect(unobstructed).toBe(true);
   await expect(page.locator('canvas')).toHaveCount(0);
-  await expect(page.getByRole('link', { name: 'Discuss a contract on LinkedIn' })).toHaveAttribute('href', /^https:\/\/www\.linkedin\.com\/in\//);
+  await expect(page.locator('main').getByRole('link', { name: 'Engineering work', exact: true })).toHaveAttribute('href', '/work/');
+  await expect(page.locator('main')).toContainText('I design applications and distributed systems across industries.');
+  await expect(page.locator('main')).not.toContainText(/postal operations|discuss a contract|looking for work/i);
 });
 
 test('project links and cookie-free footer', async ({ page, context }) => {
@@ -33,14 +35,20 @@ test('theme control follows the system and persists explicit selection', async (
   await page.emulateMedia({ colorScheme: 'light' });
   const light = await background();
   expect(light).not.toBe(dark);
-  const menu = page.getByLabel('Menu and reading preferences');
-  await menu.click();
-  await page.getByLabel('Theme').selectOption('dark');
+  async function openPreferences() {
+    const mobile = page.getByRole('button', { name: 'Menu', exact: true });
+    if (await mobile.isVisible()) {
+      await mobile.click();
+      return page.getByRole('dialog', { name: 'Menu' }).getByRole('combobox', { name: 'Theme' });
+    }
+    await page.getByLabel('Reading preferences').click();
+    return page.locator('.menu-panel').getByRole('combobox', { name: 'Theme' });
+  }
+  await (await openPreferences()).selectOption('dark');
   expect(await background()).toBe(dark);
   await page.goto('/blog/');
   expect(await background()).toBe(dark);
-  await menu.click();
-  await page.getByLabel('Theme').selectOption('system');
+  await (await openPreferences()).selectOption('system');
   expect(await background()).toBe(light);
 });
 
@@ -63,4 +71,25 @@ test('worked examples remain interactive on each project page', async ({ page })
       if (expected.trim().startsWith('{')) expect(JSON.parse(expected)).toEqual({ agreement: 1042, customerRef: 'C-018', status: 'draft' });
     }
   }
+});
+
+test('the call trace explains all three states without JavaScript', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 320, height: 780 } });
+  try {
+    const page = await context.newPage();
+    await page.goto('http://127.0.0.1:4321/');
+    const trace = page.locator('#architecture-in-practice');
+    await expect(trace.getByRole('heading', { name: 'When the screen loses the call' })).toBeVisible();
+    await expect(trace.getByText('Enquiry assigned', { exact: true })).toBeVisible();
+    await trace.getByText('Browser disconnects', { exact: true }).click();
+    await expect(trace.getByText('Call still live', { exact: true })).toBeVisible();
+    await expect(trace.getByText('Enquiry assigned', { exact: true })).toBeHidden();
+    const reconnect = trace.getByText('Browser reconnects', { exact: true });
+    await reconnect.focus();
+    await page.keyboard.press('Enter');
+    await expect(trace.getByText('Assignment retained', { exact: true })).toBeVisible();
+    await expect(trace.getByText('Call still live', { exact: true })).toBeHidden();
+    await trace.getByRole('link', { name: 'Read about the architecture' }).click();
+    await expect(page).toHaveURL(/\/work\/#communications$/);
+  } finally { await context.close(); }
 });

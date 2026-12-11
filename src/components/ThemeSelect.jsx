@@ -4,7 +4,10 @@ export default function ThemeSelect() {
   const [theme, setTheme] = useState('system');
 
   useEffect(() => {
-    setTheme(document.documentElement.dataset.theme || 'system');
+    const refresh = () => setTheme(document.documentElement.dataset.theme || 'system');
+    refresh();
+    window.addEventListener('site-theme-change', refresh);
+    return () => window.removeEventListener('site-theme-change', refresh);
   }, []);
 
   function change(event) {
@@ -15,6 +18,7 @@ export default function ThemeSelect() {
     } else {
       document.documentElement.dataset.theme = value;
     }
+    window.dispatchEvent(new Event('site-theme-change'));
     try {
       localStorage.setItem('site-theme', value);
     } catch {

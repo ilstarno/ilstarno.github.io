@@ -67,7 +67,9 @@ test('homepage exports preserve the illustrative status of workflows',async()=>{
  const doc=documents().find(d=>d.slug==='index');
  const expected=home.projects.filter(p=>p.steps?.length).length;
  assert.equal(doc.body.split(home.exampleLabel).length-1,expected);
- for(const p of home.projects.filter(p=>p.integrations?.length))assert.ok(doc.body.includes('Integration mentions: '+p.integrations.join(', ')));
+ assert.ok(doc.body.includes('When the screen loses the call'));
+ assert.ok(doc.body.includes('https://ilstarno.github.io/work/#communications'));
+ assert.ok(!doc.body.includes('Integration mentions:'));
 });
 
 test('historical photographs retain source, author, license and context across public exports',async()=>{
