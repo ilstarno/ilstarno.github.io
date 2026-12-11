@@ -10,14 +10,15 @@ export function documents(){
  const portfolio=JSON.parse(fs.readFileSync('content/portfolio-home.json','utf8'));
  const absolute=path=>new URL(path,base).href;
  pages[0].body=[
-  portfolio.role, portfolio.intro, portfolio.approach,
+  portfolio.role, portfolio.intro,
+  '[Engineering work]('+absolute('/work/')+') · [About and contact]('+absolute('/about/')+')',
+  '## Independent projects',
+  ...portfolio.projects.map(project=>'- ['+project.name+']('+absolute(project.href)+'): '+project.description),
+  '[Technical writing]('+absolute('/blog/')+') · [Personal essays]('+absolute('/personal/')+')',
   '## ' + portfolio.trace.title,
   portfolio.trace.intro,
   ...portfolio.trace.steps.map(step => '### ' + step.title + '\n\n' + step.detail),
   '[Read about the architecture](' + absolute(portfolio.trace.source) + ')',
-  '## Independent projects',
-  ...portfolio.projects.map(project=>'- ['+project.name+']('+absolute(project.href)+'): '+project.description),
-  '[Technical writing]('+absolute('/blog/')+') · [Personal essays]('+absolute('/personal/')+')',
   ...home.projects.filter(project=>project.steps?.length).map(project=>
    '### '+project.name+' · '+home.exampleLabel+'\n\n'+project.steps.map(step=>step.title+': '+step.description+'\n'+step.example).join('\n\n'))
  ].join('\n\n');

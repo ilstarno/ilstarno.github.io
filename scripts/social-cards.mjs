@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import matter from 'gray-matter';
 import sharp from 'sharp';
 import {socialKey,socialContext} from '../src/lib/social.js';
-const pages=[['/','Engineering for the real economy.'],['/blog/','Research and technical writing'],['/personal/','Personal blog'],['/404/','Page not found']];
+const pages=[['/','Indrit Zeqiri'],['/blog/','Research and technical writing'],['/personal/','Personal blog'],['/404/','Page not found']];
 for(const path of ['about','work','projects','projects/commodo-ai','projects/pdfshield','projects/orchestrata','projects/zarkwaf','projects/pgshield']){
  const {data}=matter(fs.readFileSync(path+'/index.md','utf8'));pages.push(['/'+path+'/',data.title]);
 }

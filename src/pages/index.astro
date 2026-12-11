@@ -12,31 +12,20 @@ const essays = all.filter(paper => paper.category === 'personal');
 const feature = essays.find(paper => paper.slug === 'donation-of-constantine') ?? essays[0];
 const groups = [
   { title: 'Technical writing', href: '/blog/', browse: 'Browse technical writing', entries: all.filter(paper => paper.category !== 'personal').slice(0, 4) },
-  { title: 'Personal essays', href: '/personal/', browse: 'Browse personal essays', entries: essays.filter(paper => paper.slug !== feature?.slug).slice(0, 3) },
+  { title: 'Personal essays', href: '/personal/', browse: 'Browse personal essays', entries: [feature, ...essays.filter(paper => paper.slug !== feature?.slug)].filter(Boolean).slice(0, 4) },
 ];
 ---
 <Site title={p.title} description={p.description}>
   <div class="editorial-home">
     <section class="editorial-intro" aria-labelledby="home-title">
-      <div class="intro-body">
-        <h1 id="home-title">Indrit Zeqiri</h1>
-        <p class="intro-lead">{portfolio.role}</p>
-        <p>{portfolio.intro}</p>
-        <p>{portfolio.approach}</p>
-        <div class="intro-actions">
-          <a href="/work/">Engineering work</a>
-          <a href="/about/">About me</a>
-        </div>
+      <h1 id="home-title">Indrit Zeqiri</h1>
+      <p class="intro-lead">{portfolio.role}</p>
+      <p>{portfolio.intro}</p>
+      <div class="intro-actions">
+        <a href="/work/">Engineering work</a>
+        <a href="/about/">About and contact</a>
       </div>
     </section>
-
-    <SystemTrace trace={portfolio.trace} />
-
-    {feature && <aside class="front-essay" aria-labelledby="featured-essay">
-      <p>From the essays</p>
-      <h2 id="featured-essay"><a href={'/blog/' + feature.slug + '/'}>{feature.title}</a></h2>
-      <a href="/personal/">More essays</a>
-    </aside>}
 
     <section id="projects" class="project-index" aria-labelledby="projects-heading">
       <div class="index-intro"><h2 id="projects-heading">Independent projects</h2><a href="/projects/">All projects</a></div>
@@ -52,12 +41,15 @@ const groups = [
       {groups.map(group => <section>
         <h2>{group.title}</h2>
         <ul>{group.entries.map(entry => <li>
-          {entry.topic && <span>{entry.topic}</span>}
           <a href={'/blog/' + entry.slug + '/'}>{entry.title}</a>
+          {entry.topic && <span>{entry.topic}</span>}
         </li>)}</ul>
         <a href={group.href}>{group.browse}</a>
       </section>)}
     </div>
+
     <p class="project-update"><a href={home.news.href}>Commodo development note: {home.news.title.toLowerCase()}</a></p>
+
+    <SystemTrace trace={portfolio.trace} />
   </div>
 </Site>

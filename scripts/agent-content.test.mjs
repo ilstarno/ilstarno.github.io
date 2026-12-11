@@ -67,6 +67,8 @@ test('homepage exports preserve the illustrative status of workflows',async()=>{
  const doc=documents().find(d=>d.slug==='index');
  const expected=home.projects.filter(p=>p.steps?.length).length;
  assert.equal(doc.body.split(home.exampleLabel).length-1,expected);
+ assert.ok(doc.body.includes('14+ years in application architecture'));
+ assert.ok(doc.body.indexOf('## Independent projects') < doc.body.indexOf('## When the screen loses the call'));
  assert.ok(doc.body.includes('When the screen loses the call'));
  assert.ok(doc.body.includes('https://ilstarno.github.io/work/#communications'));
  assert.ok(!doc.body.includes('Integration mentions:'));
