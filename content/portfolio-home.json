@@ -1,7 +1,6 @@
 {
-  "role": "Software architect and hands-on staff engineer.",
-  "intro": "I design applications and distributed systems across industries. Much of my work is connecting systems that weren’t built to talk to each other, or replacing software that can’t simply be switched off.",
-  "approach": "The question I keep coming back to: when two systems disagree, how does the next person know what actually happened?",
+  "role": "Solution architect and software engineer",
+  "intro": "14+ years in application architecture, distributed systems, and enterprise integration across industries.",
   "trace": {
     "title": "When the screen loses the call",
     "intro": "An operator’s browser drops offline, but the phone call continues. Follow how the application finds out what actually happened.",
@@ -28,10 +27,10 @@
     ]
   },
   "projects": [
-    { "href": "/projects/orchestrata/", "name": "Orchestrata", "description": "Constraint solving for scheduling and routing. Build plans that respect the rules, then inspect why an assignment works." },
-    { "href": "/projects/commodo-ai/", "name": "Commodo AI", "description": "A Zig runtime for local inference. The work focuses on knowing what fits in memory and checking that faster execution gives the same result." },
-    { "href": "/projects/pdfshield/", "name": "pdfShield", "description": "A native PDF engine for drawing pages, working with forms and signatures, and preserving document structure." },
-    { "href": "/projects/zarkwaf/", "name": "ZarkWAF", "description": "Application protection at the HTTP boundary, where requests first meet the system." },
-    { "href": "/projects/pgshield/", "name": "pgShield", "description": "Connection control and protection for PostgreSQL applications." }
+    { "href": "/projects/orchestrata/", "name": "Orchestrata", "description": "Scheduling and routing software that can explain why it made an assignment." },
+    { "href": "/projects/commodo-ai/", "name": "Commodo AI", "description": "An engine for running AI models locally, on computers and servers." },
+    { "href": "/projects/pdfshield/", "name": "pdfShield", "description": "A PDF engine for rendering documents, filling forms, and working with digital signatures." },
+    { "href": "/projects/zarkwaf/", "name": "ZarkWAF", "description": "A firewall for web applications." },
+    { "href": "/projects/pgshield/", "name": "pgShield", "description": "Connection control and protection for PostgreSQL." }
   ]
 }

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Indrit Zeqiri | Software Architecture and Systems Engineering
-description: Indrit Zeqiri is a software architect working across industries on distributed systems, enterprise integration and modernization. Explore his projects and writing.
+description: Projects and writing by Indrit Zeqiri, a solution architect and software engineer with 14+ years in distributed systems and enterprise integration.
 ---
 
 # Software and notes
