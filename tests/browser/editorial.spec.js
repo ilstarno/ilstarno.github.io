@@ -26,10 +26,10 @@ test('keyboard discovers the skip link, opens navigation and restores focus', as
   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
   await page.keyboard.press('Enter');
   await expect(page.getByRole('main')).toBeFocused();
-  const menu = page.getByLabel('Menu and reading preferences');
+  const menu = page.getByRole('button', { name: 'Menu', exact: true });
   await menu.focus();
   await page.keyboard.press('Enter');
-  await expect(page.getByRole('navigation', { name: 'Main' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Close menu' })).toBeFocused();
   await page.keyboard.press('Tab');
   await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Work' })).toBeFocused();
   await page.keyboard.press('Escape');
@@ -42,7 +42,7 @@ test('essential navigation and writing are available without scripts', async ({ 
   try {
     const page = await context.newPage();
     await page.goto('http://127.0.0.1:4321/');
-    await page.getByLabel('Menu and reading preferences').click();
+    await page.locator('.mobile-menu-fallback summary').click();
     await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Essays' }).click();
     await expect(page.getByRole('heading', { name: 'Personal essays', level: 1 })).toBeVisible();
     await page.locator('.entry h3 a').first().click();
@@ -73,25 +73,26 @@ test('wide technical tables can scroll with the keyboard without scrolling the p
   expect(await page.evaluate(() => window.scrollX)).toBe(0);
 });
 
-test('phone navigation opens below the masthead without covering the page', async ({ page }) => {
+test('phone menu occupies its own view and does not move the page', async ({ page }) => {
   for (const width of [320, 360, 390, 430, 736]) {
     await page.setViewportSize({ width, height: 844 });
     await page.goto('/');
-    const heading = page.getByRole('heading', { level: 1 });
-    await expect(heading).toBeVisible();
-    const closed = await heading.boundingBox();
-    const trigger = page.getByLabel('Menu and reading preferences');
+    const heading = page.locator('main h1');
+    const before = await heading.boundingBox();
+    const trigger = page.getByRole('button', { name: 'Menu', exact: true });
     await trigger.click();
-    const panel = await page.locator('.menu-panel').boundingBox();
-    const opened = await heading.boundingBox();
-    expect(panel.x).toBeLessThan(40);
-    expect(panel.width).toBeGreaterThan(width * .85);
-    expect(opened.y).toBeGreaterThanOrEqual(panel.y + panel.height);
-    expect(opened.y).toBeGreaterThan(closed.y + 140);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width + 1);
-    await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Work' }).click();
+    const dialog = page.getByRole('dialog', { name: 'Menu' });
+    const box = await dialog.boundingBox();
+    expect(box.x).toBe(0);
+    expect(box.width).toBe(width);
+    expect(box.height).toBe(844);
+    expect(await dialog.evaluate(node => node.matches(':modal'))).toBe(true);
+    expect((await heading.boundingBox()).y).toBe(before.y);
+    await page.locator('main').evaluate(node => node.focus());
+    expect(await page.evaluate(() => !!document.activeElement?.closest('#mobile-navigation'))).toBe(true);
+    await dialog.getByRole('link', { name: 'Work' }).click();
     await expect(page).toHaveURL(/\/work\/$/);
-    await expect(page.locator('details.site-menu')).not.toHaveAttribute('open', /.*/);
+    await expect(page.getByRole('dialog', { name: 'Menu' })).toBeHidden();
   }
 });
 
@@ -101,7 +102,15 @@ test('desktop navigation stays visible and preferences do not shift the page', a
   const heading = page.getByRole('heading', { level: 1 });
   const before = await heading.boundingBox();
   await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Work' })).toBeVisible();
-  await page.getByLabel('Menu and reading preferences').click();
-  await expect(page.getByLabel('Theme')).toBeVisible();
+  await page.getByLabel('Reading preferences').click();
+  await expect(page.locator('.menu-panel').getByLabel('Theme')).toBeVisible();
   expect((await heading.boundingBox()).y).toBe(before.y);
+});
+
+test('phone readers can still open the agent prompt', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/blog/donation-of-constantine/');
+  const agent = page.getByRole('button', { name: 'Open with an agent' });
+  await agent.click();
+  await expect(page.getByRole('dialog', { name: 'Discuss this paper' })).toBeVisible();
 });

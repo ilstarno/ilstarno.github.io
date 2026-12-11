@@ -1,0 +1,37 @@
+{
+  "role": "Software architect and hands-on staff engineer.",
+  "intro": "I design distributed applications, modernize systems people already rely on, and build communications infrastructure around SIP, VoIP and WebRTC.",
+  "approach": "The interesting part is where systems meet: what to retry, which system to trust, and what evidence to keep when they disagree.",
+  "trace": {
+    "title": "When the screen loses the call",
+    "intro": "An operator’s browser drops offline, but the phone call continues. Follow how the application finds out what actually happened.",
+    "source": "/work/#communications",
+    "steps": [
+      {
+        "id": "connected",
+        "title": "Call starts",
+        "detail": "The phone system handles the voice connection. The application keeps the enquiry and links it to the call using its own record.",
+        "states": ["Connected", "Enquiry assigned", "Call live"]
+      },
+      {
+        "id": "interrupted",
+        "title": "Browser disconnects",
+        "detail": "The application loses contact with the browser. That is not proof the call ended, so it keeps the enquiry with the operator while it checks the phone system.",
+        "states": ["Offline", "Checking call state", "Call still live"]
+      },
+      {
+        "id": "reconciled",
+        "title": "Browser reconnects",
+        "detail": "The application checks the current call state against the existing enquiry. The operator can pick up the same work without creating a duplicate assignment.",
+        "states": ["Reconnected", "Assignment retained", "Call confirmed"]
+      }
+    ]
+  },
+  "projects": [
+    { "href": "/projects/orchestrata/", "name": "Orchestrata", "description": "Constraint solving for scheduling and routing. Build plans that respect the rules, then inspect why an assignment works." },
+    { "href": "/projects/commodo-ai/", "name": "Commodo AI", "description": "A Zig runtime for local inference. The work focuses on knowing what fits in memory and checking that faster execution gives the same result." },
+    { "href": "/projects/pdfshield/", "name": "pdfShield", "description": "A native PDF engine for drawing pages, working with forms and signatures, and preserving document structure." },
+    { "href": "/projects/zarkwaf/", "name": "ZarkWAF", "description": "Application protection at the HTTP boundary, where requests first meet the system." },
+    { "href": "/projects/pgshield/", "name": "pgShield", "description": "Connection control and protection for PostgreSQL applications." }
+  ]
+}

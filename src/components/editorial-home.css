@@ -1,21 +1,15 @@
 .editorial-home { max-inline-size: 70rem; margin-inline: auto; }
-.editorial-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, .8fr);
-  gap: clamp(2rem, 8vw, 8rem);
-  align-items: end;
-  padding-block: 0 clamp(2.5rem, 6vw, 5rem);
-}
+.editorial-intro { padding-block: 0 clamp(1.35rem, 4vw, 3rem); }
 .intro-body h1 { font-size: clamp(2.65rem, 6vw, 5.5rem); margin-block-end: .7rem; }
 .intro-body p { max-inline-size: 53ch; text-wrap: pretty; }
 .intro-body .intro-lead { font: 400 clamp(1.35rem, 2.7vw, 2.05rem)/1.28 var(--display); color: var(--ink); margin-block-end: .85rem; }
 .intro-actions { display: flex; flex-wrap: wrap; column-gap: 1.3rem; }
 .intro-actions a { display: inline-flex; align-items: center; min-block-size: 44px; }
-.field-note { padding: clamp(1.2rem, 3vw, 2rem); background: var(--reference); color: var(--reference-ink); border-block-start: .2rem solid var(--link); }
-.field-note .field-note-label { font-size: .83rem; margin-block-end: 1.1rem; }
-.field-note h2 { margin: 0 0 .55rem; font-size: clamp(1.5rem, 3vw, 2.05rem); }
-.field-note a { color: inherit; text-decoration-thickness: .06em; }
-.field-note p:last-child { font-size: .93rem; margin: 0; text-wrap: pretty; }
+.front-essay { border-block-start: 1px solid var(--line); padding-block-start: 1rem; margin-block: 0 clamp(2rem, 5vw, 4rem); max-inline-size: 39rem; }
+.front-essay p { color: var(--muted); font-size: .86rem; margin-block-end: .65rem; }
+.front-essay h2 { margin: 0 0 .65rem; font-size: clamp(1.4rem, 3vw, 2.15rem); }
+.front-essay h2 a { color: var(--ink); }
+.project-update { margin-block: 2.4rem 0; }
 .project-index { border-block-start: 1px solid var(--line); display: grid; grid-template-columns: minmax(9rem, .65fr) minmax(0, 2.2fr); gap: clamp(1rem, 5vw, 4rem); padding-block: 1.7rem 0; }
 .index-intro h2, .home-writing h2 { margin-block: 0 .45rem; }
 .project-index .project-list, .home-writing ul { list-style: none; margin: 0; padding: 0; }
@@ -29,12 +23,10 @@
 .home-writing li :is(span,a) { display: block; text-wrap: pretty; }
 .home-writing section > a { display: inline-block; margin-block-start: .9rem; }
 @media (max-width: 48rem) {
-  .editorial-intro, .project-index { grid-template-columns: minmax(0, 1fr); }
-  .editorial-intro { align-items: start; }
-  .field-note { max-inline-size: 33rem; }
+  .project-index { grid-template-columns: minmax(0, 1fr); }
+  .front-essay { max-inline-size: 34rem; }
 }
 @media (max-width: 34rem) {
   .project-list .editorial-project, .home-writing { grid-template-columns: minmax(0, 1fr); }
-  .editorial-intro { gap: 1.55rem; padding-block-end: 2.1rem; }
   .project-list .editorial-project { gap: .35rem; }
 }

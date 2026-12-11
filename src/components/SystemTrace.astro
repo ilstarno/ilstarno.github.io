@@ -1,0 +1,31 @@
+---
+import './system-trace.css';
+
+interface Stage { id: string; title: string; detail: string; states: string[] }
+interface Trace { title: string; intro: string; source: string; steps: Stage[] }
+const { trace } = Astro.props as { trace: Trace };
+const nodes = ['Browser', 'Application', 'Phone system'];
+---
+<section class="system-trace" id="architecture-in-practice" aria-labelledby="trace-heading">
+  <div class="trace-intro">
+    <h2 id="trace-heading">{trace.title}</h2>
+    <p>{trace.intro}</p>
+    <a href={trace.source}>Read about the architecture</a>
+  </div>
+
+  <div class="trace-interaction">
+    <div class="trace-steps">
+      {trace.steps.map((stage, index) => <details name="call-trace" data-stage={stage.id} open={index === 0}>
+        <summary>{stage.title}</summary>
+        <p>{stage.detail}</p>
+      </details>)}
+    </div>
+    <ol class="trace-diagram" aria-hidden="true">
+      {nodes.map((node, index) => <li>
+        <span class="trace-junction"></span>
+        <strong>{node}</strong>
+        {trace.steps.map(stage => <span class="trace-state" data-state={stage.id}>{stage.states[index]}</span>)}
+      </li>)}
+    </ol>
+  </div>
+</section>

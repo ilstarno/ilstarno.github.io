@@ -2,6 +2,7 @@
 import ArticleMedia from '../../components/ArticleMedia.astro';
 import ArticleVisual from '../../components/ArticleVisual.astro';
 import ListenDialog from '../../components/ListenDialog.jsx';
+import AgentDialog from '../../components/AgentDialog.jsx';
 import '../../components/tools.css';
 import ProjectIdentity from '../../components/ProjectIdentity.astro';
 import { papers } from '../../lib/content.js';
@@ -25,7 +26,7 @@ const related=papers().filter(x=>x.slug!==p.slug&&x.category===p.category).sort(
     <div class="article-meta">
       <span>Indrit Zeqiri</span>
       {dateLabel && <time datetime={date.toISOString().slice(0, 10)}>{dateLabel}</time>}
-      <div id="listen" class="article-listen reader-tools"><ListenDialog client:load /></div>
+      <div id="listen" class="article-listen reader-tools"><AgentDialog client:visible title={p.title}/><ListenDialog client:load /></div>
     </div>
     <ArticleVisual article={p}/><ArticleMedia slug={p.slug}/><ProjectIdentity slug={p.slug} />
     <div set:html={p.html}></div>
