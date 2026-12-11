@@ -84,12 +84,15 @@ const metadata=seo({title,description:summary,url,image,article,context,paper});
         <nav class="primary-nav" aria-label="Main">
           {site.navigation.map(([label, href]) => <a href={href} aria-current={active(href) ? 'page' : undefined}>{label === 'Personal blog' ? 'Essays' : label}</a>)}
         </nav>
-        <div class="header-actions">
-          <ListenDialog client:load />
-          <Share client:load title={title} url={url.href} description={summary} image={new URL('/assets/social/'+socialKey(path)+'.png',Astro.site).href} context={context}/>
+        <div class="masthead-utilities">
+          <div class="header-actions">
+            <ListenDialog client:load />
+            <Share client:load title={title} url={url.href} description={summary} image={new URL('/assets/social/'+socialKey(path)+'.png',Astro.site).href} context={context}/>
+          </div>
           <details class="site-menu">
             <summary aria-label="Menu and reading preferences">
               <svg class="menu-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+              <svg class="menu-close-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
               <svg class="preferences-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h7m4 0h7M3 17h11m4 0h3"/><circle cx="12" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></svg>
             </summary>
             <div class="menu-panel">
