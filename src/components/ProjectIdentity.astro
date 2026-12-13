@@ -1,6 +1,6 @@
 ---
 import identities from '../../content/project-imagery.json';
-const { slug, project } = Astro.props;
+const { slug, project, destination } = Astro.props;
 const identity = project ? identities[project] : Object.values(identities).find(item => item.slugs.includes(slug) || (item.prefix && slug?.startsWith(item.prefix)));
 ---
 {identity && (
@@ -9,7 +9,7 @@ const identity = project ? identities[project] : Object.values(identities).find(
       <img src={identity.image} alt={identity.alt} loading="lazy" />
       <figcaption>{identity.caption} <a href={identity.source}>{identity.sourceLabel}</a>.</figcaption>
     </figure>
-    <a class="identity-project" href={identity.href}>{identity.name} →</a>
+    <a class="identity-project" href={destination?.href ?? identity.href}>{destination?.label ?? identity.name + ' →'}</a>
   </aside>
 )}
 <style>

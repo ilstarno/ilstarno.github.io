@@ -8,7 +8,11 @@ description: Examples of how Indrit Zeqiri designs distributed applications, int
 
 The engineering work represented here concerns systems in which software coordinates activities that continue outside the application: deliveries, customer services, identity checks, communications and document production. The architecture must account for the people and equipment involved, rather than merely reproduce the organization of an existing database.
 
-These are descriptions of the engineering problems and the design principles I use to reason about them. The examples are representative of their domains rather than accounts of individual client deployments.
+## Security across cloud platforms {#production-monitoring}
+
+One example from production is a monitoring system that brings real-time security and compliance alerts from multiple cloud platforms into one place.
+
+The other sections describe engineering problems and the design principles I use to reason about them. Their examples are representative of their domains rather than accounts of individual client deployments.
 
 ## Coordinating deliveries {#logistics}
 
