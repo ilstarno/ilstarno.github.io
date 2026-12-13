@@ -72,8 +72,8 @@
 }
 @media (max-width: 22rem) {
   #content:has(.editorial-home) { padding-block-start: .55rem; }
-  .intro-byline { margin-block-end: .95rem; }
-  .editorial-intro h1 { font-size: 2.25rem; margin-block-end: .4rem; }
-  .intro-lead { font-size: 1.08rem; }
-  .intro-copy > p { line-height: 1.48; margin-block-end: .5rem; }
+  .intro-byline { gap: .4rem; margin-block-end: .7rem; }
+  .editorial-intro h1 { font-size: 2.1rem; margin-block-end: .25rem; }
+  .intro-lead { font-size: 1rem; }
+  .intro-copy > p { font-size: .95rem; line-height: 1.45; margin-block-end: .35rem; }
 }
