@@ -1,9 +1,8 @@
 # Engineering Notes design
 
-The front page introduces the work with a short byline next to an interactive call-recovery trace. The two parts stack on small screens, followed by a cross-industry work example and indexes of projects, technical writing and personal essays. Nothing needs to animate before it can be read.
+The homepage starts with a working call-recovery trace. A short byline explains the work; the trace lets a reader see what happens when the browser disconnects and the call stays live. The Work page gives production evidence its own place. Project pages keep their worked examples near the introduction. Technical writing and personal essays each have an index suited to the way people read them.
 
-- **Palette:** Blue-gray drawing paper, ink, and a blue reference color; dark uses slate with the same reading hierarchy. Use the existing theme switch and system default.
-- **Typography:** A sturdy serif for names, titles and extended reading; the system sans for navigation, dates, captions and controls.
-- **Layout:** Arcs of reading, not rows of interchangeable cards. A section label and its entries share a line only when the viewport permits it. Leave long diagrams, code and tables their own local scroll area.
-- **Editorial:** The name and work lead. Use dates and relevant captions as signals. Inline photographs and technical figures remain; generic share cards stay available as social previews but do not lead the article.
-- **Interaction:** Keep primary navigation visible at desktop widths and give the phone menu its own native dialog, with a disclosure when scripts are unavailable. Use underlines, real focus rings and 44px targets for compact controls. Keep meaningful demos on their own project pages.
+- **Palette and type:** Blue-gray paper, ink and a restrained blue reference color. Dark mode keeps the same reading hierarchy. A sturdy serif carries names, titles and longer reading. System sans is reserved for navigation, dates, captions and controls.
+- **Layout:** Organize by what a reader can try or learn, not by a row of interchangeable cards. Use a reading column for prose and a separate scroll area for wide diagrams, tables and code. Keep source images and captions with their articles.
+- **Navigation:** Keep primary links visible on desktop. On phones, use the native menu dialog or a disclosure when scripts are unavailable. Preserve focus indicators, useful labels and 44px control targets.
+- **Publication:** Article text, routes, metadata and machine-readable indexes do not change with the presentation. Check the actual pages in desktop and phone browsers, including with scripts off.

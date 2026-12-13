@@ -1,12 +1,19 @@
 ---
+import '../../components/portfolio-writing.css';
 import { papers } from '../../lib/content.js';
 import Site from '../../layouts/Site.astro';
 import Share from '../../components/Share.jsx';
 const essays = papers().filter(p => p.category === 'personal');
 const topics = [...new Set(essays.map(p => p.topic || 'Life'))].sort();
+const engineeringTopics = new Set(['Compilers', 'Computer architecture', 'Databases', 'Distributed systems', 'Operating systems']);
+const groups = [
+  { heading: null, topics: topics.filter(topic => !engineeringTopics.has(topic)) },
+  { heading: 'Engineering notes', topics: topics.filter(topic => engineeringTopics.has(topic)) },
+];
 ---
 <Site title="Personal blog" description="Independent essays on technology, science, life, economics, Europe, politics and geopolitics.">
-  <div class="archive">
+  <div class="archive journal-archive journal-archive-essays">
+    <header class="journal-archive-mast">
     <div class="archive-header">
       <h1>Personal essays</h1>
       <p>Essays on history, science, technology and the institutions that shape everyday life. The historical essays examine surviving accounts and competing interpretations; the contemporary essays explore the relationship between policy, evidence and practical constraints.</p>
@@ -14,11 +21,15 @@ const topics = [...new Set(essays.map(p => p.topic || 'Life'))].sort();
     <nav class="archive-links" aria-label="Writing resources">
       <ul><li><a href="/blog/">Research and technical writing</a></li><li><a href="/feed.xml">RSS feed</a></li><li><a href="/personal.md">Markdown index</a></li></ul>
     </nav>
-    <nav class="archive-topics" aria-label="Essay topics">{topics.map(topic => <a href={'#' + topic.toLowerCase()}>{topic}</a>)}</nav>
-    {topics.map(topic => <section id={topic.toLowerCase()}>
-      <h2>{topic}</h2>
+    </header>
+    <nav class="archive-topics" aria-label="Essay topics">{groups.flatMap(group => group.topics).map(topic => <a href={'#' + topic.toLowerCase()}>{topic}</a>)}</nav>
+    {groups.map(group => <div class:list={['journal-topic-group', { 'journal-technical-notes': group.heading }]}>
+    {group.heading && <h2 class="journal-group-heading">{group.heading}</h2>}
+    {group.topics.map(topic => <section class="journal-topic" id={topic.toLowerCase()} aria-labelledby={'topic-' + topic.toLowerCase().replace(/[^a-z0-9]+/g, '-')}>
+      <h2 id={'topic-' + topic.toLowerCase().replace(/[^a-z0-9]+/g, '-')}>{topic}</h2>
+      <div class="journal-topic-entries">
       {essays.filter(p => (p.topic || 'Life') === topic).map(p => <article class="entry">
-        <div>
+        <div class="journal-entry-copy">
           <h3><a href={'/blog/' + p.slug + '/'}>{p.title}</a></h3>
           <p>{p.description}</p>
         </div>
@@ -27,6 +38,8 @@ const topics = [...new Set(essays.map(p => p.topic || 'Life'))].sort();
           <Share client:visible title={p.title} description={p.description} url={new URL('/blog/' + p.slug + '/', Astro.site).href}/>
         </div>
       </article>)}
+      </div>
     </section>)}
+    </div>)}
   </div>
 </Site>

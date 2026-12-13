@@ -2,6 +2,7 @@
 import ProjectFlow from '../components/ProjectFlow.jsx';
 import home from '../../content/editorial-home.json';
 import '../components/project-flow.css';
+import '../components/portfolio-reference.css';
 import ProjectIdentity from '../components/ProjectIdentity.astro';
 import { page } from '../lib/content.js';
 import Site from '../layouts/Site.astro';
@@ -27,32 +28,77 @@ const project = home.projects.find(item => item.href === '/' + path + '/');
 const headingEnd = p.html.indexOf('</h1>');
 const initial = headingEnd < 0 ? '' : p.html.slice(0, headingEnd + 5);
 const body = headingEnd < 0 ? p.html : p.html.slice(headingEnd + 5);
-const sections = [...body.matchAll(/<h2(?:\s[^>]*)?>/g)];
-const exampleAfter = sections[1]?.index ?? body.length;
-const workEvidenceEnd = path === 'work' && body.includes('<h2 id="logistics">') ? body.indexOf('<h2 id="logistics">') : 0;
-const workEvidence = body.slice(0, workEvidenceEnd);
-const copyBeforeExample = project?.steps ? body.slice(0, exampleAfter) : body.slice(workEvidenceEnd);
-const copyAfterExample = project?.steps ? body.slice(exampleAfter) : '';
+const splitAt = (html, pattern) => {
+  const index = html.search(pattern);
+  return index < 0 ? [html, ''] : [html.slice(0, index), html.slice(index)];
+};
+const [intro, sections] = splitAt(body, /<h2(?:\s[^>]*)?>/);
+const [workEvidence, workBody] = splitAt(sections, /<h2 id="logistics">/);
+const [currentProjects, earlierProjects] = splitAt(sections, /<h2>Earlier work<\/h2>/);
+const [projectIndexTitle, projectIndexEntries] = splitAt(currentProjects, /<h3(?:\s[^>]*)?>/);
+const projectEntries = projectIndexEntries.split(/(?=<h3(?:\s[^>]*)?>)/).filter(Boolean);
+const [projectOpening, projectBody] = splitAt(body, /<h2(?:\s[^>]*)?>/);
+const variant = path.startsWith('projects/') ? 'project' : path;
+const identity = path === 'projects/commodo-ai' ? 'commodo' : path === 'projects/orchestrata' ? 'orchestrata' : undefined;
+const destination = identity === 'orchestrata'
+  ? { href: 'https://ilstarno.github.io/Orchestrata/', label: 'Visit the Orchestrata website' }
+  : identity === 'commodo'
+    ? { href: '/blog/commodo-consumer-device-models/', label: 'Read the Commodo AI development update' }
+    : undefined;
 ---
 <Site title={p.title} description={p.description}>
-  <div class:list={['reference-page', { 'reference-page-with-index': p.headings.length }]}>
-    <article class="page-prose">
-      <Fragment set:html={initial} />
-      {workEvidence && <div set:html={workEvidence} />}
-      {p.headings.length > 0 && <nav class="section-index" aria-label="On this page">
-        <h2>On this page</h2>
-        <ul>{p.headings.map(({ title, id }) => <li><a href={'#' + id} aria-label={path === 'work' && workIndexLabels[id] ? title : undefined}>{path === 'work' ? workIndexLabels[id] ?? title : title}</a></li>)}</ul>
-      </nav>}
-    {project && <p class="page-deck">{p.description}</p>}
-    <ProjectIdentity project={path === 'projects/commodo-ai' ? 'commodo' : path === 'projects/orchestrata' ? 'orchestrata' : undefined}
-      destination={path === 'projects/orchestrata' ? { href: 'https://ilstarno.github.io/Orchestrata/', label: 'Visit the Orchestrata website' } : path === 'projects/commodo-ai' ? { href: '/blog/commodo-consumer-device-models/', label: 'Read the Commodo AI development update' } : undefined}
-    />
-    <div set:html={copyBeforeExample}></div>
-    {project?.steps && <section class="project-example" aria-labelledby="example-title">
-      <h2 id="example-title">{home.exampleLabel}</h2>
-      <ProjectFlow client:visible steps={project.steps} label={home.exampleLabel}/>
-    </section>}
-    {copyAfterExample && <div set:html={copyAfterExample}></div>}
-    </article>
-  </div>
+  <article class:list={['portfolio-reference', 'page-prose', `portfolio-reference--${variant}`]}>
+    {variant === 'work' ? (
+      <>
+        <header class="reference-hero">
+          <div class="reference-lead">
+            <Fragment set:html={initial} />
+            <Fragment set:html={intro} />
+          </div>
+          <div class="reference-evidence" set:html={workEvidence} />
+        </header>
+        <div class="reference-work-grid">
+          <nav class="section-index reference-index" aria-label="On this page">
+            <h2>On this page</h2>
+            <ol>{p.headings.map(({ title, id }) => <li><a href={'#' + id} aria-label={title}>{workIndexLabels[id] ?? title}</a></li>)}</ol>
+          </nav>
+          <div class="reference-body reference-work-body" set:html={workBody} />
+        </div>
+      </>
+    ) : variant === 'projects' ? (
+      <>
+        <header class="reference-hero"><div class="reference-lead"><Fragment set:html={initial} /><Fragment set:html={intro} /></div></header>
+        <section class="reference-project-index">
+          <Fragment set:html={projectIndexTitle} />
+          <ol>{projectEntries.map(entry => <li set:html={entry} />)}</ol>
+        </section>
+        <div class="reference-body" set:html={earlierProjects} />
+      </>
+    ) : variant === 'project' ? (
+      <>
+        <header class:list={['reference-hero', { 'reference-hero--example': project?.steps }]}>
+          <div class="reference-lead">
+            <Fragment set:html={initial} />
+            {project && <p class="page-deck">{p.description}</p>}
+            <Fragment set:html={projectOpening} />
+          </div>
+          {project?.steps && <section class="project-example reference-example" aria-labelledby="example-title">
+            <h2 id="example-title">{home.exampleLabel}</h2>
+            <ProjectFlow client:visible steps={project.steps} label={home.exampleLabel}/>
+          </section>}
+        </header>
+        <div class="reference-body">
+          <ProjectIdentity project={identity} destination={destination} />
+          <Fragment set:html={projectBody} />
+        </div>
+      </>
+    ) : (
+      <>
+        <header class="reference-hero">
+          <div class="reference-lead"><Fragment set:html={initial} /><Fragment set:html={intro} /></div>
+        </header>
+        <div class="reference-body" set:html={sections} />
+      </>
+    )}
+  </article>
 </Site>
