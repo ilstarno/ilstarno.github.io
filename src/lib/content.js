@@ -3,6 +3,7 @@ import matter from 'gray-matter';
 import { marked } from 'marked';
 import { sections } from './agent-index.js';
 import { rawPapers } from './raw-content.js';
+import { decorateDiagramFigures } from './diagram-figure.js';
 
 function publicationRenderer() {
  const renderer = new marked.Renderer();
@@ -21,7 +22,7 @@ export function papers() {
    const { id } = headings[index++];
    return '<h' + token.depth + ' id="' + id + '">' + this.parser.parseInline(token.tokens) + '</h' + token.depth + '>\n';
   };
-  return { ...paper, html: marked.parse(paper.body, { renderer }) };
+  return { ...paper, html: decorateDiagramFigures(marked.parse(paper.body, { renderer })) };
  });
 }
 

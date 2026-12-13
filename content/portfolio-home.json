@@ -3,7 +3,7 @@
   "intro": "Application architecture and integration for businesses that have to keep running while their software changes.",
   "trace": {
     "title": "When the screen loses the call",
-    "intro": "An operator’s browser drops offline, but the phone call continues. Follow how the application finds out what actually happened.",
+    "intro": "The browser drops offline. Does the call stay live?",
     "source": "/work/#communications",
     "steps": [
       {

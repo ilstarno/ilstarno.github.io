@@ -3,6 +3,7 @@
     "name": "Commodo AI",
     "href": "/projects/commodo-ai/",
     "image": "/assets/diagrams/inference-kv-layout.svg",
+    "height": 245,
     "alt": "Separate contiguous key and value buffers, with token rows in one illustrative attention layer",
     "slugs": [
       "local-inference-memory",
@@ -20,6 +21,7 @@
     "name": "Orchestrata",
     "href": "/projects/orchestrata/",
     "image": "/assets/diagrams/routesolver-local-search.svg",
+    "height": 210,
     "alt": "Vertex j moves from between a and b to between i and c",
     "slugs": [
       "constraint-solver-results",

@@ -66,9 +66,26 @@ for(const identity of Object.values(identities)){
  assert(related.length>0,identity.name+' related pages');
  for(const doc of related){
   const html=readFileSync('dist'+new URL(doc.url).pathname+'index.html','utf8');
-  assert(html.includes('src="'+identity.image+'"'),doc.id+' identity diagram');
-  assert(html.includes(identity.sourceLabel),doc.id+' analysis link');
-  assert(html.includes(identity.caption.replaceAll('&','&amp;').replaceAll('>','&gt;')),doc.id+' illustrative caption');
+  const compact = doc.id.startsWith('blog/') && html.includes('class="technical-figure"');
+  if (compact) {
+   assert(html.includes('project-identity-compact'),doc.id+' compact project context');
+   assert(!html.includes(identity.caption.replaceAll('&','&amp;').replaceAll('>','&gt;')),doc.id+' no duplicate banner');
+  } else {
+   assert(html.includes('src="'+identity.image+'"'),doc.id+' identity diagram');
+   assert(html.includes(identity.caption.replaceAll('&','&amp;').replaceAll('>','&gt;')),doc.id+' illustrative caption');
+  }
+  if (doc.url!=='https://ilstarno.github.io'+identity.source) assert(html.includes(identity.sourceLabel),doc.id+' analysis link');
  }
 }
 console.log('Project identity illustrations, descriptive captions and source routes verified');
+
+for(const doc of catalog.filter(d=>d.id.startsWith('blog/'))){
+ const html=readFileSync('dist'+new URL(doc.url).pathname+'index.html','utf8');
+ for(const [,figure] of html.matchAll(/<figure class="technical-figure">([\s\S]*?)<\/figure>/g)){
+  const source=/<img\b[^>]*\bsrc="(\/assets\/diagrams\/[^"]+\.svg)"/.exec(figure)?.[1];
+  assert(source && figure.includes('class="diagram-scroll"'),doc.id+' full-scale diagram viewport');
+  assert(figure.includes('href="'+source+'"'),doc.id+' full-size URL');
+  assert(existsSync('dist'+source),source+' published asset');
+ }
+}
+console.log('Article diagrams have full-scale viewports and verified full-size links');

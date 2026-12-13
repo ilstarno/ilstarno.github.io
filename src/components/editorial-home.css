@@ -85,3 +85,18 @@
   .project-list .editorial-project, .home-writing { grid-template-columns: minmax(0, 1fr); }
   .project-list .editorial-project { gap: .2rem; }
 }
+
+@media (max-width: 22rem) {
+  #content:has(.editorial-home) { padding-block-start: .7rem; }
+  .editorial-intro { gap: .7rem; }
+  .editorial-intro h1 { font-size: 2rem; }
+  .editorial-intro .intro-lead { font-size: 1.1rem; }
+  .intro-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .35rem;
+  }
+  .intro-actions a { font-size: .85rem; line-height: 1.24; overflow-wrap: break-word; }
+  .editorial-intro .system-trace { gap: .55rem; padding: .75rem; }
+  .editorial-intro .trace-intro p { line-height: 1.5; }
+}

@@ -16,7 +16,12 @@
 .reading figure, .page-prose figure { margin: 1.9rem 0; }
 .reading figure img, .page-prose figure img { display: block; object-fit: contain; margin-inline: auto; }
 .reading figcaption, .page-prose figcaption { font: .85rem/1.5 var(--text); margin-block-start: .55rem; color: var(--muted); }
-.technical-figure img, .project-identity img { background: #faf9f5; }
+/* Keep diagram labels at their authored scale; only the diagram pans. */
+.diagram-scroll { max-inline-size: 100%; overflow-x: auto; }
+.diagram-scroll:focus-visible, .diagram-controls a:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+:is(.reading,.page-prose) figure .diagram-scroll img { inline-size: 720px; max-inline-size: none; max-width: none; block-size: auto; margin-inline: 0; }
+.diagram-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; font: .84rem/1.45 var(--text); color: var(--muted); }
+.diagram-controls a { display: inline-flex; align-items: center; min-block-size: 44px; }
 .article-cover img { max-block-size: 34rem; }
 .article-cover figcaption span { display: block; }
 .historical-media img { max-block-size: 34rem; }

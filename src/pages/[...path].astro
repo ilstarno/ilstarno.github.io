@@ -29,20 +29,23 @@ const initial = headingEnd < 0 ? '' : p.html.slice(0, headingEnd + 5);
 const body = headingEnd < 0 ? p.html : p.html.slice(headingEnd + 5);
 const sections = [...body.matchAll(/<h2(?:\s[^>]*)?>/g)];
 const exampleAfter = sections[1]?.index ?? body.length;
-const copyBeforeExample = project?.steps ? body.slice(0, exampleAfter) : body;
+const workEvidenceEnd = path === 'work' && body.includes('<h2 id="logistics">') ? body.indexOf('<h2 id="logistics">') : 0;
+const workEvidence = body.slice(0, workEvidenceEnd);
+const copyBeforeExample = project?.steps ? body.slice(0, exampleAfter) : body.slice(workEvidenceEnd);
 const copyAfterExample = project?.steps ? body.slice(exampleAfter) : '';
 ---
 <Site title={p.title} description={p.description}>
   <div class:list={['reference-page', { 'reference-page-with-index': p.headings.length }]}>
     <article class="page-prose">
       <Fragment set:html={initial} />
+      {workEvidence && <div set:html={workEvidence} />}
       {p.headings.length > 0 && <nav class="section-index" aria-label="On this page">
         <h2>On this page</h2>
         <ul>{p.headings.map(({ title, id }) => <li><a href={'#' + id} aria-label={path === 'work' && workIndexLabels[id] ? title : undefined}>{path === 'work' ? workIndexLabels[id] ?? title : title}</a></li>)}</ul>
       </nav>}
     {project && <p class="page-deck">{p.description}</p>}
     <ProjectIdentity project={path === 'projects/commodo-ai' ? 'commodo' : path === 'projects/orchestrata' ? 'orchestrata' : undefined}
-      destination={path === 'projects/orchestrata' ? { href: 'https://ilstarno.github.io/Orchestrata/', label: 'Visit the Orchestrata website' } : undefined}
+      destination={path === 'projects/orchestrata' ? { href: 'https://ilstarno.github.io/Orchestrata/', label: 'Visit the Orchestrata website' } : path === 'projects/commodo-ai' ? { href: '/blog/commodo-consumer-device-models/', label: 'Read the Commodo AI development update' } : undefined}
     />
     <div set:html={copyBeforeExample}></div>
     {project?.steps && <section class="project-example" aria-labelledby="example-title">
