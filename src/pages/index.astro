@@ -10,13 +10,14 @@ import '../components/editorial-home.css';
 const p = page('index.md');
 const all = papers();
 const essays = all.filter(paper => paper.category === 'personal');
-const feature = essays.find(paper => paper.slug === 'donation-of-constantine') ?? essays[0];
+const essaySlugs = ['donation-of-constantine', 'roman-republic-citizenship', 'energy-is-not-just-electricity', 'borders-and-the-mobility-of-work'];
+const selectedEssays = essaySlugs.map(slug => essays.find(paper => paper.slug === slug)).filter(Boolean);
 const technical = all.filter(paper => paper.category !== 'personal');
 const featuredSlugs = ['constraint-solver-results', 'retrying-distributed-work', 'pdfshield-commercial-performance', 'cctalk-protocol-boundaries'];
 const featured = featuredSlugs.map(slug => technical.find(paper => paper.slug === slug)).filter(Boolean);
 const groups = [
   { title: 'Technical writing', href: '/blog/', browse: 'Browse technical writing', entries: featured },
-  { title: 'Personal essays', href: '/personal/', browse: 'Browse personal essays', entries: [feature, ...essays.filter(paper => paper.slug !== feature?.slug)].filter(Boolean).slice(0, 4) },
+  { title: 'Personal essays', href: '/personal/', browse: 'Browse personal essays', entries: selectedEssays },
 ];
 ---
 <Site title={p.title} description={p.description}>
@@ -32,18 +33,23 @@ const groups = [
           <a href={site.footer.contactUrl}>Contact on LinkedIn</a>
         </div>
       </div>
-      <aside class="intro-detail" aria-label="From the engineering work">
-        <p class="intro-detail-title"><a href="/work/#production-monitoring">Security across cloud platforms</a></p>
-        <p>A production monitoring system that brings real-time security and compliance alerts into one place.</p>
-      </aside>
+      <SystemTrace trace={portfolio.trace} />
     </section>
+
+    <aside class="intro-detail" aria-label="From the engineering work">
+      <p class="intro-detail-title"><a href="/work/#production-monitoring">Security across cloud platforms</a></p>
+      <p>A production monitoring system that brings real-time security and compliance alerts into one place.</p>
+    </aside>
 
     <section id="projects" class="project-index" aria-labelledby="projects-heading">
       <div class="index-intro"><h2 id="projects-heading">Independent projects</h2><a href="/projects/">All projects</a></div>
       <ul class="project-list">
         {portfolio.projects.map(project => <li class="editorial-project">
           <h3><a href={project.href}>{project.name}</a></h3>
-          <p>{project.description}</p>
+          <div>
+            <p>{project.description}</p>
+            {project.href === '/projects/commodo-ai/' && <p class="project-update"><a href={home.news.href}>Commodo development note: {home.news.title.toLowerCase()}</a></p>}
+          </div>
         </li>)}
       </ul>
     </section>
@@ -59,8 +65,5 @@ const groups = [
       </section>)}
     </div>
 
-    <p class="project-update"><a href={home.news.href}>Commodo development note: {home.news.title.toLowerCase()}</a></p>
-
-    <SystemTrace trace={portfolio.trace} />
   </div>
 </Site>

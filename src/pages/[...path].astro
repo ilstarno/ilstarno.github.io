@@ -1,7 +1,6 @@
 ---
 import ProjectFlow from '../components/ProjectFlow.jsx';
 import home from '../../content/editorial-home.json';
-import site from '../../content/site.json';
 import '../components/project-flow.css';
 import ProjectIdentity from '../components/ProjectIdentity.astro';
 import { page } from '../lib/content.js';
@@ -37,7 +36,6 @@ const copyAfterExample = project?.steps ? body.slice(exampleAfter) : '';
   <div class:list={['reference-page', { 'reference-page-with-index': p.headings.length }]}>
     <article class="page-prose">
       <Fragment set:html={initial} />
-      {path === 'about' && <p><a href={site.footer.contactUrl}>Contact on LinkedIn</a></p>}
       {p.headings.length > 0 && <nav class="section-index" aria-label="On this page">
         <h2>On this page</h2>
         <ul>{p.headings.map(({ title, id }) => <li><a href={'#' + id} aria-label={path === 'work' && workIndexLabels[id] ? title : undefined}>{path === 'work' ? workIndexLabels[id] ?? title : title}</a></li>)}</ul>

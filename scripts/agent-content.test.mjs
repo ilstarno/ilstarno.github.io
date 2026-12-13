@@ -67,8 +67,12 @@ test('homepage exports preserve the illustrative status of workflows',async()=>{
  const doc=documents().find(d=>d.slug==='index');
  const expected=home.projects.filter(p=>p.steps?.length).length;
  assert.equal(doc.body.split(home.exampleLabel).length-1,expected);
- assert.ok(doc.body.includes('14+ years in application architecture'));
- assert.ok(doc.body.indexOf('## Independent projects') < doc.body.indexOf('## When the screen loses the call'));
+ assert.ok(doc.body.includes('Application architecture and integration for businesses that have to keep running while their software changes.'));
+ assert.equal(doc.description, 'Application architecture and enterprise integration by Indrit Zeqiri. Engineering work, independent software and writing.');
+ assert.ok(doc.body.indexOf('## When the screen loses the call') < doc.body.indexOf('## Independent projects'));
+ assert.match(doc.body, /Commodo AI[^\n]+Commodo development note/);
+ assert.ok(!doc.body.includes('[ZarkWAF]'));
+ assert.ok(!doc.body.includes('[pgShield]'));
  assert.ok(doc.body.includes('When the screen loses the call'));
  assert.ok(doc.body.includes('https://ilstarno.github.io/work/#communications'));
  assert.ok(!doc.body.includes('Integration mentions:'));

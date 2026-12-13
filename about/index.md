@@ -6,9 +6,9 @@ description: Application architecture, scalable software systems, enterprise int
 
 # About
 
-I am Indrit Zeqiri, a software engineer and architect. My work centres on application architecture, scalable systems and connectivity: designing software that brings together business operations, distributed applications, communication networks and physical infrastructure.
+When an old application and its replacement are both live, which one gets to change an order? That decision has to be made before the first record moves. When something fails halfway through, the answer tells you where to look and whether it’s safe to try again.
 
-I am particularly interested in the points where systems meet. An application may be internally well designed and still fail to serve its purpose when an external service becomes unavailable, a network connection is interrupted or two platforms disagree about the state of an operation. These boundaries are where architecture becomes a practical engineering discipline rather than an exercise in drawing components.
+[Read the engineering example](/work/#enterprise). [Contact on LinkedIn](https://www.linkedin.com/in/indrit-z-3b6b8ba6/)
 
 ## Application architecture and scalable systems
 

@@ -1,12 +1,12 @@
 ---
 layout: default
 title: Indrit Zeqiri | Software Architecture and Systems Engineering
-description: Projects and writing by Indrit Zeqiri, a solution architect and software engineer with 14+ years in distributed systems and enterprise integration.
+description: Application architecture and enterprise integration by Indrit Zeqiri. Engineering work, independent software and writing.
 ---
 
 # Software and notes
 
-Software architecture, operational systems, optimization and independent research.
+Application architecture and integration for businesses that have to keep running while their software changes.
 
 ## Engineering work
 
@@ -19,8 +19,7 @@ My work concerns enterprise applications, planning under constraints, document i
 - [Orchestrata](/projects/orchestrata/) — constraint optimization and operational planning.
 - [Commodo AI](/projects/commodo-ai/) — local model execution and memory management.
 - [pdfShield](/projects/pdfshield/) — document processing and integrity.
-- [ZarkWAF](/projects/zarkwaf/) — application security.
-- [pgShield](/projects/pgshield/) — database security.
+[All projects](/projects/)
 
 ## Writing
 

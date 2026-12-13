@@ -10,12 +10,12 @@ const nodes = ['Browser', 'Application', 'Phone system'];
   <div class="trace-intro">
     <h2 id="trace-heading">{trace.title}</h2>
     <p>{trace.intro}</p>
-    <a href={trace.source}>Read about the architecture</a>
   </div>
 
   <div class="trace-interaction">
+    <p class="trace-instruction">Choose a step to see what changes.</p>
     <div class="trace-steps">
-      {trace.steps.map((stage, index) => <details name="call-trace" data-stage={stage.id} open={index === 0}>
+      {trace.steps.map(stage => <details name="call-trace" data-stage={stage.id}>
         <summary>{stage.title}</summary>
         <p>{stage.detail}</p>
       </details>)}
@@ -28,4 +28,5 @@ const nodes = ['Browser', 'Application', 'Phone system'];
       </li>)}
     </ol>
   </div>
+  <a class="trace-source" href={trace.source}>Read about the architecture</a>
 </section>

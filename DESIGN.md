@@ -1,6 +1,6 @@
 # Engineering Notes design
 
-The front page is an index of independent projects and writing. A short byline establishes experience; plain descriptions let the work speak. The call-recovery trace is still available further down the page. Nothing needs to animate before it can be read.
+The front page introduces the work with a short byline next to an interactive call-recovery trace. The two parts stack on small screens, followed by a cross-industry work example and indexes of projects, technical writing and personal essays. Nothing needs to animate before it can be read.
 
 - **Palette:** Blue-gray drawing paper, ink, and a blue reference color; dark uses slate with the same reading hierarchy. Use the existing theme switch and system default.
 - **Typography:** A sturdy serif for names, titles and extended reading; the system sans for navigation, dates, captions and controls.

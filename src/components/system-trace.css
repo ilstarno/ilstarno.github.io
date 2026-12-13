@@ -1,17 +1,23 @@
 .system-trace {
   display: grid;
-  grid-template-columns: minmax(0, .75fr) minmax(0, 1.5fr);
-  gap: clamp(1.25rem, 5vw, 4rem);
-  padding: clamp(1.15rem, 3.6vw, 2.8rem);
-  margin-block-end: clamp(2.8rem, 7vw, 5.2rem);
+  grid-template-columns: minmax(0, 1fr);
+  gap: .75rem;
+  padding: clamp(.95rem, 2.45vw, 1.8rem);
+  margin: 0;
   border-block: 1px solid var(--line);
   background: var(--reference);
   color: var(--reference-ink);
 }
-.trace-intro h2 { margin: 0 0 .7rem; color: inherit; text-wrap: balance; font-size: clamp(1.55rem, 3vw, 2.35rem); }
-.trace-intro p { max-inline-size: 42ch; margin-block-end: .75rem; text-wrap: pretty; }
-.trace-intro > a { display: inline-flex; align-items: center; min-block-size: 44px; }
-.trace-interaction { display: flex; flex-direction: column-reverse; gap: .9rem; min-inline-size: 0; }
+.trace-intro h2 { margin: 0 0 .4rem; color: inherit; text-wrap: balance; font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+.trace-intro p { margin: 0; text-wrap: pretty; }
+.trace-source { justify-self: start; display: inline-flex; align-items: center; min-block-size: 44px; }
+.trace-interaction { display: grid; grid-template-columns: minmax(0, 1fr); gap: .45rem; min-inline-size: 0; }
+.trace-instruction { margin: 0; color: var(--muted); font-size: .88rem; }
+.trace-diagram { grid-row: 1; }
+.trace-steps details[open] { background: var(--bg); }
+.trace-steps details > * { padding-inline: .55rem; }
+.trace-steps summary:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+
 .trace-diagram {
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: .4rem; list-style: none; padding: 0; margin: .3rem 0 0; text-align: center;
@@ -37,7 +43,4 @@
 .trace-steps details:last-child { border-block-end: 1px solid var(--line); }
 .trace-steps summary { min-block-size: 44px; padding-block: .6rem; color: var(--ink); cursor: pointer; }
 .trace-steps details[open] summary { color: var(--link); font-weight: 650; }
-.trace-steps p { margin: 0 0 .75rem; font-size: .94rem; max-inline-size: 65ch; text-wrap: pretty; }
-@media (max-width: 48rem) {
-  .system-trace { grid-template-columns: minmax(0, 1fr); }
-}
+.trace-steps p { margin: 0; padding-block-end: .75rem; font-size: .94rem; max-inline-size: 65ch; text-wrap: pretty; }
